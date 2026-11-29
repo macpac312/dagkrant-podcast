@@ -1,0 +1,42 @@
+<div style="margin:-1.5rem -2rem 1.5rem;overflow:hidden;max-height:220px;position:relative"><img src="https://the-decoder.com/wp-content/uploads/2026/11/neural_network_coffee.png" alt="" loading="lazy" style="width:100%;object-fit:cover;display:block" onerror="this.parentElement.style.display='none'"><div style="position:absolute;bottom:.4rem;right:.6rem;font-size:.55rem;background:rgba(0,0,0,.6);color:#fff;padding:2px 8px;border-radius:3px">© the-decoder.com</div></div><ul class="bg-bullets">
+<li>DeepMind meet met "Humanity's First Exam" betrouwbaarheid in plaats van piekprestatie.</li>
+<li>Achttien modellen lossen bijna elke taakfamilie minstens één keer op.</li>
+<li>Geen model blijft foutloos over alle herhaalde runs en variaties; visuele waarneming is het zwakst.</li>
+<li>Voor praktisch gebruik telt consistentie zwaarder dan het beste geval.</li>
+</ul>
+<div class="ns-viz"><div class="ns-viz-title">📊 De proef in cijfers</div>
+<div class="ns-viz-stats">
+<div class="ns-viz-stat"><div class="ns-viz-stat-value ns-viz-count" data-target="18">18</div><div class="ns-viz-stat-label">Geteste AI-modellen</div></div>
+<div class="ns-viz-stat"><div class="ns-viz-stat-value ns-viz-count" data-suffix="×" data-target="16">16×</div><div class="ns-viz-stat-label">Herhaling achter elkaar die modellen niet halen</div></div>
+<div class="ns-viz-stat"><div class="ns-viz-stat-value ns-viz-count" data-suffix="×" data-target="1">1×</div><div class="ns-viz-stat-label">Keer dat bijna elke taak wel lukt</div></div>
+</div></div>
+<h5>Betrouwbaarheid, niet piekprestatie</h5>
+<p>Google DeepMind wil met "Humanity's First Exam" meten hoe betrouwbaar AI is, in plaats van hoe goed het in het beste geval presteert. De naam speelt in op "Humanity's Last Exam", de bekende test die juist met zeer moeilijke taken het plafond van modellen zoekt. De nieuwe benchmark kiest de tegenovergestelde route: alledaagse taken, steeds opnieuw uitgevoerd en in variaties. De eerste resultaten, gemeld door The Decoder, zijn tegelijk indrukwekkend en ontnuchterend. Topmodellen lossen bijna elke taakfamilie minstens één keer op, maar zelfs een koploper als OpenAI's GPT-6.2 Astra struikelt wanneer hij zestien keer achter elkaar het goede antwoord moet geven. Geen model blijft foutloos over alle herhaalde runs en variaties.</p>
+<div class="ns-viz"><div class="ns-viz-title">🔄 Twee soorten examens</div>
+<div class="ns-viz-scenario"><div class="ns-viz-scenario-side ns-viz-scenario-before"><h6>PIEK</h6><p>Humanity's Last Exam: extreem moeilijke taken die de bovengrens van het kunnen van een model aftasten (piekprestatie).</p></div><div class="ns-viz-scenario-arrow">→</div><div class="ns-viz-scenario-side ns-viz-scenario-after"><h6>CONSISTENTIE</h6><p>Humanity's First Exam: alledaagse taken die herhaald en gevarieerd worden om te zien of het resultaat stabiel blijft (betrouwbaarheid).</p></div></div></div>
+<h5>Waarom één keer goed niet genoeg is</h5>
+<p>Het verschil tussen "kan het" en "doet het altijd" klinkt klein maar is in de praktijk beslissend. Wie een model inzet in een workflow die honderden keren per dag draait, wil geen model dat gemiddeld goed is maar zo nu en dan faalt. Een simpele rekenregel maakt dat zichtbaar: als een model per poging 95% scoort, is de kans op zestien foutloze runs achter elkaar ruim 44%; bij 99% per poging is het 85%. Dit is een illustratie en geen meetwaarde uit de studie, maar het toont waarom herhaling bestaande scores snel doet kelderen. Visuele waarneming blijkt volgens de bron het zwakste onderdeel, een gebied waar agentische toepassingen zoals computergebruik en robotica sterk op leunen.</p>
+<div class="ns-viz"><div class="ns-viz-title">📈 Rekenvoorbeeld: kans op 16 foutloze runs</div>
+<div class="ns-viz-chart"><canvas id="chart-bg-1-46aa97a6"></canvas></div>
+<p style="font-size:.7rem;color:var(--t3)">Illustratieve berekening (p^k), geen DeepMind-meetdata.</p>
+<script>(function(){
+  if(typeof Chart==='undefined')return;
+  new Chart(document.getElementById('chart-bg-1-46aa97a6'),{
+    type:'line',
+    data:{labels:["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16"],datasets:[{"label": "99% per poging", "data": [99.0, 98.0, 97.0, 96.1, 95.1, 94.1, 93.2, 92.3, 91.4, 90.4, 89.5, 88.6, 87.8, 86.9, 86.0, 85.1], "borderColor": "#16a34a", "backgroundColor": "#16a34a", "tension": 0.3, "pointRadius": 2}, {"label": "95% per poging", "data": [95.0, 90.2, 85.7, 81.5, 77.4, 73.5, 69.8, 66.3, 63.0, 59.9, 56.9, 54.0, 51.3, 48.8, 46.3, 44.0], "borderColor": "#7c3aed", "backgroundColor": "#7c3aed", "tension": 0.3, "pointRadius": 2}, {"label": "90% per poging", "data": [90.0, 81.0, 72.9, 65.6, 59.0, 53.1, 47.8, 43.0, 38.7, 34.9, 31.4, 28.2, 25.4, 22.9, 20.6, 18.5], "borderColor": "#dc2626", "backgroundColor": "#dc2626", "tension": 0.3, "pointRadius": 2}]},
+    options:{animation:{duration:900,easing:'easeOutQuart'},
+      plugins:{legend:{display:true},tooltip:{backgroundColor:'rgba(28,25,23,.9)',cornerRadius:8,padding:10}},
+      scales:{y:{min:0,max:100,title:{display:true,text:'kans op k foutloze runs (%)'},grid:{color:'rgba(148,163,184,.15)'},ticks:{color:'#78716c'}},x:{title:{display:true,text:'aantal opeenvolgende runs'},grid:{display:false},ticks:{color:'#78716c'}}},
+      responsive:true,maintainAspectRatio:false}
+  });
+})();</script></div>
+<h5>Het verband met veiligheid en toezicht</h5>
+<p>De bevinding sluit aan bij andere verhalen van deze week. De Britse AISI liet zien dat een monitor die in standaardtests bijna alles ving, onder optimale aanvallen veel meer miste, en METR zei dat modellen moeilijker te meten worden naarmate ze beter zijn. Steeds komt hetzelfde terug: een enkele score op een gunstig scenario zegt weinig over hoe een systeem zich onder druk, in herhaling en in variatie gedraagt. Voor bedrijven die AI in kritieke processen willen inzetten, is een benchmark als deze daarom nuttiger dan een leaderboard. Het geeft een maat voor menselijke controle die nodig blijft, en voor de plekken waar die controle niet zomaar kan wegvallen.</p>
+<div class="ns-viz"><div class="ns-viz-title">💡 Verklaard</div>
+<div class="ns-viz-concepts">
+<details class="ns-viz-concept"><summary>Piekprestatie</summary><div class="ns-viz-concept-body">De beste score die een model op een moeilijke taak kan halen, vaak bij één poging of met meerdere pogingen waarvan de beste telt.</div></details>
+<details class="ns-viz-concept"><summary>Betrouwbaarheid</summary><div class="ns-viz-concept-body">De mate waarin een model dezelfde taak steeds goed uitvoert, ook bij herhaling en kleine variaties in de opdracht.</div></details>
+<details class="ns-viz-concept"><summary>Taakfamilie</summary><div class="ns-viz-concept-body">Een groep verwante taken met dezelfde onderliggende vaardigheid, bijvoorbeeld visuele waarneming.</div></details>
+</div></div>
+<h5>Conclusie</h5>
+<p>De boodschap van DeepMind is nuchter: de ontwikkeling gaat snel, maar betrouwbaarheid blijft achter bij capaciteit. Zolang zelfs de beste modellen zestien opeenvolgende runs niet foutloos halen, blijft menselijke controle een noodzakelijk onderdeel van elke serieuze toepassing. Benchmarks die consistentie meten, horen daarom bij het vaste instrumentarium naast de bekende piekscores.</p><div style="margin:1.4rem 0 .8rem;border-radius:8px;overflow:hidden;background:var(--bg2);border:1px solid var(--border)"><a href="https://www.youtube.com/watch?v=7QQOA01TMBc" target="_blank" style="display:flex;align-items:center;gap:.8rem;padding:.7rem;text-decoration:none;color:inherit"><img src="https://img.youtube.com/vi/7QQOA01TMBc/mqdefault.jpg" style="width:120px;height:68px;object-fit:cover;border-radius:4px;flex-shrink:0" onerror="this.parentElement.parentElement.style.display='none'"><div><div style="font-size:.65rem;color:var(--t3);margin-bottom:.25rem">&#9654; YouTube</div><div style="font-size:.85rem;font-weight:600;line-height:1.3">DeepMinds 'Humanity's First Exam': topmodellen falen bij herhaling nog op eenvoudige taken 2026</div></div></a></div><div class="bg-footer" style="margin-top:1.5rem;padding-top:.8rem;border-top:1px solid var(--border)"><strong>Bronnen:</strong> <a href="https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/" target="_blank" style="color:var(--accent)">the-decoder.com ↗</a></div>

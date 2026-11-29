@@ -1,0 +1,16 @@
+{
+  "title": "Britse AISI: veiligheidstests voor AI-monitors zeggen minder dan gedacht",
+  "summary": "Een monitor op basis van GPT-5.4 miste bij standaardaanvallen 0,2 tot 0,5% van de schadelijke acties, bij geoptimaliseerde aanvallen bijna 23%.\n\nHet Britse AI Security Institute zet vraagtekens bij de manier waarop AI-bedrijven hun toezichtsystemen testen, meldt The Decoder. Die 'monitors' moeten AI-agents in de gaten houden en schadelijke acties tegenhouden.\n\nIn de studie miste een voormalige OpenAI-monitor op basis van GPT-5.4 bij standaardaanvallen maar 0,2 tot 0,5% van de schadelijke acties.",
+  "sources": [
+    "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/"
+  ],
+  "topic": "aitech",
+  "kind": "aitech",
+  "datum_iso": "2026-11-29",
+  "slug": "britse-aisi-veiligheidstests-voor-ai-monitors-zeggen-minder-",
+  "tts_slug": "britse-aisi-veiligheidstests-voor-ai-monitors-zeggen-minder-",
+  "archive_hits": 0,
+  "has_visuals": true,
+  "generated_at": "2026-11-29T05:39:40",
+  "size_kb": 15
+}

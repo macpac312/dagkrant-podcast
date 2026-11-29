@@ -1,0 +1,17 @@
+{
+  "title": "Claude-artifacts zijn nu als desktop-app te installeren",
+  "summary": "Met 'Install as app' worden zelfgebouwde tools in Claude losse apps op Mac en Windows, met eigen venster en icoon.\n\nAnthropic heeft op 24 november een bètafunctie aangekondigd waarmee Claude-gebruikers hun artifacts als desktop-app kunnen installeren op macOS en Windows, meldt Unite.AI. De apps krijgen een eigen venster en icoon. De functie wordt uitgerold naar gratis en betalende gebruikers.\n\nArtifacts zijn de kleine tools, pagina's en apps die gebruikers in een Claude-chat laten bouwen.",
+  "sources": [
+    "https://www.unite.ai/anthropic-lets-claude-users-install-ai-built-tools-as-desktop-apps/",
+    "https://note.com/obata_tomu/n/n910efee9dacc?hl=en"
+  ],
+  "topic": "claude-desktop",
+  "kind": "claude-desktop",
+  "datum_iso": "2026-11-29",
+  "slug": "claude-artifacts-zijn-nu-als-desktop-app-te-installeren",
+  "tts_slug": "claude-artifacts-zijn-nu-als-desktop-app-te-installeren",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-11-29T05:39:40",
+  "size_kb": 14
+}

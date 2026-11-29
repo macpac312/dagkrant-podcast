@@ -1,0 +1,20 @@
+{
+  "title": "Anthropic lanceert Claude Ship: agents die code reviewen, verbeteren en goedkeuren",
+  "summary": "Claude Code wordt van assistent een agent die pull requests afhandelt.\n\nAnthropic heeft Claude Ship in bèta geïntroduceerd, meldt Cyberpress. Daarmee wordt Claude Code uitgebreid van een interactieve programmeerassistent naar een agent die pull requests kan reviewen, feedback kan verwerken en wijzigingen kan goedkeuren, binnen de regels die een team instelt.",
+  "sources": [
+    "https://cyberpress.org/anthropic-launches-claude-ship-ai-agents/",
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQ3h3NFdiOGRYQXEzaWU3SXYyRzVjMHNWc1Z0R0lBRFEwcENKdDhFYkN0c21yQW1oY0ZZQjBuakR6bkc3WllqMGxOVFFVSW9PcXQxM0ZqVkEtR0tWQWF4eFVVTWxBNENvaERUVElQVlY5OW9WN0tJdDliUFRyVDVsNzJvaUJWdXlpQXlYcG9vcU1tY0U?oc=5",
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNWh4MGxXOWNSZWJXaTBSa0NUXzBMbWMwY2ZGT1d2NG5rWV9mc29xOFRXN2tFb0k3eDJJTldWYzFaRTh4WVpaZXNQNFJOeU5yOGhKNzNiWFFtdUs2Mm9qMm92YlVCQWdINVFHdERfc05TNHpDZGR4R05XVEJ2UUlwR1VGaGk3WEZMV0t4VnhHa2YxcGJhdWtrRU54cnhCTXZwUmc?oc=5",
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBoZUtiX2tjTjVMSGhkTGVvanpYQnJNcFQ0cGhWZEswSjdMNTAxS2FPM3BVUDR1dmlhTmo4Q3RPejl1bnQ2dEpxbndQdW5iaUl0cEg4?oc=5",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMGpvU3R0bHh3YmxzTHZRb1ZQZ2JMazl3RkpXLTVEWjZLMm5udVFaUDl4LUFZNW1nbFo3MGZFbXphZWlud1k1NVBXNGRvNmxWZkJSSWdqU0E4eS1LZnI5QktYNVpFUG90Q2YxUW56aThJcmlnT2Y3MEpFR3JzbjVWcXRlU3puSEp1SnpkVG5LbnoyWFJ1Tkstbm0tZ25yN3FISU9peQ?oc=5"
+  ],
+  "topic": "claude-desktop",
+  "kind": "claude-desktop",
+  "datum_iso": "2026-11-29",
+  "slug": "anthropic-lanceert-claude-ship-agents-die-code-reviewen-verb",
+  "tts_slug": "anthropic-lanceert-claude-ship-agents-die-code-reviewen-verb",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-11-29T05:39:41",
+  "size_kb": 13
+}
