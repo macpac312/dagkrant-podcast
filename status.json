@@ -10,23 +10,8 @@
   ],
   "route": "claude",
   "route_label": "Claude (geplande taak)",
-  "updated_at": "2026-11-30T05:32:38+00:00",
+  "updated_at": "2026-11-30T05:44:56+00:00",
   "history": [
-    {
-      "date": "2026-11-10",
-      "route": "claude",
-      "duration_s": 2139,
-      "finished_at": "2026-11-10T05:43:54+00:00",
-      "durations_s": {
-        "nieuws": 231,
-        "artikelen": 510,
-        "krant": 91,
-        "achtergronden_1": 277,
-        "podcast": 332,
-        "publiceren": 39,
-        "achtergronden_2": 659
-      }
-    },
     {
       "date": "2026-11-11",
       "route": "claude",
@@ -311,6 +296,21 @@
         "publiceren": 36,
         "achtergronden_2": 570
       }
+    },
+    {
+      "date": "2026-11-30",
+      "route": "claude",
+      "duration_s": 2188,
+      "finished_at": "2026-11-30T05:44:56+00:00",
+      "durations_s": {
+        "nieuws": 682,
+        "artikelen": 11,
+        "krant": 78,
+        "achtergronden_1": 207,
+        "podcast": 434,
+        "publiceren": 38,
+        "achtergronden_2": 738
+      }
     }
   ],
   "default_duration_s": 2700,
@@ -346,14 +346,30 @@
     {
       "step": "achtergronden_2",
       "at": "2026-11-30T05:32:38+00:00"
+    },
+    {
+      "step": "klaar",
+      "at": "2026-11-30T05:44:56+00:00"
     }
   ],
-  "status": "running",
+  "status": "done",
   "date": "2026-11-30",
-  "step": "achtergronden (ronde 2)",
-  "step_index": 6,
-  "progress": 86,
+  "step": "klaar",
+  "step_index": 7,
+  "progress": 100,
   "started_at": "2026-11-30T05:08:28+00:00",
-  "finished_at": null,
-  "error": null
+  "finished_at": "2026-11-30T05:44:56+00:00",
+  "duration_s": 2188,
+  "error": null,
+  "durations_s": {
+    "nieuws": 682,
+    "artikelen": 11,
+    "krant": 78,
+    "achtergronden_1": 207,
+    "podcast": 434,
+    "publiceren": 38,
+    "achtergronden_2": 738
+  },
+  "krant_url": "https://macpac312.github.io/dagkrant-podcast/2026-11-30.html",
+  "laatste_url": "https://macpac312.github.io/dagkrant-podcast/laatste.html"
 }
