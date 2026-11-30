@@ -1,0 +1,16 @@
+{
+  "title": "Hoeveel bespaart prompt caching in Claude Code? Een engineer meet het na",
+  "summary": "Een praktijkverslag over cache-hits, kosten en snelheid bij dagelijks gebruik van Claude Code.\n\nEen Japanse engineer in zijn derde werkjaar mat hoeveel prompt caching oplevert bij het werken met Claude Code. Het verslag op note laat zien hoe cache-hits de kosten en wachttijd beïnvloeden.",
+  "sources": [
+    "https://note.com/famous_ixia5663/n/n7953b80527c2?hl=en"
+  ],
+  "topic": "claude-desktop",
+  "kind": "claude-desktop",
+  "datum_iso": "2026-11-30",
+  "slug": "hoeveel-bespaart-prompt-caching-in-claude-code-een-engineer-",
+  "tts_slug": "hoeveel-bespaart-prompt-caching-in-claude-code-een-engineer-",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-11-30T05:42:01",
+  "size_kb": 12
+}
