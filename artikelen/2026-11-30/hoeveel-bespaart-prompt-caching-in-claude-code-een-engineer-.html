@@ -1,0 +1,35 @@
+<figure class="reader-hero"><img src="https://assets.st-note.com/production/uploads/images/342677395/rectangle_large_type_2_6af206798955566f7de5cf6ddc6092c8.jpg?fit=bounds&amp;quality=85&amp;width=1280" alt="Measuring Prompt Caching in Claude Code｜しゅごまる" decoding="async" referrerpolicy="no-referrer-when-downgrade"></figure>
+<h1>Measuring Prompt Caching in Claude Code｜しゅごまる</h1>
+<p>Thank you very much for taking an interest and reading this post!</p>
+<p>After graduating from university, I joined an IT company as a new graduate and am currently in my third year as an engineer. At work, I&#x27;m involved in development using AI.</p>
+<p>This time, I ran hands-on tests to examine some points of interest when using Claude Code. I would be very happy if this helps deepen the understanding of anyone considering using Claude Code.</p>
+<h2>Do you think it&#x27;s rereading everything from scratch every single time?</h2>
+<p>When using Claude Code, a question suddenly comes to mind.</p>
+<p>Every time I ask a question, is it rereading and comprehending everything from square one—both CLAUDE.md and the tool descriptions?</p>
+<p>If that were the case, repeating similar questions would be quite wasteful, wouldn&#x27;t it?</p>
+<p>In fact, it doesn&#x27;t reread everything. The parts that are the same as last time are reused through a mechanism called &quot;prompt caching.&quot;</p>
+<p>Prompt caching is a mechanism that reuses the identical portion from the beginning of a prompt for a certain period of time. The official documentation also states that &quot;caches are evaluated based on prefix matching from the beginning.&quot; It compares sequentially from the start and reuses everything up to the point where they match. Once a difference appears, everything after that point is processed all over again.</p>
+<p>Does it really behave like that? Well, let&#x27;s actually test it out.</p>
+<h2>How to Run the Test</h2>
+<p>First, I prepared a test project and wrote a fictional specification in CLAUDE.md. It was about 18 KB, quite a decent volume. Including Claude Code itself, the fixed context sent every time came out to around 26,800 tokens in total.</p>
+<p>All that&#x27;s left is to run it from the command line like this and look at the resulting JSON.</p>
+<p>cache_read_input_tokens: The amount successfully read from the cache (the amount previously saved that was used as-is; this state is called a &quot;hit&quot;)</p>
+<p>&quot;Roughly speaking, writing means &#x27;saving&#x27;, and reading means &#x27;reusing&#x27;.&quot;</p>
+<p>By tracking these two numbers, you can clearly see when the cache was effective and when it missed.</p>
+<p>By the way, anyone on a paid plan that includes Claude Code (Pro/Max/Team/Enterprise) can try this method without any extra charges. Please note that only the Free plan cannot use Claude Code itself. For this test, I&#x27;m using the Pro plan.</p>
+<h2>Now, let me share the results.</h2>
+<p>I ran five tests, tweaking the conditions slightly each time.</p>
+<p>*The cost conversion is a reference value calculated based on API pricing. It does not reflect actual charges under the Pro plan. Here is the source of the numbers as well. This is the actual JSON returned from the third run. The read and write figures appear directly inside usage.</p>
+<p>When run under the exact same conditions as the second run, cache write was 0 tokens and cache read was 26,838 tokens. The entire fixed context was read from the cache. The cost conversion was also $0.00336, about 1/21 of the first run.</p>
+<p>Just doing the exact same thing one more time makes this much of a difference.</p>
+<p>Also, what surprised me most this time was the fourth run.</p>
+<p>I changed just a single character somewhere near the middle of CLAUDE.md.</p>
+<p>As a result, read tokens dropped from 26,838 to 11,307, while write tokens jumped back up to 15,532.</p>
+<p>In other words, everything in the cache after the edited spot became completely unusable. It compares from the beginning in order, and everything after the point of difference must be redone from scratch. That single character made the phrase 前方一致 (prefix match) from the official documentation completely click for me.</p>
+<p>Conversely, only what comes after the modified portion breaks. If you&#x27;re just appending to the end of CLAUDE.md, everything before it remains intact, keeping the impact minimal.</p>
+<h2>Two more things I learned from measuring</h2>
+<p><strong>The first is that there seemed to be a kind of &quot;lower limit&quot; on reads.</strong></p>
+<p>From the second run onward, read tokens never dropped below 11,307 across all runs. Even on the initial run, 9,443 tokens were read.</p>
+<p>I assume this is because parts shared across all projects—such as Claude Code&#x27;s own system prompt and tool definitions—are cached (this is just my speculation). Even without preparing your own documents, simply using Claude Code means you already benefit from caching to some extent.</p>
+<p>Under the exact same conditions as the fifth run, I tried executing again after waiting more than 6 minutes. The result was 0 write tokens and 26,836 read tokens—a full hit once again. The cost conversion was also $0.00327.</p>
+<p class="bg-footer">Bron: <a href="https://note.com/famous_ixia5663/n/n7953b80527c2?hl=en" target="_blank" rel="noopener">note.com</a></p>
