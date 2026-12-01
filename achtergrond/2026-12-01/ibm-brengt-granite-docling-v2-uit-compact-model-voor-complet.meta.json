@@ -1,0 +1,16 @@
+{
+  "title": "IBM brengt Granite Docling V2 uit: compact model voor complete documentconversie",
+  "summary": "Kleine vision-language-modellen zetten documenten in één stap om naar gestructureerde tekst, tabellen inbegrepen.\n\nOp de Hugging Face-blog presenteert IBM Granite Docling V2, een familie compacte vision-language-modellen voor end-to-end documentconversie: van pdf of scan naar gestructureerde tekst, inclusief tabellen en opmaak.\n\nDe modellen zijn klein genoeg om lokaal te draaien.",
+  "sources": [
+    "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"
+  ],
+  "topic": "aitech",
+  "kind": "aitech",
+  "datum_iso": "2026-12-01",
+  "slug": "ibm-brengt-granite-docling-v2-uit-compact-model-voor-complet",
+  "tts_slug": "ibm-brengt-granite-docling-v2-uit-compact-model-voor-complet",
+  "archive_hits": 0,
+  "has_visuals": true,
+  "generated_at": "2026-12-01T05:36:56",
+  "size_kb": 16
+}

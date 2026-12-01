@@ -1,0 +1,16 @@
+{
+  "title": "Simon Willison bouwt ‘Week Progress’: zie hoe snel je je Claude-limiet opmaakt",
+  "summary": "Claude Code toont het verbruik als percentage, maar niet hoe dat zich verhoudt tot de tijd tot de reset. Willison bouwde er een klein hulpmiddel voor.\n\nOntwikkelaar Simon Willison heeft een kleine webtool gebouwd, ‘Week Progress’, die laat zien hoe ver je in je wekelijkse Anthropic-limiet zit ten opzichte van de tijd. Zijn abonnementslimiet reset elke woensdag om 11.00 uur, maar Claude Code rapporteert verbruik alleen als percentage. ‘Ik zit op 72% van mijn tegoed en het is maandag 14.30 uur’, s",
+  "sources": [
+    "https://simonwillison.net/2026/Nov/30/week-progress/"
+  ],
+  "topic": "claude-desktop",
+  "kind": "claude-desktop",
+  "datum_iso": "2026-12-01",
+  "slug": "simon-willison-bouwt-week-progress-zie-hoe-snel-je-je-claude",
+  "tts_slug": "simon-willison-bouwt-week-progress-zie-hoe-snel-je-je-claude",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-01T05:36:56",
+  "size_kb": 10
+}
