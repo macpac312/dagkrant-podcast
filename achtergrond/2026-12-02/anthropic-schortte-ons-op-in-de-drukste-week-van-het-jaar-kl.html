@@ -1,0 +1,81 @@
+<div style="margin:-1.5rem -2rem 1.5rem;overflow:hidden;max-height:220px;position:relative"><img src="https://weli.dev/images/social_card_bg_hu_656ba5a49c23f352.webp" alt="" loading="lazy" style="width:100%;object-fit:cover;display:block" onerror="this.parentElement.style.display='none'"><div style="position:absolute;bottom:.4rem;right:.6rem;font-size:.55rem;background:rgba(0,0,0,.6);color:#fff;padding:2px 8px;border-radius:3px">© weli.dev</div></div><ul class="bg-bullets">
+<li>Anthropic blokkeerde de API-toegang van weli.dev in de week na Black Friday, zonder uitleg.</li>
+<li>Een week eerder waarschuwde de inferentieprovider voor verkeer dat op distillation leek: de testsuite.</li>
+<li>Het bedrijf bood een eigen sleutel, logs en een gesprek aan, maar kreeg geen antwoord.</li>
+<li>Het stuk haalde op Hacker News ruim 450 punten: afhankelijkheid van één modelaanbieder is een bedrijfsrisico.</li>
+</ul>
+<div class="ns-viz"><div class="ns-viz-title">📊 De zaak in cijfers</div>
+<div class="ns-viz-stats">
+<div class="ns-viz-stat"><div class="ns-viz-stat-value ns-viz-count" data-target="450" data-suffix="+">450+</div><div class="ns-viz-stat-label">Hacker News-punten</div></div>
+<div class="ns-viz-stat"><div class="ns-viz-stat-value ns-viz-count" data-target="336">336</div><div class="ns-viz-stat-label">Reacties</div></div>
+<div class="ns-viz-stat"><div class="ns-viz-stat-value ns-viz-count" data-target="24">24</div><div class="ns-viz-stat-label">Uur om uitleg te geven</div></div>
+<div class="ns-viz-stat"><div class="ns-viz-stat-value ns-viz-count" data-target="7">7</div><div class="ns-viz-stat-label">Dagen stilte na het antwoord</div></div>
+</div></div>
+<h5>Een blokkade op het slechtste moment</h5>
+<p>Voor webwinkels is de week na Black Friday de drukste van het jaar: klanten vragen waar hun bestelling blijft, sturen retouren in en eisen terugbetalingen. Weli.dev bouwt een AI-supportagent die precies dat werk uit handen neemt, en draait daarvoor op een Claude-model van Anthropic. Volgens de blog van het bedrijf hield dat model op een middag op met antwoorden. Er was geen e-mail vooraf en geen toelichting achteraf; elk verzoek kreeg dezelfde regel terug, en die ene regel is volgens de auteur nog steeds de enige uitleg. Een week eerder had de Trust &amp; Safety-afdeling van de inferentieprovider al gemeld dat een deel van het verkeer &#x27;inconsistent met het gebruiksbeleid van Anthropic&#x27; leek. In gewone taal: het zag eruit als distillation, het trainen van een eigen model op de antwoorden van Claude. Weli.dev kreeg 24 uur om te reageren. Het bedrijf zegt zelf geen modellen te trainen en niet eens modellen van eigen makelij te hebben.</p>
+<div class="ns-viz"><div class="ns-viz-title">⏱ Verloop van de opschorting</div>
+<div class="ns-viz-timeline">
+<div class="ns-viz-timeline-item"><div class="ns-viz-timeline-date">een week eerder</div><div>Provider meldt verdacht verkeer; 24 uur om te reageren</div></div>
+<div class="ns-viz-timeline-item"><div class="ns-viz-timeline-date">zelfde middag</div><div>Onderzoek en antwoord binnen enkele uren</div></div>
+<div class="ns-viz-timeline-item"><div class="ns-viz-timeline-date">diezelfde avond</div><div>Tweede brief: code, logs en gesprek aangeboden</div></div>
+<div class="ns-viz-timeline-item"><div class="ns-viz-timeline-date">week daarna</div><div>Geen reactie van Anthropic</div></div>
+<div class="ns-viz-timeline-item"><div class="ns-viz-timeline-date">drukste week</div><div>Claude-model antwoordt niet meer</div></div>
+</div></div>
+<h5>Waarom een testsuite op distillation lijkt</h5>
+<p>Wat de geautomatiseerde filters volgens weli.dev markeerden, was de eigen testsuite. Voor elke wijziging aan de agent draait het team een vaste set gescripte supportgesprekken, meerdere keren, op de huidige en de aangepaste versie, waarna een model de antwoorden beoordeelt. Zo vang je een regressie voordat een klant van een webwinkel er last van heeft. Van buitenaf is dat patroon lastig te onderscheiden van het oogsten van modeluitvoer: veel bijna identieke prompts, in salvo&#x27;s, op een rij. Dat is het wezenlijke dilemma van misbruikdetectie. Aanbieders van grote taalmodellen hebben goede redenen om distillation tegen te gaan, want het is een manier om de investering van een concurrent af te romen. Maar de signalen waarop ze letten, volume, herhaling en structuur, zijn ook het handschrift van elke serieuze evaluatiepijplijn. Het bedrijf zegt dat het juist die vraag stelde: hoe herkent Anthropic dit verkeer als evaluatie? Het bood een aparte sleutel aan die op een allowlist kon, plus metadata.</p>
+<div class="ns-viz ns-viz-mech" data-autoplay="0">
+<div class="ns-viz-title">🔬 Hoe verdacht verkeer een account kan raken</div>
+<div class="ns-viz-mech-subtitle">Van testsuite naar opschorting: een keten van geautomatiseerde signalen</div>
+<div class="ns-viz-mech-pills"><button class="ns-viz-mech-pill active" data-fase="0"><span class="num">1</span><span class="label">Testsuite</span></button><button class="ns-viz-mech-pill" data-fase="1"><span class="num">2</span><span class="label">Detectie</span></button><button class="ns-viz-mech-pill" data-fase="2"><span class="num">3</span><span class="label">Waarschuwing</span></button><button class="ns-viz-mech-pill" data-fase="3"><span class="num">4</span><span class="label">Opschorting</span></button></div>
+<div class="ns-viz-mech-stages">
+<div class="ns-viz-mech-fase active" data-fase="0">
+    <div class="ns-viz-mech-illu"><svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg"><defs><marker id="mk0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker></defs><rect x="30" y="55" width="100" height="70" rx="9" fill="#7c3aed" fill-opacity=".14" stroke="#7c3aed" stroke-width="1.8"/><text x="80" y="86" text-anchor="middle" font-size="12" font-weight="700" fill="#7c3aed">Testsuite</text><text x="80" y="104" text-anchor="middle" font-size="10" fill="#44403c">vaste scripts</text><line x1="132" y1="90" x2="187" y2="90" stroke="#7c3aed" stroke-width="2.5" marker-end="url(#mk0)"/><rect x="190" y="55" width="100" height="70" rx="9" fill="#a78bfa" fill-opacity=".14" stroke="#a78bfa" stroke-width="1.8"/><text x="240" y="86" text-anchor="middle" font-size="12" font-weight="700" fill="#7c3aed">Claude API</text><text x="240" y="104" text-anchor="middle" font-size="10" fill="#44403c">veel prompts</text><text x="160" y="172" text-anchor="middle" font-size="10.5" font-style="italic" fill="#7c3aed">Burst van bijna identieke verzoeken</text></svg></div>
+    <div class="ns-viz-mech-info">
+      <h6>Testsuite</h6>
+      <p class="korte">Het team draait vaste gesprekken, meerdere keren per versie.</p>
+      <p class="uitleg">Elke wijziging aan de supportagent wordt getest met scripts op oud en nieuw gedrag, waarna een model de uitkomsten beoordeelt. Dat levert bursts van gelijkende prompts op.</p>
+    </div>
+  </div>
+<div class="ns-viz-mech-fase" data-fase="1">
+    <div class="ns-viz-mech-illu"><svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg"><defs><marker id="mk0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker></defs><rect x="10" y="55" width="90" height="70" rx="9" fill="#7c3aed" fill-opacity=".14" stroke="#7c3aed" stroke-width="1.8"/><text x="55" y="86" text-anchor="middle" font-size="12" font-weight="700" fill="#7c3aed">API-verkeer</text><text x="55" y="104" text-anchor="middle" font-size="10" fill="#44403c">bursts</text><line x1="102" y1="90" x2="112" y2="90" stroke="#7c3aed" stroke-width="2.5" marker-end="url(#mk0)"/><rect x="115" y="55" width="90" height="70" rx="9" fill="#a78bfa" fill-opacity=".14" stroke="#a78bfa" stroke-width="1.8"/><text x="160" y="86" text-anchor="middle" font-size="12" font-weight="700" fill="#7c3aed">Filter</text><text x="160" y="104" text-anchor="middle" font-size="10" fill="#44403c">patroon</text><line x1="207" y1="90" x2="217" y2="90" stroke="#7c3aed" stroke-width="2.5" marker-end="url(#mk0)"/><rect x="220" y="55" width="90" height="70" rx="9" fill="#7c3aed" fill-opacity=".14" stroke="#7c3aed" stroke-width="1.8"/><text x="265" y="86" text-anchor="middle" font-size="12" font-weight="700" fill="#7c3aed">Trust &amp; Safety</text><text x="265" y="104" text-anchor="middle" font-size="10" fill="#44403c">melding</text><text x="160" y="172" text-anchor="middle" font-size="10.5" font-style="italic" fill="#7c3aed">Patroon zonder context</text></svg></div>
+    <div class="ns-viz-mech-info">
+      <h6>Detectie</h6>
+      <p class="korte">Automatische filters zien volume en herhaling.</p>
+      <p class="uitleg">Het patroon lijkt op systematisch uitlezen van modelantwoorden. Een inferentieprovider signaleert het en meldt het aan het eigen Trust &amp; Safety-team.</p>
+    </div>
+  </div>
+<div class="ns-viz-mech-fase" data-fase="2">
+    <div class="ns-viz-mech-illu"><svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg"><defs><marker id="mk0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker></defs><rect x="30" y="55" width="100" height="70" rx="9" fill="#7c3aed" fill-opacity=".14" stroke="#7c3aed" stroke-width="1.8"/><text x="80" y="86" text-anchor="middle" font-size="12" font-weight="700" fill="#7c3aed">Provider</text><text x="80" y="104" text-anchor="middle" font-size="10" fill="#44403c">e-mail</text><line x1="132" y1="90" x2="187" y2="90" stroke="#7c3aed" stroke-width="2.5" marker-end="url(#mk0)"/><rect x="190" y="55" width="100" height="70" rx="9" fill="#a78bfa" fill-opacity=".14" stroke="#a78bfa" stroke-width="1.8"/><text x="240" y="86" text-anchor="middle" font-size="12" font-weight="700" fill="#7c3aed">Weli.dev</text><text x="240" y="104" text-anchor="middle" font-size="10" fill="#44403c">antwoord</text><text x="160" y="172" text-anchor="middle" font-size="10.5" font-style="italic" fill="#7c3aed">Twee kanten, geen terugkoppeling</text></svg></div>
+    <div class="ns-viz-mech-info">
+      <h6>Waarschuwing</h6>
+      <p class="korte">De klant krijgt 24 uur om het verkeer uit te leggen.</p>
+      <p class="uitleg">Weli.dev antwoordde binnen enkele uren en bood code, logs, een aparte allowlist-sleutel en een gesprek aan. Een reactie bleef volgens het bedrijf uit.</p>
+    </div>
+  </div>
+<div class="ns-viz-mech-fase" data-fase="3">
+    <div class="ns-viz-mech-illu"><svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg"><defs><marker id="mk0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker></defs><rect x="10" y="55" width="90" height="70" rx="9" fill="#7c3aed" fill-opacity=".14" stroke="#7c3aed" stroke-width="1.8"/><text x="55" y="86" text-anchor="middle" font-size="12" font-weight="700" fill="#7c3aed">Aanvraag</text><text x="55" y="104" text-anchor="middle" font-size="10" fill="#44403c">elk verzoek</text><line x1="102" y1="90" x2="112" y2="90" stroke="#7c3aed" stroke-width="2.5" marker-end="url(#mk0)"/><rect x="115" y="55" width="90" height="70" rx="9" fill="#a78bfa" fill-opacity=".14" stroke="#a78bfa" stroke-width="1.8"/><text x="160" y="86" text-anchor="middle" font-size="12" font-weight="700" fill="#7c3aed">Geblokkeerd</text><text x="160" y="104" text-anchor="middle" font-size="10" fill="#44403c">dezelfde regel</text><line x1="207" y1="90" x2="217" y2="90" stroke="#7c3aed" stroke-width="2.5" marker-end="url(#mk0)"/><rect x="220" y="55" width="90" height="70" rx="9" fill="#7c3aed" fill-opacity=".14" stroke="#7c3aed" stroke-width="1.8"/><text x="265" y="86" text-anchor="middle" font-size="12" font-weight="700" fill="#7c3aed">Webwinkels</text><text x="265" y="104" text-anchor="middle" font-size="10" fill="#44403c">zonder agent</text><text x="160" y="172" text-anchor="middle" font-size="10.5" font-style="italic" fill="#7c3aed">Eén foutregel, geen uitleg</text></svg></div>
+    <div class="ns-viz-mech-info">
+      <h6>Opschorting</h6>
+      <p class="korte">Het model antwoordt niet meer, midden in het hoogseizoen.</p>
+      <p class="uitleg">Elke aanvraag komt terug met dezelfde regel. Voor klanten van weli.dev, webwinkels met een stortvloed aan vragen, valt de automatische ondersteuning weg.</p>
+    </div>
+  </div>
+</div>
+<div class="ns-viz-mech-controls">
+  <button class="ns-viz-mech-prev" title="Vorige fase">◀</button>
+  <button class="ns-viz-mech-play" title="Auto-play"><span class="play-icon">▶</span></button>
+  <button class="ns-viz-mech-next" title="Volgende fase">▶</button>
+  <span class="ns-viz-mech-progress">1/4</span>
+</div>
+</div>
+<blockquote>Het is moeilijk een negatief te bewijzen, dus ik bood alles aan wat ik had: onze code, lokale logs, productielogs en een gesprek.</blockquote>
+<h5>Gevolgen: een leverancier die je niet kunt bellen</h5>
+<p>Voor de sector is de les dubbel. Wie een product bouwt op één modelleverancier, heeft een enkelvoudig storingspunt dat niet technisch maar bestuurlijk is: een beleidsbesluit of een filter kan je bedrijf plat leggen. Voor Nederlandse en Europese aanbieders van AI-diensten pleit dat voor multi-modelarchitecturen en voor contractuele afspraken over escalatie, ook al hebben kleine klanten daar weinig onderhandelingsmacht. Dat de zaak op Hacker News ruim 450 punten en 336 reacties haalde, laat zien hoe herkenbaar dit is. Tegelijk is er een tweede kant: we horen slechts één partij. Anthropic heeft niet publiekelijk gereageerd in het bronmateriaal, en misbruikbestrijding is lastig uit te leggen zonder detectiemethoden prijs te geven. Aanverwant nieuws laat zien hoe fel de strijd om data en modeluitvoer is: het Nederlandse Icecat eist €155 miljoen van OpenAI omdat GPTbot tot 1,4 miljoen keer per dag pagina&#x27;s zou hebben opgevraagd. Toegang tot data, en tot modellen, wordt overal strenger bewaakt.</p>
+<div class="ns-viz"><div class="ns-viz-title">🔄 Wat weli.dev vroeg</div>
+<div class="ns-viz-scenario">
+<div class="ns-viz-scenario-side ns-viz-scenario-before"><h6>VOOR</h6><p>Evaluatieverkeer dat op distillation lijkt, wordt automatisch gemarkeerd en kan leiden tot opschorting zonder duidelijke route voor verweer.</p></div>
+<div class="ns-viz-scenario-arrow">→</div>
+<div class="ns-viz-scenario-side ns-viz-scenario-after"><h6>NA</h6><p>Een aparte, aangemelde evaluatiesleutel met metadata, zodat testverkeer op een allowlist staat en niet meer wordt aangezien voor het uitlezen van modellen.</p></div>
+</div></div>
+<h5>Conclusie</h5>
+<p>Of Anthropic hier terecht of onterecht handelde, valt op basis van één blog niet te beoordelen. Wel is de kern helder: geautomatiseerde handhaving zonder snelle menselijke beroepsroute is voor bedrijven die erop bouwen een operationeel risico. Aanbieders doen er goed aan evaluatieverkeer een formele plek te geven. Afnemers doen er goed aan hun afhankelijkheid te spreiden voordat het hoogseizoen komt.</p><div style="margin:1.4rem 0 .8rem;border-radius:8px;overflow:hidden;background:var(--bg2);border:1px solid var(--border)"><a href="https://www.youtube.com/watch?v=vQx0NAkGtnQ" target="_blank" style="display:flex;align-items:center;gap:.8rem;padding:.7rem;text-decoration:none;color:inherit"><img src="https://img.youtube.com/vi/vQx0NAkGtnQ/mqdefault.jpg" style="width:120px;height:68px;object-fit:cover;border-radius:4px;flex-shrink:0" onerror="this.parentElement.parentElement.style.display='none'"><div><div style="font-size:.65rem;color:var(--t3);margin-bottom:.25rem">&#9654; YouTube</div><div style="font-size:.85rem;font-weight:600;line-height:1.3">'Anthropic schortte ons op in de drukste week van het jaar': klacht van ontwikkelaar trekt veel aandacht 2026</div></div></a></div><div class="bg-footer" style="margin-top:1.5rem;padding-top:.8rem;border-top:1px solid var(--border)"><strong>Bronnen:</strong> <a href="https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/" target="_blank" style="color:var(--accent)">weli.dev ↗</a></div>

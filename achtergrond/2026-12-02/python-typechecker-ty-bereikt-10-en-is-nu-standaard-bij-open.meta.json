@@ -1,0 +1,16 @@
+{
+  "title": "Python-typechecker ty bereikt 1.0 en is nu standaard bij OpenAI",
+  "summary": "Astral raadt ty aan voor productie; migratie leverde bij OpenAI een mediane versnelling van 24 keer op.\n\nAstral's snelle typechecker voor Python, ty, heeft versie 1.0 bereikt en wordt nu aanbevolen voor productie, schrijft Simon Willison. Ty is de standaard en meest gebruikte typechecker bij OpenAI, voor vele miljoenen regels kritische Python-code. De migratie leverde intern een mediane versnelling van 24 keer op.",
+  "sources": [
+    "https://simonwillison.net/2026/Dec/1/ty/"
+  ],
+  "topic": "aitech",
+  "kind": "aitech",
+  "datum_iso": "2026-12-02",
+  "slug": "python-typechecker-ty-bereikt-10-en-is-nu-standaard-bij-open",
+  "tts_slug": "python-typechecker-ty-bereikt-10-en-is-nu-standaard-bij-open",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-02T05:37:56",
+  "size_kb": 11
+}

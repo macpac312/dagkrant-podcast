@@ -1,0 +1,73 @@
+<ul class="bg-bullets">
+<li>Astral's typechecker ty bereikt versie 1.0 en wordt aanbevolen voor productie.</li>
+<li>Bij OpenAI is ty de standaard voor vele miljoenen regels kritische Python-code.</li>
+<li>De migratie gaf een mediane versnelling van 24 keer en 73 procent minder piekgeheugen.</li>
+<li>Snelle tooling verschuift het debat van "typen of niet" naar "welke checker".</li>
+</ul>
+<div class="ns-viz"><div class="ns-viz-title">📊 ty 1.0 bij OpenAI</div>
+<div class="ns-viz-stats">
+  <div class="ns-viz-stat"><div class="ns-viz-stat-value ns-viz-count" data-target="24" data-suffix="x">24x</div><div class="ns-viz-stat-label">Mediane versnelling</div></div>
+  <div class="ns-viz-stat"><div class="ns-viz-stat-value ns-viz-count" data-target="73" data-suffix="%">73%</div><div class="ns-viz-stat-label">Minder piekgeheugen</div></div>
+  <div class="ns-viz-stat"><div class="ns-viz-stat-value ns-viz-count" data-target="1" data-suffix=".0">1.0</div><div class="ns-viz-stat-label">Productieklare versie</div></div>
+</div></div>
+<h5>Een snelle checker wordt volwassen</h5>
+<p>Astral, het bedrijf achter de Python-tools uv en Ruff, heeft versie 1.0 van ty uitgebracht en raadt die nu aan voor productiegebruik, schrijft Simon Willison op 1 december 2026. Ty is bij OpenAI de standaard en de meest gebruikte typechecker, met dekking voor vele miljoenen regels kritische Python-code. De migratie leverde intern een mediane versnelling van 24 keer op en 73 procent minder piekgeheugen. Het zijn cijfers van OpenAI en Astral zelf, en een mediaan zegt niets over de uitschieters; maar de ordegrootte is veelzeggend. Een typecontrole die van minuten naar seconden gaat, verandert van een stap die je in de CI-pijplijn uitstelt in iets wat je bij elke toetsaanslag in de editor draait.</p>
+<div class="ns-viz"><div class="ns-viz-title">📏 Geheugenbesparing</div>
+<div class="ns-viz-gauge">
+  <svg viewBox="0 0 200 110">
+    <path d="M 20 100 A 80 80 0 0 1 180 100" stroke="#e5e7eb" stroke-width="14" fill="none" stroke-linecap="round"/>
+    <path d="M 20 100 A 80 80 0 0 1 180 100" stroke="#7c3aed" stroke-width="14" fill="none" stroke-linecap="round" class="ns-viz-gauge-arc" style="--off:68"/>
+  </svg>
+  <div class="ns-viz-gauge-val">-73%</div>
+  <div class="ns-viz-gauge-label">Piekgeheugen na migratie naar ty (OpenAI, intern)</div>
+</div></div>
+<div class="ns-viz ns-viz-mech" data-autoplay="0">
+<div class="ns-viz-title">🔬 Hoe een typechecker werkt</div>
+<div class="ns-viz-mech-subtitle">Van broncode naar foutmelding, zonder de code uit te voeren</div>
+<div class="ns-viz-mech-pills">
+  <button class="ns-viz-mech-pill active" data-fase="0"><span class="num">1</span><span class="label">Inlezen</span></button>
+  <button class="ns-viz-mech-pill" data-fase="1"><span class="num">2</span><span class="label">Afleiden</span></button>
+  <button class="ns-viz-mech-pill" data-fase="2"><span class="num">3</span><span class="label">Controleren</span></button>
+  <button class="ns-viz-mech-pill" data-fase="3"><span class="num">4</span><span class="label">Melden</span></button>
+</div>
+<div class="ns-viz-mech-stages">
+  <div class="ns-viz-mech-fase active" data-fase="0">
+    <div class="ns-viz-mech-illu"><svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg"><rect width="320" height="200" fill="#f5f5f4"/><rect x="30" y="40" width="110" height="120" rx="8" fill="#fff" stroke="#7c3aed" stroke-width="2"/><text x="42" y="65" font-size="10" font-family="monospace" fill="#7c3aed">def prijs(x: int):</text><text x="42" y="85" font-size="10" font-family="monospace" fill="#44403c">  return x * 1.21</text><text x="42" y="105" font-size="10" font-family="monospace" fill="#44403c">prijs("12")</text><line x1="145" y1="100" x2="185" y2="100" stroke="#7c3aed" stroke-width="2.5"/><circle cx="225" cy="70" r="12" fill="#7c3aed"/><circle cx="200" cy="120" r="10" fill="#a78bfa"/><circle cx="250" cy="120" r="10" fill="#a78bfa"/><line x1="225" y1="82" x2="200" y2="110" stroke="#7c3aed"/><line x1="225" y1="82" x2="250" y2="110" stroke="#7c3aed"/><text x="225" y="170" text-anchor="middle" font-size="11" font-weight="700" fill="#7c3aed">Syntaxisboom</text></svg></div>
+    <div class="ns-viz-mech-info"><h6>Inlezen</h6><p class="korte">De checker leest de code en bouwt een boomstructuur van het programma.</p><p class="uitleg">Elke functie, variabele en import wordt een knoop in de boom. Dit gebeurt zonder de code uit te voeren, vandaar "statische analyse".</p></div>
+  </div>
+  <div class="ns-viz-mech-fase" data-fase="1">
+    <div class="ns-viz-mech-illu"><svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg"><rect width="320" height="200" fill="#f5f5f4"/><rect x="30" y="70" width="80" height="50" rx="9" fill="#7c3aed" fill-opacity=".13" stroke="#7c3aed" stroke-width="1.8"/><text x="70" y="100" text-anchor="middle" font-size="12" font-weight="700" fill="#7c3aed">x</text><line x1="115" y1="95" x2="165" y2="95" stroke="#7c3aed" stroke-width="2.5"/><rect x="170" y="70" width="120" height="50" rx="9" fill="#a78bfa" fill-opacity=".13" stroke="#a78bfa" stroke-width="1.8"/><text x="230" y="100" text-anchor="middle" font-size="12" font-weight="700" fill="#7c3aed">int | float</text><text x="160" y="160" text-anchor="middle" font-size="11" fill="#44403c">Type uit annotaties en gebruik</text></svg></div>
+    <div class="ns-viz-mech-info"><h6>Afleiden</h6><p class="korte">Het type van elke waarde wordt uit annotaties en gebruik afgeleid.</p><p class="uitleg">Waar de programmeur niets noteert, probeert de checker het type te herleiden. Hoe slimmer en sneller dit gaat, hoe bruikbaarder de checker in een groot project.</p></div>
+  </div>
+  <div class="ns-viz-mech-fase" data-fase="2">
+    <div class="ns-viz-mech-illu"><svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg"><rect width="320" height="200" fill="#f5f5f4"/><rect x="30" y="60" width="100" height="60" rx="9" fill="#7c3aed" fill-opacity=".13" stroke="#7c3aed" stroke-width="1.8"/><text x="80" y="95" text-anchor="middle" font-size="12" font-weight="700" fill="#7c3aed">verwacht: int</text><rect x="190" y="60" width="100" height="60" rx="9" fill="#dc2626" fill-opacity=".12" stroke="#dc2626" stroke-width="1.8"/><text x="240" y="95" text-anchor="middle" font-size="12" font-weight="700" fill="#dc2626">gekregen: str</text><text x="160" y="97" text-anchor="middle" font-size="22" font-weight="700" fill="#dc2626">≠</text></svg></div>
+    <div class="ns-viz-mech-info"><h6>Controleren</h6><p class="korte">Verwacht en werkelijk type worden naast elkaar gelegd.</p><p class="uitleg">Past een tekst op een plek waar een getal hoort, dan is dat een fout, ook als het programma pas weken later in productie zou crashen.</p></div>
+  </div>
+  <div class="ns-viz-mech-fase" data-fase="3">
+    <div class="ns-viz-mech-illu"><svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg"><rect width="320" height="200" fill="#f5f5f4"/><rect x="40" y="40" width="240" height="120" rx="8" fill="#fff" stroke="#7c3aed" stroke-width="2"/><rect x="40" y="40" width="240" height="22" rx="8" fill="#7c3aed"/><text x="52" y="56" font-size="10" fill="#fff">editor / CI</text><text x="55" y="90" font-size="10" font-family="monospace" fill="#dc2626">fout: str is geen int (regel 3)</text><text x="55" y="115" font-size="10" font-family="monospace" fill="#44403c">1 fout, 0,2 s</text></svg></div>
+    <div class="ns-viz-mech-info"><h6>Melden</h6><p class="korte">De fout verschijnt in de editor of in de bouwpijplijn.</p><p class="uitleg">Bij OpenAI draait ty over vele miljoenen regels kritische code. Een mediaan van 24 keer sneller betekent dat de terugkoppeling bijna direct komt.</p></div>
+  </div>
+</div>
+<div class="ns-viz-mech-controls">
+  <button class="ns-viz-mech-prev" title="Vorige fase">◀</button>
+  <button class="ns-viz-mech-play" title="Auto-play"><span class="play-icon">▶</span></button>
+  <button class="ns-viz-mech-next" title="Volgende fase">▶</button>
+  <span class="ns-viz-mech-progress">1/4</span>
+</div>
+</div>
+<h5>Waarom snelheid hier telt</h5>
+<p>Python is een dynamisch getypeerde taal, maar grote codebases ontkomen niet aan typeannotaties: ze maken refactoren veiliger en zijn bovendien steeds nuttiger voor AI-codeertools die code schrijven en controleren. Het knelpunt was tot nu toe snelheid en geheugen. Oudere checkers zijn zelf in Python geschreven en schalen slecht bij miljoenen regels; ty komt uit hetzelfde kamp als uv en Ruff, die hun reputatie op snelheid hebben opgebouwd. Dat OpenAI zijn kritische code eraan toevertrouwt, geeft de versie 1.0 meer gewicht dan een eigen aanbeveling. Daarbij komt dat een snelle checker feedback aan codeeragents mogelijk maakt: een agent die in seconden hoort dat zijn wijziging een type schendt, corrigeert zichzelf sneller.</p>
+<blockquote>ty is nu de standaard en meest gebruikte typechecker bij OpenAI.</blockquote>
+<div class="ns-viz"><div class="ns-viz-title">💡 Verklaard</div>
+<div class="ns-viz-concepts">
+  <details class="ns-viz-concept"><summary>Typechecker</summary>
+    <div class="ns-viz-concept-body">Gereedschap dat typeannotaties in Python controleert zonder de code uit te voeren, en fouten meldt voordat het programma draait.</div></details>
+  <details class="ns-viz-concept"><summary>Mediane versnelling</summary>
+    <div class="ns-viz-concept-body">De middelste meting: de helft van de projecten won meer dan 24 keer, de andere helft minder. Uitschieters in beide richtingen blijven mogelijk.</div></details>
+  <details class="ns-viz-concept"><summary>Django-ondersteuning</summary>
+    <div class="ns-viz-concept-body">Ingebouwd, mits het pakket django-types ook is geïnstalleerd.</div></details>
+</div></div>
+<h5>Gevolgen en kanttekeningen</h5>
+<p>Voor ontwikkelaars buiten OpenAI geldt dat 1.0 een signaal van stabiliteit is: Astral belooft productiegeschiktheid, wat teams aanmoedigt hun CI om te zetten. Voor Nederlandse softwarebedrijven die veel Python gebruiken, bijvoorbeeld in data en machine learning, is het een argument om hun checkerkeuze te heroverwegen, vooral waar controles nu minuten duren. De kanttekening is dat de cijfers uit één organisatie komen, en dat frameworks buiten Django mogelijk meer aandacht vragen. Het blijft ook een afhankelijkheid van één commercieel bedrijf, zij het met open tooling.</p>
+<h5>Conclusie</h5>
+<p>De les is niet dat Rust Python verslaat, maar dat de gereedschapslaag onder AI-ontwikkeling snel verschuift. Wie code door modellen laat schrijven, heeft een goedkope, snelle scheidsrechter nodig, en ty is nu een serieuze kandidaat. Dat het bij OpenAI de standaard is, is de beste referentie, maar ook de reden om onafhankelijke metingen op eigen codebases af te wachten.</p><div style="margin:1.4rem 0 .8rem;border-radius:8px;overflow:hidden;background:var(--bg2);border:1px solid var(--border)"><a href="https://www.youtube.com/watch?v=SwL_a-rlYG8" target="_blank" style="display:flex;align-items:center;gap:.8rem;padding:.7rem;text-decoration:none;color:inherit"><img src="https://img.youtube.com/vi/SwL_a-rlYG8/mqdefault.jpg" style="width:120px;height:68px;object-fit:cover;border-radius:4px;flex-shrink:0" onerror="this.parentElement.parentElement.style.display='none'"><div><div style="font-size:.65rem;color:var(--t3);margin-bottom:.25rem">&#9654; YouTube</div><div style="font-size:.85rem;font-weight:600;line-height:1.3">Python-typechecker ty bereikt 1.0 en is nu standaard bij OpenAI 2026</div></div></a></div><div class="bg-footer" style="margin-top:1.5rem;padding-top:.8rem;border-top:1px solid var(--border)"><strong>Bronnen:</strong> <a href="https://simonwillison.net/2026/Dec/1/ty/" target="_blank" style="color:var(--accent)">simonwillison.net ↗</a></div>

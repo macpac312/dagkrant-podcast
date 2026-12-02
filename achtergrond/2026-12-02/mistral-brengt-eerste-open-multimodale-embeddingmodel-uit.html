@@ -1,0 +1,49 @@
+<div style="margin:-1.5rem -2rem 1.5rem;overflow:hidden;max-height:220px;position:relative"><img src="https://the-decoder.com/wp-content/uploads/2026/06/mistral-logo-wall-nano-banana-pro-scaled.jpg" alt="" loading="lazy" style="width:100%;object-fit:cover;display:block" onerror="this.parentElement.style.display='none'"><div style="position:absolute;bottom:.4rem;right:.6rem;font-size:.55rem;background:rgba(0,0,0,.6);color:#fff;padding:2px 8px;border-radius:3px">© the-decoder.com</div></div><ul class="bg-bullets">
+<li>Mistral Multimodal Embed (Clipstral) zet tekst, beeld en video in één vectorruimte.</li>
+<li>Met 1,24 miljard parameters scoort het model bijna aan de top van de open modellen.</li>
+<li>Apache 2.0 en één H100 maken zelfhosting voor bedrijven en Europese overheden haalbaar.</li>
+<li>Het open aanbod zet Google en Chinese labs onder druk in de embeddingmarkt.</li>
+</ul>
+<div class="ns-viz"><div class="ns-viz-title">📊 Clipstral in cijfers</div>
+<div class="ns-viz-stats">
+  <div class="ns-viz-stat"><div class="ns-viz-stat-value ns-viz-count" data-target="1.24" data-suffix=" mrd">1.24 mrd</div><div class="ns-viz-stat-label">Parameters</div></div>
+  <div class="ns-viz-stat"><div class="ns-viz-stat-value ns-viz-count" data-target="37">37</div><div class="ns-viz-stat-label">Benchmarktests</div></div>
+  <div class="ns-viz-stat"><div class="ns-viz-stat-value ns-viz-count" data-target="14">14</div><div class="ns-viz-stat-label">Open modellen vergeleken</div></div>
+  <div class="ns-viz-stat"><div class="ns-viz-stat-value ns-viz-count" data-target="35">35</div><div class="ns-viz-stat-label">Extra talen</div></div>
+</div></div>
+<h5>Eén ruimte voor alles wat je kunt zoeken</h5>
+<p>Mistral heeft zijn eerste open embeddingmodel uitgebracht, en meteen een multimodaal exemplaar. Mistral Multimodal Embed, intern Clipstral genoemd, plaatst afbeeldingen, video en tekst in dezelfde vectorruimte. Een zoekopdracht mag een zin, een foto of een videofragment zijn; de resultaten komen terug in alle drie de formaten. Het model herkent ook dubbele beelden en sorteert afbeeldingen in vrije categorieën zonder extra training. Technisch combineert het een Vision Transformer, een video-encoder en een tekstmodel tot 1,24 miljard parameters, en het verwerkt beeld en video in de oorspronkelijke resolutie en beeldverhouding. Tekst van elke lengte is toegestaan. Voor bedrijven met grote beeld- en videoarchieven, van retailcatalogi tot nieuwsredacties, is dat een praktisch gereedschap.</p>
+<div class="ns-viz"><div class="ns-viz-title">💡 Verklaard</div>
+<div class="ns-viz-concepts">
+  <details class="ns-viz-concept"><summary>Embedding</summary>
+    <div class="ns-viz-concept-body">Een rij getallen die de betekenis van een tekst, foto of video vastlegt. Inhoud die op elkaar lijkt, komt dicht bij elkaar te liggen.</div></details>
+  <details class="ns-viz-concept"><summary>Gedeelde vectorruimte</summary>
+    <div class="ns-viz-concept-body">Eén coördinatenstelsel voor alle formaten: de zin "hond op het strand" ligt dicht bij foto's en clips van honden op het strand, in welke taal de zin ook staat.</div></details>
+  <details class="ns-viz-concept"><summary>Zero-shot classificatie</summary>
+    <div class="ns-viz-concept-body">Beelden indelen in categorieën die je zelf opgeeft, zonder het model daarvoor extra te trainen.</div></details>
+  <details class="ns-viz-concept"><summary>Open weights (Apache 2.0)</summary>
+    <div class="ns-viz-concept-body">Gewichten, code en technisch rapport zijn vrij te gebruiken en te draaien op eigen servers, ook commercieel.</div></details>
+</div></div>
+<h5>Klein model, grote claim</h5>
+<p>De claim waarop de aandacht zich richt: Clipstral zou gelijkwaardig zijn aan systemen van zes keer die omvang. Mistral toetste het model in 37 benchmarks tegen 14 open modellen. Bij retrievaltaken scoorde alleen Qwen3-VL-Embedding hoger, een model van acht miljard parameters. Dat is de basis van het "zes keer"-argument. Let wel: dit zijn de eigen benchmarkresultaten van Mistral, zoals gemeld door The Decoder; onafhankelijke verificatie moet nog volgen. Ook meldt Mistral dat de prestaties in 35 andere talen vrijwel gelijk blijven aan het Engels, en dat teksten in verschillende talen dicht bij beelden en video's met dezelfde inhoud liggen. Voor een Europees bedrijf dat in het Nederlands, Frans of Duits zoekt, is dat meer waard dan een extra punt op een Engelstalige ranglijst.</p>
+<div class="bg-inline-viz">
+<svg viewBox="0 0 220 90" width="220" height="90" aria-label="Parameters in miljarden">
+  <g font-size="9" fill="#a6adc8"><text x="30" y="84">Clipstral</text><text x="130" y="84">Qwen3-VL-Emb.</text></g>
+  <rect x="30" y="62" width="50" height="10" fill="#7c3aed"/>
+  <rect x="130" y="14" width="50" height="58" fill="#fab387"/>
+  <g font-size="10" fill="#cdd6f4" text-anchor="middle"><text x="55" y="56">1,24</text><text x="155" y="10">8</text></g>
+</svg>
+<p style="font-size:.7rem;color:var(--t3);margin-top:.3rem">Modelgrootte in miljard parameters.</p>
+</div>
+<blockquote>Alleen Qwen3-VL-Embedding, met acht miljard parameters, scoorde bij retrieval hoger.</blockquote>
+<div class="ns-viz"><div class="ns-viz-title">⏱ Embeddings bij Mistral en Google</div>
+<div class="ns-viz-timeline">
+  <div class="ns-viz-timeline-item"><div class="ns-viz-timeline-date">mei 2025</div><div>Mistral brengt Codestral Embed uit, alleen voor code, via API</div></div>
+  <div class="ns-viz-timeline-item"><div class="ns-viz-timeline-date">mrt</div><div>Google lanceert Gemini Embedding 2 voor tekst, beeld, video, audio</div></div>
+  <div class="ns-viz-timeline-item"><div class="ns-viz-timeline-date">okt</div><div>Google volgt met open EmbeddingGemma 2, die achterblijft</div></div>
+  <div class="ns-viz-timeline-item"><div class="ns-viz-timeline-date">nu</div><div>Mistral: eerste open, multimodale embedding met Apache 2.0</div></div>
+</div></div>
+<h5>Zelfhosting als strategisch argument</h5>
+<p>Tot nu toe bood Mistral embeddings alleen via zijn API aan; Clipstral is het eerste open exemplaar. Het draait op één Nvidia H100 of H200, wat zelfhosting realistisch maakt. Wie gevoelige archieven heeft, bijvoorbeeld ziekenhuizen, overheden en mediabedrijven, hoeft beelden niet naar een Amerikaanse cloud te sturen. Mistral verdient daarnaast via Mistral Forge, waarmee het het model op bedrijfsdata verfijnt. Tegelijk verwerken ook andere spelers hun databronnen: de rechtszaak waarin Icecat €155 miljoen van OpenAI eist voor het leeghalen van een productdatabase laat zien dat de waarde van gestructureerde inhoud toeneemt, juist nu zoeken en retrieval centraal komen te staan in AI-toepassingen. Google blijft in zijn eigen aanbod open en gesloten combineren, maar loopt volgens de benchmarks achter in de open klasse.</p>
+<h5>Conclusie</h5>
+<p>Embeddingmodellen zijn het onzichtbare fundament van zoeken, aanbevelen en retrieval-augmented generation, en juist dat fundament is nu open en Europees verkrijgbaar. Dat versterkt Mistrals positie als alternatief voor Amerikaanse en Chinese labs. De kanttekening: de benchmarks komen van de maker zelf en andere modellen kunnen binnen enkele maanden weer voorbijsteken. Toch zal de combinatie van licentie, formaat en meertaligheid voor veel Europese bedrijven zwaarder wegen dan een enkele score.</p><div style="margin:1.4rem 0 .8rem;border-radius:8px;overflow:hidden;background:var(--bg2);border:1px solid var(--border)"><a href="https://www.youtube.com/watch?v=9YfzO8gFR6U" target="_blank" style="display:flex;align-items:center;gap:.8rem;padding:.7rem;text-decoration:none;color:inherit"><img src="https://img.youtube.com/vi/9YfzO8gFR6U/mqdefault.jpg" style="width:120px;height:68px;object-fit:cover;border-radius:4px;flex-shrink:0" onerror="this.parentElement.parentElement.style.display='none'"><div><div style="font-size:.65rem;color:var(--t3);margin-bottom:.25rem">&#9654; YouTube</div><div style="font-size:.85rem;font-weight:600;line-height:1.3">Mistral brengt eerste open multimodale embeddingmodel uit 2026</div></div></a></div><div class="bg-footer" style="margin-top:1.5rem;padding-top:.8rem;border-top:1px solid var(--border)"><strong>Bronnen:</strong> <a href="https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/" target="_blank" style="color:var(--accent)">the-decoder.com ↗</a></div>

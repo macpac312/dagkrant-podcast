@@ -1,0 +1,16 @@
+{
+  "title": "Mistral brengt eerste open multimodale embeddingmodel uit",
+  "summary": "Mistral Multimodal Embed (intern Clipstral) zet beeld, video en tekst in één vectorruimte en doet volgens The Decoder niet onder voor systemen die zes keer zo groot zijn.\n\nHet Franse Mistral heeft Mistral Multimodal Embed uitgebracht, intern 'Clipstral' genoemd: een open model dat afbeeldingen, video en tekst in een gedeelde vectorruimte plaatst, meldt The Decoder. Het zou concurreren met systemen die zes keer zo groot zijn.",
+  "sources": [
+    "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/"
+  ],
+  "topic": "aitech",
+  "kind": "aitech",
+  "datum_iso": "2026-12-02",
+  "slug": "mistral-brengt-eerste-open-multimodale-embeddingmodel-uit",
+  "tts_slug": "mistral-brengt-eerste-open-multimodale-embeddingmodel-uit",
+  "archive_hits": 0,
+  "has_visuals": true,
+  "generated_at": "2026-12-02T05:37:56",
+  "size_kb": 8
+}

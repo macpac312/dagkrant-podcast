@@ -1,0 +1,16 @@
+{
+  "title": "Hetzner lanceert Inference API",
+  "summary": "De Duitse hostingpartij biedt AI-inferentie aan; op Hacker News trok de aankondiging ruim 500 punten.\n\nHet Duitse Hetzner heeft een Inference API gelanceerd, waarmee klanten AI-modellen via de eigen infrastructuur kunnen draaien. De aankondiging stond op Hacker News met ruim 500 punten en 174 reacties.",
+  "sources": [
+    "https://www.hetzner.com/ai/inference-api/"
+  ],
+  "topic": "aitech",
+  "kind": "aitech",
+  "datum_iso": "2026-12-02",
+  "slug": "hetzner-lanceert-inference-api",
+  "tts_slug": "hetzner-lanceert-inference-api",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-02T05:37:56",
+  "size_kb": 7
+}

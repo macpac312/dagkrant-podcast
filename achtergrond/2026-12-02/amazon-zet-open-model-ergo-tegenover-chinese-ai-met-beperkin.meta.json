@@ -1,0 +1,16 @@
+{
+  "title": "Amazon zet open model Ergo tegenover Chinese AI, met beperking voor grote resellers",
+  "summary": "Ergo leidt volgens Amazon de Amerikaanse open-weight-modellen op codebenchmarks, maar blijft iets achter bij de beste Chinese modellen.\n\nAmazon positioneert zijn nieuwe open-weight-model Ergo als Amerikaans antwoord op Chinese open modellen zoals Kimi K3.1 Pro, meldt The Decoder. Op codebenchmarks als DeepSWE (74,2%) en FrontierSWE v2 (31,5%) leidt Ergo de Amerikaanse open modellen, maar het blijft iets achter bij de top uit China. Resellers met meer dan $20 mln omzet krijgen beperkingen.",
+  "sources": [
+    "https://the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million/"
+  ],
+  "topic": "aitech",
+  "kind": "aitech",
+  "datum_iso": "2026-12-02",
+  "slug": "amazon-zet-open-model-ergo-tegenover-chinese-ai-met-beperkin",
+  "tts_slug": "amazon-zet-open-model-ergo-tegenover-chinese-ai-met-beperkin",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-02T05:37:56",
+  "size_kb": 12
+}
