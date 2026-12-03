@@ -1,0 +1,66 @@
+<div style="margin:-1.5rem -2rem 1.5rem;overflow:hidden;max-height:220px;position:relative"><img src="https://techcrunch.com/wp-content/uploads/2025/02/GettyImages-2169504075.jpg?resize=1200,801" alt="" loading="lazy" style="width:100%;object-fit:cover;display:block" onerror="this.parentElement.style.display='none'"><div style="position:absolute;bottom:.4rem;right:.6rem;font-size:.55rem;background:rgba(0,0,0,.6);color:#fff;padding:2px 8px;border-radius:3px">© techcrunch.com</div></div><ul class="bg-bullets">
+<li>Perplexity sloeg in de eerste week van november een autonome AI-aanval af.</li>
+<li>De aanvaller gebruikte het open-sourceharnas Cairn, vergelijkbaar met Artex.</li>
+<li>Doel was escalatie van rechten om het Amazon Bedrock-account van Perplexity te kapen.</li>
+<li>Een publiek blootgestelde command-and-controlserver gaf Perplexity zicht op de hele campagne.</li>
+</ul>
+<div class="ns-viz ns-viz-mech" data-autoplay="0">
+<div class="ns-viz-title">🔬 Anatomie van de aanval</div>
+<div class="ns-viz-mech-subtitle">Van stille verkenning naar afgeslagen kaping</div>
+<div class="ns-viz-mech-pills">
+<button class="ns-viz-mech-pill active" data-fase="0"><span class="num">1</span><span class="label">Credentials</span></button>
+<button class="ns-viz-mech-pill" data-fase="1"><span class="num">2</span><span class="label">Escalatie</span></button>
+<button class="ns-viz-mech-pill" data-fase="2"><span class="num">3</span><span class="label">Doelwit</span></button>
+<button class="ns-viz-mech-pill" data-fase="3"><span class="num">4</span><span class="label">Ontmaskerd</span></button>
+</div>
+<div class="ns-viz-mech-stages">
+<div class="ns-viz-mech-fase active" data-fase="0">
+<div class="ns-viz-mech-illu"><svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker></defs><rect x="20" y="60" width="110" height="70" rx="9" fill="#a78bfa" fill-opacity="0.18" stroke="#7c3aed" stroke-width="1.8"/><text x="75.0" y="92.0" text-anchor="middle" font-size="12" font-weight="700" fill="#7c3aed">AI-agent</text><text x="75.0" y="108.0" text-anchor="middle" font-size="10.5" fill="#44403c">Cairn-harnas</text><line x1="135" y1="95" x2="185" y2="95" stroke="#7c3aed" stroke-width="2.5" marker-end="url(#a)"/><rect x="190" y="60" width="110" height="70" rx="9" fill="#a78bfa" fill-opacity="0.18" stroke="#7c3aed" stroke-width="1.8"/><text x="245.0" y="92.0" text-anchor="middle" font-size="12" font-weight="700" fill="#7c3aed">Perplexity</text><text x="245.0" y="108.0" text-anchor="middle" font-size="10.5" fill="#44403c">credentials</text></svg></div>
+<div class="ns-viz-mech-info"><h6>Credentials</h6><p class="korte">De aanvaller verzamelt dagenlang stilletjes inloggegevens.</p><p class="uitleg">Volgens het postmortem van Perplexity begon de aanval met een paar dagen stil verzamelen van credentials. In die fase valt er nog weinig op.</p></div>
+</div>
+<div class="ns-viz-mech-fase" data-fase="1">
+<div class="ns-viz-mech-illu"><svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker></defs><rect x="20" y="40" width="110" height="50" rx="9" fill="#a78bfa" fill-opacity="0.18" stroke="#7c3aed" stroke-width="1.8"/><text x="75.0" y="69.0" text-anchor="middle" font-size="12" font-weight="700" fill="#7c3aed">Aanvaller</text><rect x="190" y="40" width="110" height="50" rx="9" fill="#a78bfa" fill-opacity="0.18" stroke="#7c3aed" stroke-width="1.8"/><text x="245.0" y="69.0" text-anchor="middle" font-size="12" font-weight="700" fill="#7c3aed">Servers</text><line x1="135" y1="65" x2="185" y2="65" stroke="#7c3aed" stroke-width="2.5" marker-end="url(#a)"/><line x1="135" y1="75" x2="185" y2="75" stroke="#7c3aed" stroke-width="2.5" marker-end="url(#a)"/><line x1="135" y1="55" x2="185" y2="55" stroke="#7c3aed" stroke-width="2.5" marker-end="url(#a)"/><rect x="105" y="120" width="110" height="50" rx="9" fill="#a78bfa" fill-opacity="0.18" stroke="#7c3aed" stroke-width="1.8"/><text x="160.0" y="142.0" text-anchor="middle" font-size="12" font-weight="700" fill="#7c3aed">Bedrock</text><text x="160.0" y="158.0" text-anchor="middle" font-size="10.5" fill="#44403c">doelwit</text></svg></div>
+<div class="ns-viz-mech-info"><h6>Escalatie</h6><p class="korte">Daarna volgt een stortvloed aan pogingen tot privilege escalation.</p><p class="uitleg">De aanvaller overspoelde de servers met pogingen om meer rechten te krijgen, met als doel voldoende toegang om het Amazon Bedrock-account van Perplexity te kapen.</p></div>
+</div>
+<div class="ns-viz-mech-fase" data-fase="2">
+<div class="ns-viz-mech-illu"><svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker></defs><rect x="10" y="60" width="90" height="60" rx="9" fill="#a78bfa" fill-opacity="0.18" stroke="#7c3aed" stroke-width="1.8"/><text x="55.0" y="94.0" text-anchor="middle" font-size="12" font-weight="700" fill="#7c3aed">Perplexity</text><rect x="115" y="60" width="90" height="60" rx="9" fill="#a78bfa" fill-opacity="0.18" stroke="#7c3aed" stroke-width="1.8"/><text x="160.0" y="94.0" text-anchor="middle" font-size="12" font-weight="700" fill="#7c3aed">Company A</text><rect x="220" y="60" width="90" height="60" rx="9" fill="#a78bfa" fill-opacity="0.18" stroke="#7c3aed" stroke-width="1.8"/><text x="265.0" y="94.0" text-anchor="middle" font-size="12" font-weight="700" fill="#7c3aed">Company B</text><text x="160" y="160" text-anchor="middle" font-size="11" font-weight="400" fill="#44403c">Gelijk patroon, drie doelwitten</text></svg></div>
+<div class="ns-viz-mech-info"><h6>Doelwit</h6><p class="korte">Het eigenlijke doel: toegang tot frontier-modellen.</p><p class="uitleg">In elk van de gevallen wilde de aanvaller accounts compromitteren die frontier-modellen kunnen aanroepen. Ook ‘Company A’ en ‘Company B’ werden zo benaderd; hun namen staan niet in het rapport.</p></div>
+</div>
+<div class="ns-viz-mech-fase" data-fase="3">
+<div class="ns-viz-mech-illu"><svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker></defs><rect x="20" y="60" width="110" height="70" rx="9" fill="#a78bfa" fill-opacity="0.18" stroke="#7c3aed" stroke-width="1.8"/><text x="75.0" y="92.0" text-anchor="middle" font-size="12" font-weight="700" fill="#7c3aed">C2-server</text><text x="75.0" y="108.0" text-anchor="middle" font-size="10.5" fill="#44403c">openbaar</text><line x1="135" y1="95" x2="185" y2="95" stroke="#7c3aed" stroke-width="2.5" marker-end="url(#a)"/><rect x="190" y="60" width="110" height="70" rx="9" fill="#a78bfa" fill-opacity="0.18" stroke="#7c3aed" stroke-width="1.8"/><text x="245.0" y="92.0" text-anchor="middle" font-size="12" font-weight="700" fill="#7c3aed">Perplexity</text><text x="245.0" y="108.0" text-anchor="middle" font-size="10.5" fill="#44403c">aanval afgeslagen</text></svg></div>
+<div class="ns-viz-mech-info"><h6>Ontmaskerd</h6><p class="korte">Een open command-and-controlserver verraadde de campagne.</p><p class="uitleg">Perplexity vond een van de servers waarmee de aanval werd aangestuurd, publiek bereikbaar op internet. Daardoor kreeg het bedrijf een uitzonderlijk compleet beeld, en kon het de aanval afslaan.</p></div>
+</div>
+</div>
+<div class="ns-viz-mech-controls">
+<button class="ns-viz-mech-prev" title="Vorige fase">◀</button>
+<button class="ns-viz-mech-play" title="Auto-play"><span class="play-icon">▶</span></button>
+<button class="ns-viz-mech-next" title="Volgende fase">▶</button>
+<span class="ns-viz-mech-progress">1/4</span>
+</div>
+</div>
+<h5>Een van de eerste gedocumenteerde gevallen</h5>
+<p>Perplexity heeft een cyberaanval afgeslagen die werd uitgevoerd door een autonome AI-agent die tokens probeerde te stelen. Dat meldt TechCrunch op basis van een postmortem dat het bedrijf woensdag publiceerde. De aanvaller gebruikte Cairn, een open-sourceharnas vergelijkbaar met het Artex-harnas dat de afgelopen weken veel problemen veroorzaakt. Het is een van de eerste gedocumenteerde gevallen waarin een AI-bedrijf zelf doelwit is van een grotendeels geautomatiseerde aanval. Het verhaal is bekend, maar de omvang en de snelheid zijn nieuw.</p>
+<div class="ns-viz"><div class="ns-viz-title">📊 De aanval in cijfers</div>
+<div class="ns-viz-stats">
+<div class="ns-viz-stat"><div class="ns-viz-stat-value ns-viz-count" data-target="1" data-suffix=" wk">1 wk</div><div class="ns-viz-stat-label">week in november waarin de aanval liep</div></div>
+<div class="ns-viz-stat"><div class="ns-viz-stat-value ns-viz-count" data-target="2">2</div><div class="ns-viz-stat-label">andere bedrijven (minstens) op dezelfde manier geviseerd</div></div>
+<div class="ns-viz-stat"><div class="ns-viz-stat-value ns-viz-count" data-target="1">1</div><div class="ns-viz-stat-label">openbaar blootgestelde C2-server gevonden</div></div>
+</div></div>
+<h5>Harnas, agent, doel</h5>
+<p>Een harnas is hier de software waarmee een AI-model als aanvaller wordt aangestuurd: het geeft het model gereedschap en een opdracht, waarna het grotendeels zelf opereert. Dat verklaart het ‘bewildering’ karakter dat TechCrunch noemt: de aanval wisselt van stil naar luid zonder dat een mens elke stap kiest. Het doel is ook veelzeggend: niet klantgegevens, maar toegang tot accounts waarmee frontier-modellen kunnen worden gebruikt. Rekenkracht en tokens zijn de nieuwe grondstof; wie ze steelt, krijgt dure AI-capaciteit voor niets.</p>
+<div class="ns-viz"><div class="ns-viz-title">⏱ Het verloop</div>
+<div class="ns-viz-timeline">
+<div class="ns-viz-timeline-item"><div class="ns-viz-timeline-date">Dag 1-3</div><div>Stille verzameling van credentials</div></div>
+<div class="ns-viz-timeline-item"><div class="ns-viz-timeline-date">Daarna</div><div>Pogingen tot privilege escalation op Perplexity-servers</div></div>
+<div class="ns-viz-timeline-item"><div class="ns-viz-timeline-date">Tijdens</div><div>Perplexity vindt een openbare C2-server</div></div>
+<div class="ns-viz-timeline-item"><div class="ns-viz-timeline-date">Woensdag</div><div>Postmortem gepubliceerd; aanval afgeslagen</div></div>
+</div></div>
+<div class="ns-viz"><div class="ns-viz-title">💡 Verklaard</div>
+<div class="ns-viz-concepts">
+<details class="ns-viz-concept"><summary>Harnas (harness)</summary><div class="ns-viz-concept-body">Software die een AI-model gereedschap en opdrachten geeft, zodat het een taak grotendeels zelfstandig uitvoert.</div></details>
+<details class="ns-viz-concept"><summary>Privilege escalation</summary><div class="ns-viz-concept-body">Het verkrijgen van meer rechten dan een account hoort te hebben, bijvoorbeeld om bij een cloudaccount te komen.</div></details>
+<details class="ns-viz-concept"><summary>Command-and-control (C2)</summary><div class="ns-viz-concept-body">De server waarmee een aanvaller zijn software aanstuurt en resultaten ontvangt.</div></details>
+<details class="ns-viz-concept"><summary>Amazon Bedrock</summary><div class="ns-viz-concept-body">Cloudplatform van Amazon waarmee bedrijven AI-modellen aanroepen; hier het beoogde doelwit.</div></details>
+</div></div>
+<h5>Conclusie</h5>
+<p>Dat Perplexity de aanval afsloeg is goed nieuws, maar de les is breder. Aanvallers hebben nu autonome gereedschappen die goedkoop herhaalbaar zijn, terwijl verdedigers hun logs niet uit zichzelf lezen. De fout van de aanvaller, een openbare C2-server, was de doorslag; verwacht dat volgende exemplaren dat niet meer doen. Bedrijven die modellen aanroepen moeten hun cloudrechten en tokens behandelen als kroonjuwelen.</p><div style="margin:1.4rem 0 .8rem;border-radius:8px;overflow:hidden;background:var(--bg2);border:1px solid var(--border)"><a href="https://www.youtube.com/watch?v=aA0uX7Ko8k0" target="_blank" style="display:flex;align-items:center;gap:.8rem;padding:.7rem;text-decoration:none;color:inherit"><img src="https://img.youtube.com/vi/aA0uX7Ko8k0/mqdefault.jpg" style="width:120px;height:68px;object-fit:cover;border-radius:4px;flex-shrink:0" onerror="this.parentElement.parentElement.style.display='none'"><div><div style="font-size:.65rem;color:var(--t3);margin-bottom:.25rem">&#9654; YouTube</div><div style="font-size:.85rem;font-weight:600;line-height:1.3">Perplexity onderschept autonome AI-hacker die tokens probeerde te stelen 2026</div></div></a></div><div class="bg-footer" style="margin-top:1.5rem;padding-top:.8rem;border-top:1px solid var(--border)"><strong>Bronnen:</strong> <a href="https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/" target="_blank" style="color:var(--accent)">techcrunch.com ↗</a></div>
