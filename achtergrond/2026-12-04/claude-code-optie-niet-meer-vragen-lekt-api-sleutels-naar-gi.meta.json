@@ -1,0 +1,17 @@
+{
+  "title": "Claude Code-optie ‘niet meer vragen’ lekt API-sleutels naar GitHub",
+  "summary": "Goedgekeurde commando’s, inclusief ingebedde sleutels, belanden in settings.local.json. Apiiro vond ruim 2200 gelekte geheimen in publieke repo’s.\n\nDe functie ‘Don’t Ask Again’ van Claude Code schrijft goedgekeurde commando’s weg naar het lokale bestand settings.local.json, inclusief eventuele sleutels die in die commando’s staan. Dat bestand wordt niet altijd uitgesloten via .gitignore van het project, waardoor credentials ongemerkt in publieke repositories terechtkomen.\n\nBeveiligingsbedrijf Ap",
+  "sources": [
+    "https://www.infoq.cn/article/OequZ00OwqBQwNlcaJgz",
+    "https://note.com/hacklog_stealth/n/n80a83d36bd85?hl=ko"
+  ],
+  "topic": "tech",
+  "kind": "tech",
+  "datum_iso": "2026-12-04",
+  "slug": "claude-code-optie-niet-meer-vragen-lekt-api-sleutels-naar-gi",
+  "tts_slug": "claude-code-optie-niet-meer-vragen-lekt-api-sleutels-naar-gi",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-04T05:36:27",
+  "size_kb": 14
+}

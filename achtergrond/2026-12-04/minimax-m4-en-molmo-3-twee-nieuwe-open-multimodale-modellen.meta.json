@@ -1,0 +1,17 @@
+{
+  "title": "MiniMax-M4 en Molmo 3: twee nieuwe open multimodale modellen",
+  "summary": "Het Chinese MiniMax brengt een open-weight mixture-of-experts-model uit; Ai2 voegt 3D-begrip toe aan zijn open vision-model Molmo.\n\nHet Chinese MiniMax publiceerde MiniMax-M4, een open-weight, ‘natively multimodal’ mixture-of-experts-model. Op Hacker News trok de release honderden reacties.\n\nTegelijk bracht het Allen Institute for AI (Ai2) Molmo 3 uit, een open vision-languagemodel dat 3D-begrip en ‘grounding’ toevoegt: het kan objecten in de ruimte aanwijzen.",
+  "sources": [
+    "https://github.com/MiniMax-AI/MiniMax-M4",
+    "https://huggingface.co/blog/allenai/molmo3"
+  ],
+  "topic": "tech",
+  "kind": "tech",
+  "datum_iso": "2026-12-04",
+  "slug": "minimax-m4-en-molmo-3-twee-nieuwe-open-multimodale-modellen",
+  "tts_slug": "minimax-m4-en-molmo-3-twee-nieuwe-open-multimodale-modellen",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-04T05:36:27",
+  "size_kb": 12
+}

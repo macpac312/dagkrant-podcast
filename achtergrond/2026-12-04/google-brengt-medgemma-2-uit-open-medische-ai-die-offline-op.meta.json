@@ -1,0 +1,16 @@
+{
+  "title": "Google brengt MedGemma 2 uit: open medische AI die offline op telefoons draait",
+  "summary": "De kleine E4B-variant werkt zonder internet, de 26B-versie activeert vier miljard parameters per vraag. Ze halen frontiermodellen niet, maar zijn wel lokaal te gebruiken.\n\nGoogle brengt MedGemma 2 uit, een open AI-model voor de zorg. De kleinere E4B-variant draait volledig offline op telefoons; de grotere 26B-versie gebruikt een mixture-of-experts-opzet en activeert vier miljard parameters per vraag.\n\nIn benchmarks halen ze oudere frontiermodellen als Claude Opus 5 of GPT-5.6 Sol niet, maar ze k",
+  "sources": [
+    "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/"
+  ],
+  "topic": "tech",
+  "kind": "tech",
+  "datum_iso": "2026-12-04",
+  "slug": "google-brengt-medgemma-2-uit-open-medische-ai-die-offline-op",
+  "tts_slug": "google-brengt-medgemma-2-uit-open-medische-ai-die-offline-op",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-04T05:36:27",
+  "size_kb": 8
+}
