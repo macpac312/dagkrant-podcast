@@ -1,0 +1,61 @@
+<ul class="bg-bullets">
+<li>De NSA meldde ‘recente ontdekkingen’ die de veiligheid van sommige cryptosystemen raken, namelijk elliptische curves.</li>
+<li>Een veelgelezen blogpost speculeert dat AI een aanval herontdekte die de NSA sinds 2015 zou kennen.</li>
+<li>Het is speculatie: de bewering rust op een theorie van de blogger, niet op bevestigde feiten.</li>
+<li>RSA lijkt buiten schot; 256-bit curves als Curve25519 staan wel centraal.</li>
+</ul>
+<div class="ns-viz"><div class="ns-viz-title">📊 Hacker News in cijfers</div>
+<div class="ns-viz-stats">
+  <div class="ns-viz-stat"><div class="ns-viz-stat-value ns-viz-count" data-target="800" data-suffix="+">800+</div><div class="ns-viz-stat-label">Punten voor de blogpost</div></div>
+  <div class="ns-viz-stat"><div class="ns-viz-stat-value ns-viz-count" data-prefix="±" data-target="600">±600</div><div class="ns-viz-stat-label">Reacties</div></div>
+  <div class="ns-viz-stat"><div class="ns-viz-stat-value ns-viz-count" data-target="2015">2015</div><div class="ns-viz-stat-label">Jaar waarop de speculatie over de NSA-kennis teruggaat</div></div>
+</div></div>
+<h5>Een bericht van de NSA en een theorie</h5>
+<p>De NSA kondigde ‘recente ontdekkingen’ aan die de veiligheid van sommige cryptografische systemen raken, namelijk elliptische-curvecryptografie (ECC). Volgens de blogpost staat dit los van een andere aanval, die maandag werd gemeld, op post-quantumcryptografie met module-lattices, en raakt het RSA niet. De auteur vermoedt dat de ‘Recent Discovery’ geen nieuwe maar een herontdekte aanval is. Er wordt al langer gespeculeerd dat de NSA sinds uiterlijk 2015 een zwakte in ECC kende die dure maar haalbare aanvallen op 256-bit curves mogelijk maakt. Dat kan niet langer geheim blijven, schrijft hij, omdat taalmodellen hebben laten zien dit te kunnen reproduceren, waardoor het risico van doorgaand publiek gebruik zwaarder weegt dan het spionagevoordeel. Dit is een hypothese; het stuk bewijst niet dat het zo is.</p>
+<div class="ns-viz"><div class="ns-viz-title">💡 Verklaard</div>
+<div class="ns-viz-concepts">
+  <details class="ns-viz-concept"><summary>Elliptische-curvecryptografie</summary><div class="ns-viz-concept-body">Een vorm van publieke-sleutelcryptografie waarvan de veiligheid steunt op het moeilijk berekenen van een discreet logaritme op een kromme. Sterk verbreid in browsers en berichtenapps.</div></details>
+  <details class="ns-viz-concept"><summary>Curve25519</summary><div class="ns-viz-concept-body">Een 256-bit curve die al lang de standaard is in onder meer Chrome, Firefox, WireGuard, Signal en WhatsApp.</div></details>
+  <details class="ns-viz-concept"><summary>CNSA 1.0</summary><div class="ns-viz-concept-body">De lijst algoritmen die de NSA goedkeurt voor gegevens tot TOP SECRET. Voor curves vraagt die 192 bits, voor RSA en DH 128 bits.</div></details>
+  <details class="ns-viz-concept"><summary>PQC</summary><div class="ns-viz-concept-body">Post-quantumcryptografie: algoritmen die ontworpen zijn om bestand te zijn tegen quantumcomputers.</div></details>
+</div></div>
+<h5>Wat de adviezen verraden</h5>
+<p>Het interessantste deel van de analyse is wat níet geraakt lijkt. Het NSA-advies raadt aan PQC-instellingen te gebruiken waar mogelijk en anders de sterkste goedgekeurde klassieke opties, met verwijzing naar CNSA 1.0. Die lijst dateert uit ongeveer 2015 en was dus niet ‘nieuw’. Daarin worden curves onderscheiden met 192 bits veiligheid, terwijl modulaire exponentiatie-DH en RSA met 128 bits mochten blijven. De eerdere lijst, Suite B, bevatte P-256, die volgens de blog ‘mysterieus verdween’; RSA werd verrassend weer toegevoegd. In 2017 kondigde NIST aan Curve25519 op het 128-bit niveau voor de Amerikaanse overheid te willen standaardiseren, maar dat gebeurde niet. Als de NSA enkele weken geleden over een praktische curve-aanval werd geïnformeerd, vraagt de auteur zich af hoe zeker het is dat de aanval niet snel wordt verbeterd tot 384-bit curves.</p>
+<div class="ns-viz ns-viz-mech" data-autoplay="0">
+<div class="ns-viz-title">🔬 De theorie in vier stappen</div>
+<div class="ns-viz-mech-subtitle">Van stille kennis naar openbaar advies, volgens de blogger.</div>
+<div class="ns-viz-mech-pills">
+  <button class="ns-viz-mech-pill active" data-fase="0"><span class="num">1</span><span class="label">Zwakte</span></button>
+  <button class="ns-viz-mech-pill" data-fase="1"><span class="num">2</span><span class="label">Geheim</span></button>
+  <button class="ns-viz-mech-pill" data-fase="2"><span class="num">3</span><span class="label">AI</span></button>
+  <button class="ns-viz-mech-pill" data-fase="3"><span class="num">4</span><span class="label">Advies</span></button>
+</div>
+<div class="ns-viz-mech-stages">
+  <div class="ns-viz-mech-fase active" data-fase="0">
+    <div class="ns-viz-mech-illu"><svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg"><path d="M40 150 C100 40, 160 40, 200 100 S260 160, 290 70" fill="none" stroke="#7c3aed" stroke-width="4"/><circle class="ns-viz-mech-hotspot" cx="200" cy="100" r="7" data-tip="Vermoede zwakke plek"/></svg></div>
+    <div class="ns-viz-mech-info"><h6>Zwakte</h6><p class="korte">Een vermoede zwakte in 256-bit curves, al vanaf 2015.</p><p class="uitleg">De theorie stelt dat de NSA een dure maar haalbare aanval op 256-bit curves kende. Bevestigd is dit niet.</p></div>
+  </div>
+  <div class="ns-viz-mech-fase" data-fase="1">
+    <div class="ns-viz-mech-illu"><svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg"><rect x="110" y="90" width="100" height="70" rx="8" fill="#a78bfa" fill-opacity=".2" stroke="#7c3aed" stroke-width="3"/><path d="M130 90 V70 a30 30 0 0 1 60 0 V90" fill="none" stroke="#7c3aed" stroke-width="4"/></svg></div>
+    <div class="ns-viz-mech-info"><h6>Geheim</h6><p class="korte">Jarenlang profiteren inlichtingendiensten van de kennis.</p><p class="uitleg">Volgens de theorie zou dit gerichte ontsleuteling van onderschept verkeer mogelijk maken, zolang niemand anders de aanval kende.</p></div>
+  </div>
+  <div class="ns-viz-mech-fase" data-fase="2">
+    <div class="ns-viz-mech-illu"><svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg"><circle cx="160" cy="100" r="40" fill="#7c3aed" fill-opacity=".15" stroke="#7c3aed" stroke-width="3"/><circle cx="145" cy="95" r="5" fill="#7c3aed"/><circle cx="175" cy="95" r="5" fill="#7c3aed"/><path d="M140 115 q20 15 40 0" fill="none" stroke="#7c3aed" stroke-width="3"/></svg></div>
+    <div class="ns-viz-mech-info"><h6>AI</h6><p class="korte">Taalmodellen zouden de aanval nu kunnen reproduceren.</p><p class="uitleg">Dan valt het geheim niet meer te bewaren, ook als ook Chinese modellen hetzelfde vinden, schrijft de auteur.</p></div>
+  </div>
+  <div class="ns-viz-mech-fase" data-fase="3">
+    <div class="ns-viz-mech-illu"><svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg"><rect x="90" y="50" width="140" height="100" rx="8" fill="#a78bfa" fill-opacity=".15" stroke="#7c3aed" stroke-width="2"/><text x="160" y="95" text-anchor="middle" font-size="14" font-weight="700" fill="#7c3aed">NSA-advies</text><text x="160" y="118" text-anchor="middle" font-size="11" fill="#44403c">PQC of CNSA 1.0</text></svg></div>
+    <div class="ns-viz-mech-info"><h6>Advies</h6><p class="korte">De dienst waarschuwt openbaar en wijst op PQC en sterkere opties.</p><p class="uitleg">Het openbare advies zou het signaal zijn dat het risico van geheimhouding groter werd dan het voordeel. Dit blijft een interpretatie.</p></div>
+  </div>
+</div>
+<div class="ns-viz-mech-controls">
+  <button class="ns-viz-mech-prev" title="Vorige fase">◀</button>
+  <button class="ns-viz-mech-play" title="Auto-play"><span class="play-icon">▶</span></button>
+  <button class="ns-viz-mech-next" title="Volgende fase">▶</button>
+  <span class="ns-viz-mech-progress">1/4</span>
+</div>
+</div>
+<h5>Gevolgen en perspectieven</h5>
+<p>Als de theorie klopt, raakt dit vrijwel elke internetgebruiker, omdat 256-bit curves jarenlang de standaard waren. Dat maakt de discussie op Hacker News, met ruim 800 punten en bijna 600 reacties, begrijpelijk. Toch is voorzichtigheid geboden. De blogpost is een redenering uit indirecte aanwijzingen: verdwenen curves in oude lijsten en tijdstippen van adviezen. Sceptici zullen opmerken dat bureaucratische keuzes vaak meerdere oorzaken hebben. Ook staat er tegenover dat AI-modellen inderdaad steeds beter worden in het vinden van kwetsbaarheden, wat aansluit bij de bredere discussie over AI-aanvallen die deze krant volgt, van Hadrian tot Bill Gates.</p>
+<h5>Conclusie</h5>
+<p>Of AI een oude NSA-aanval herontdekte, weten we niet. Wat vaststaat, is dat de NSA zelf publiekelijk waarschuwt en dat beveiligingsbeheerders de overstap naar post-quantum en sterkere parameters serieus moeten plannen. Dat advies is verstandig, ook als de theorie ernaast zit.</p><div style="margin:1.4rem 0 .8rem;border-radius:8px;overflow:hidden;background:var(--bg2);border:1px solid var(--border)"><a href="https://www.youtube.com/watch?v=NmtTrTqr5U0" target="_blank" style="display:flex;align-items:center;gap:.8rem;padding:.7rem;text-decoration:none;color:inherit"><img src="https://img.youtube.com/vi/NmtTrTqr5U0/mqdefault.jpg" style="width:120px;height:68px;object-fit:cover;border-radius:4px;flex-shrink:0" onerror="this.parentElement.parentElement.style.display='none'"><div><div style="font-size:.65rem;color:var(--t3);margin-bottom:.25rem">&#9654; YouTube</div><div style="font-size:.85rem;font-weight:600;line-height:1.3">Heeft AI een aanval op versleuteling herontdekt die de NSA sinds 2015 kende? 2026</div></div></a></div><div class="bg-footer" style="margin-top:1.5rem;padding-top:.8rem;border-top:1px solid var(--border)"><strong>Bronnen:</strong> <a href="https://an.dywa.ng/ecc.html" target="_blank" style="color:var(--accent)">an.dywa.ng ↗</a></div>

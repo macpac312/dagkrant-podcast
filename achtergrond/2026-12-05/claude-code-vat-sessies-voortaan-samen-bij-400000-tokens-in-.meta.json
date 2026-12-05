@@ -1,0 +1,16 @@
+{
+  "title": "Claude Code vat sessies voortaan samen bij 400.000 tokens in plaats van 1 miljoen",
+  "summary": "Lange sessies worden eerder gecomprimeerd, meldt The New Stack.\n\nClaude Code vat een sessie voortaan samen zodra die 400.000 tokens bereikt, in plaats van bij 1 miljoen, meldt The New Stack.",
+  "sources": [
+    "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5fVU9pVVdQWm1BZTFOdGoxVldwTVlHdkNJcnJXZnNDNWZEa3diQ0pmNlBZLVpjNmZTenpKUDdvM3dVeXJ2aVhjZG1qaG5CTDA1M3FLbjB5WDZpNDViZDJESWR3?oc=5"
+  ],
+  "topic": "claude-desktop",
+  "kind": "claude-desktop",
+  "datum_iso": "2026-12-05",
+  "slug": "claude-code-vat-sessies-voortaan-samen-bij-400000-tokens-in-",
+  "tts_slug": "claude-code-vat-sessies-voortaan-samen-bij-400000-tokens-in-",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-05T05:38:55",
+  "size_kb": 13
+}

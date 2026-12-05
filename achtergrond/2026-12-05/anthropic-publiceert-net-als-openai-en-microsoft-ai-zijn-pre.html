@@ -1,0 +1,38 @@
+<div style="margin:-1.5rem -2rem 1.5rem;overflow:hidden;max-height:220px;position:relative"><img src="https://latent.space/og/card/post/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/3eb35d7b08f7ecc9afa3883c9d7250632d5f218073b4c897eb0e2d5406c25af8.png" alt="" loading="lazy" style="width:100%;object-fit:cover;display:block" onerror="this.parentElement.style.display='none'"><div style="position:absolute;bottom:.4rem;right:.6rem;font-size:.55rem;background:rgba(0,0,0,.6);color:#fff;padding:2px 8px;border-radius:3px">© latent.space</div></div><ul class="bg-bullets">
+<li>Anthropic publiceert zijn pretraining-loss-curve, na OpenAI en Microsoft AI.</li>
+<li>Curves zijn niet onderling vergelijkbaar: Anthropic gebruikte een eigen codebase als testset.</li>
+<li>Sonnet 3.5, 3.6 en 3.7 hadden bijna gelijke loss, maar de capaciteitsscore steeg 130, 133, 140.</li>
+<li>Rekenkracht (FLOP) alleen is een zwakke maat voor regulering, aldus Anthropic.</li>
+</ul>
+<div class="ns-viz"><div class="ns-viz-title">📈 Loss gelijk, capaciteit stijgt</div>
+<div class="ns-viz-chart"><canvas id="chart-bg-1-9ad877c8"></canvas></div>
+<script>(function(){
+  if(typeof Chart==='undefined')return;
+  new Chart(document.getElementById('chart-bg-1-9ad877c8'),{
+    type:'line',
+    data:{labels:['Sonnet 3.5','Sonnet 3.6','Sonnet 3.7'],datasets:[{label:'Epoch Capabilities Index (Anthropic-versie)',data:[130,133,140],borderColor:'#7c3aed',backgroundColor:'rgba(124,58,237,.08)',tension:.3,fill:true,pointRadius:5,pointHoverRadius:7,pointBackgroundColor:'#7c3aed'}]},
+    options:{animation:{duration:900,easing:'easeOutQuart'},plugins:{legend:{display:false},tooltip:{backgroundColor:'rgba(28,25,23,.9)',titleColor:'#fafaf9',bodyColor:'#d4d0cb',cornerRadius:8,padding:10}},scales:{y:{min:120,grid:{color:'rgba(148,163,184,.15)'},ticks:{color:'#78716c'}},x:{grid:{display:false},ticks:{color:'#78716c'}}},responsive:true,maintainAspectRatio:false}
+  });
+})();</script></div>
+<h5>Waarom een curve nieuws is</h5>
+<p>Jared Kaplan heeft de pretraining-loss-curve van Anthropic gepubliceerd, van Claude 1 tot en met drie nog niet uitgebrachte interne modellen. Latent Space, die twee weken eerder de curve van OpenAI besprak, noteerde toen dat het succes van deze maat afhing van de vraag of Anthropic zou meedoen. Nu doet het dat, net als Microsoft AI (MAI). Een curve laat zien hoe het verlies daalt naarmate een model meer rekenkracht en data krijgt, en is daarmee het meest directe zicht op de grenzen van opschalen. Er is wel een kanttekening: MAI gebruikte met toestemming de testset van OpenAI, Anthropic gebruikte zijn eigen codebase, dus de curves kunnen niet op dezelfde schaal worden gezet. Ze zijn volgens Latent Space wel ‘close enough’ om patronen te vergelijken.</p>
+<div class="ns-viz"><div class="ns-viz-title">💡 Verklaard</div>
+<div class="ns-viz-concepts">
+  <details class="ns-viz-concept"><summary>Pretraining-loss</summary><div class="ns-viz-concept-body">De foutmaat waarmee een model tijdens het basistraject voorspelt wat de volgende tekst is. Lager verlies betekent betere voorspelling.</div></details>
+  <details class="ns-viz-concept"><summary>Post-training</summary><div class="ns-viz-concept-body">Alles na de basistraining, zoals fijnslijpen op instructies en voorkeuren. Bij Sonnet 3.5 tot 3.7 verklaart dit volgens Anthropic de stijging.</div></details>
+  <details class="ns-viz-concept"><summary>Epoch Capabilities Index</summary><div class="ns-viz-concept-body">Een index die scores over meerdere taken combineert. Anthropic gebruikt een eigen versie.</div></details>
+  <details class="ns-viz-concept"><summary>SB 53</summary><div class="ns-viz-concept-body">Een eerder voorgestelde wettelijke drempel op basis van FLOP-aantal; de meeste Claude-modellen uit 2026 vallen er volgens Anthropic onder.</div></details>
+</div></div>
+<h5>De les: loss is niet alles</h5>
+<p>Het opvallendste punt uit de publicatie is dat Anthropic zelf waarschuwt tegen overmatige focus op pretraining-loss. Volgens de grafiek hadden Sonnet 3.5, 3.6 en 3.7 vrijwel dezelfde loss, maar steeg de score op de eigen versie van de Epoch Capabilities Index van 130 naar 133 en vervolgens 140. Het basismodel bleef gelijk, de verbetering kwam uit post-training. Daarmee ondermijnt het bedrijf het simpele beeld dat meer rekenkracht automatisch betere modellen betekent. Bovendien schrijft het dat sturen op FLOP-aantal niet zou hebben gewerkt: de meeste Claude-modellen uit 2026 zouden onder de drempel van SB 53 blijven, zoals die eerder werd voorgesteld.</p>
+<div class="ns-viz"><div class="ns-viz-title">🔄 Twee manieren om vooruitgang te meten</div>
+<div class="ns-viz-scenario">
+  <div class="ns-viz-scenario-side ns-viz-scenario-before"><h6>VOOR</h6><p>Vooruitgang geldt als een functie van rekenkracht en data; de loss-curve is de maatstaf.</p></div>
+  <div class="ns-viz-scenario-arrow">→</div>
+  <div class="ns-viz-scenario-side ns-viz-scenario-after"><h6>NA</h6><p>Capaciteit groeit ook door post-training, bij gelijke loss; losse curves en FLOP-drempels zeggen minder.</p></div>
+</div></div>
+<blockquote>Bij Sonnet 3.5, 3.6 en 3.7 bleef het basismodel gelijk, terwijl de capaciteitsscore steeg van 130 naar 140.</blockquote>
+<h5>Gevolgen voor beleid en sector</h5>
+<p>Voor beleidsmakers heeft dit directe consequenties. Veel regelgeving, ook de Europese, hanteert rekenkracht als maat voor risico: boven een bepaald aantal FLOP gelden strengere verplichtingen. Als capaciteit vooral uit post-training komt, kan een model met een bescheiden trainingsbudget toch ver komen, en ontsnapt het aan zulke drempels. Voor de sector is de publicatie ook een transparantiegebaar, vlak nadat discussie ontstond over hoe open labs zijn over veiligheidstests, zoals bij Apollo en OpenAI. Tegelijk blijft de vergelijkbaarheid beperkt, en kunnen de grafieken geen uitsluitsel geven over de vraag of opschalen tegen een muur loopt. Dat ze bestaan, is wel een verandering: wat eerst bedrijfsgeheim was, wordt een gedeelde basis voor discussie.</p>
+<h5>Conclusie</h5>
+<p>Dat drie grote labs hun curve delen is een stap vooruit, maar de grootste boodschap zit in wat Anthropic zelf zegt: loss is een slechte kompas. Wie regels bouwt op rekenkracht, meet de verkeerde grootheid. Het verstandiger aanknopingspunt is wat modellen daadwerkelijk kunnen, en dat vraagt om evaluaties waar onafhankelijke partijen echt bij kunnen.</p><div style="margin:1.4rem 0 .8rem;border-radius:8px;overflow:hidden;background:var(--bg2);border:1px solid var(--border)"><a href="https://www.youtube.com/watch?v=npwgQcaezMA" target="_blank" style="display:flex;align-items:center;gap:.8rem;padding:.7rem;text-decoration:none;color:inherit"><img src="https://img.youtube.com/vi/npwgQcaezMA/mqdefault.jpg" style="width:120px;height:68px;object-fit:cover;border-radius:4px;flex-shrink:0" onerror="this.parentElement.parentElement.style.display='none'"><div><div style="font-size:.65rem;color:var(--t3);margin-bottom:.25rem">&#9654; YouTube</div><div style="font-size:.85rem;font-weight:600;line-height:1.3">Anthropic publiceert, net als OpenAI en Microsoft AI, zijn pretraining-curve 2026</div></div></a></div><div class="bg-footer" style="margin-top:1.5rem;padding-top:.8rem;border-top:1px solid var(--border)"><strong>Bronnen:</strong> <a href="https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/" target="_blank" style="color:var(--accent)">latent.space ↗</a></div>

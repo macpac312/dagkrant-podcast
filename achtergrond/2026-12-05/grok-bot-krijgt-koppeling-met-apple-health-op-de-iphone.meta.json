@@ -1,0 +1,20 @@
+{
+  "title": "Grok Bot krijgt koppeling met Apple Health op de iPhone",
+  "summary": "De agents van Grok Bot kunnen met toestemming gezondheids- en fitnessdata lezen en daar vragen over beantwoorden.\n\nGrok Bot kan voortaan verbinden met Apple Health op de iPhone, meldt 9to5Mac. Met de nieuwe connector, die met de update van vandaag in de App Store verschijnt, beantwoorden de AI-agents vragen op basis van gezondheids- en fitnessgegevens die de gebruiker vrijgeeft. Health komt naast de bestaande koppelingen.",
+  "sources": [
+    "https://9to5mac.com/2026/12/04/grok-bot-adding-apple-health-integration-in-latest-update/",
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxNREdSYlJfdTJSX1lYTVd5d0RvUDQwQWh6R0UwamZNbzU1azhNbWZuUXRFTGlBcHBVaVhGLTEwTmw1MlE1WHN5Y0M4MHlKVmo2T3dSTFFjTVJ5TUxSRmkzNjkwWklKbzZJOEhnVGR6eVRfX2x6d0FfM3I2Y0lsVE5GZURmbWc?oc=5",
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeURlaDBuRU9UMHQ2bmNtQVBfLUJyRldQVjVZQXh4V1FObmV3WG1UcjhRUjc2V2p6Wm1Qd0FLbHBILXdPUDFaTlE2ZGpfMURPdE5HeEpQNDE0cmFDaUZpcjBRdkdDZUQxYk03UnNiZFZXQmR4Wmtmb05FSW1mUkplWFpTemE?oc=5",
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ObnY1MFJPM29zbHQ0U3Y0ajl2ZmY0dFVFQ01BeUtOb24tOFNMV3BCemdXM0xCYlJYc0hmWnBXX09JSmJXd19MUlhTZmVfZE40S0NlQl9VNDdEYXZpUFNMQndwYU5EUlNQdjBwVHJUZTQ4STV4S2c1UzFB?oc=5",
+    "https://www.techritual.com/2026/12/05/611783/"
+  ],
+  "topic": "grok",
+  "kind": "grok",
+  "datum_iso": "2026-12-05",
+  "slug": "grok-bot-krijgt-koppeling-met-apple-health-op-de-iphone",
+  "tts_slug": "grok-bot-krijgt-koppeling-met-apple-health-op-de-iphone",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-05T05:38:55",
+  "size_kb": 13
+}

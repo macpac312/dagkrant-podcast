@@ -1,0 +1,16 @@
+{
+  "title": "Anthropic publiceert, net als OpenAI en Microsoft AI, zijn pretraining-curve",
+  "summary": "Latent Space vraagt zich af wat de grafieken zeggen over de grenzen van opschalen.\n\nAnthropic heeft zijn pretraining-curve openbaar gemaakt, na OpenAI en Microsoft AI (MAI), meldt de AINews-nieuwsbrief van Latent Space. De curve laat zien hoe het verlies daalt naarmate een model meer rekenkracht en data krijgt.",
+  "sources": [
+    "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/"
+  ],
+  "topic": "aitech",
+  "kind": "aitech",
+  "datum_iso": "2026-12-05",
+  "slug": "anthropic-publiceert-net-als-openai-en-microsoft-ai-zijn-pre",
+  "tts_slug": "anthropic-publiceert-net-als-openai-en-microsoft-ai-zijn-pre",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-05T05:38:54",
+  "size_kb": 7
+}

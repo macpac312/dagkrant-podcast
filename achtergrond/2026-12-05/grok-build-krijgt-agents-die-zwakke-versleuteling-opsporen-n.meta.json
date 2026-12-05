@@ -1,0 +1,17 @@
+{
+  "title": "Grok Build krijgt agents die zwakke versleuteling opsporen na NSA-waarschuwing",
+  "summary": "SpaceXSI speelt in op de oproep om snel over te stappen op quantumbestendige cryptografie.\n\nGrok Build, de codeeromgeving van SpaceXSI (voorheen Cursor), krijgt agents die in code naar zwakke versleuteling zoeken, meldt MLQ.ai. De functie volgt op de oproep van de NSA en techbedrijven om ‘nu’ over te stappen op versleuteling die AI en quantumcomputers kan weerstaan.",
+  "sources": [
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdkwyZzRVNm5JZEFNLW1rNXpKb2tZcnNFcEFrTmpFYk43elpOQzk4cm5zNVlGQjZWWHQ1SHZZd1FoN2VpNTRqTTFqdm91bjNWbXVmUlVJM1VHN1REZW9NbmxYdzZONklRMmRoRkdkUHZrX2ZxSDNmUjNGNWgxQUZWVVZLc1FPWUc0TTA2WFMzczM?oc=5",
+    "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQWlNxQVEtczd3SWpEaFBhdFhieFlaOXkzM1BZSFBNUWZueE1XUURkNFFRRmVwV3JKY1RsaHVhdzRBQ3NjbFd5TGJVVG5NSjdWbHZqUEc2VGVmdTR6U3VBYXBHVkJBZHk0R3Q3SEV3Uk15S2VjLW5iY2ZBS2VoV1ZZdGZXMGxZWnhkRlpJdjdnVjRfbjRsYS1wbHN3T2JpYWV2ajZYQlFWNWZYenI1SU5oZzhfQTRibV9wZjUwR3luQ0o1T1JZRU1ocWlRbDFvcEZQVHlvMEZJWFlrSkotZWVNdzB5TjNxUW8?oc=5"
+  ],
+  "topic": "grok",
+  "kind": "grok",
+  "datum_iso": "2026-12-05",
+  "slug": "grok-build-krijgt-agents-die-zwakke-versleuteling-opsporen-n",
+  "tts_slug": "grok-build-krijgt-agents-die-zwakke-versleuteling-opsporen-n",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-05T05:38:55",
+  "size_kb": 12
+}

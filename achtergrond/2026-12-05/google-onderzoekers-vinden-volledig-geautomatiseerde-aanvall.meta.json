@@ -1,0 +1,16 @@
+{
+  "title": "Google-onderzoekers vinden volledig geautomatiseerde aanvallen en een achterdeur via Claude Code",
+  "summary": "Google’s Threat Intelligence Group beschrijft aanvallers die AI-agents inzetten, meldt OrcaRouter.\n\nDe Google Threat Intelligence Group (GTIG) heeft volledig geautomatiseerde exploitatie aangetroffen en een achterdeur die via Claude Code werd geplaatst, meldt OrcaRouter.",
+  "sources": [
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOTdtSHFmVURURHVqMjlwMzZ6Tjd5LXlfMW5CbTctaGM4Q1FsUUdzcXBnOHV6YkVSNTNpQTU2a3hFa2VVdmw3ZkVwTkNpTEo2b3BfS1MxS1J2YkZPQWUzOUJGVnFCX1Z5Zk8wWXZCOFNLQ25LT2pwbTBIWkJLZF9sVE9xTGd6U2ZjZDJMdDJORkV3ZWcy?oc=5"
+  ],
+  "topic": "claude-desktop",
+  "kind": "claude-desktop",
+  "datum_iso": "2026-12-05",
+  "slug": "google-onderzoekers-vinden-volledig-geautomatiseerde-aanvall",
+  "tts_slug": "google-onderzoekers-vinden-volledig-geautomatiseerde-aanvall",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-05T05:38:55",
+  "size_kb": 12
+}
