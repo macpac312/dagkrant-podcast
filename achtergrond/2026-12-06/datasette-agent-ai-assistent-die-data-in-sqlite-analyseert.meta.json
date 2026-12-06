@@ -1,0 +1,17 @@
+{
+  "title": "Datasette Agent: AI-assistent die data in SQLite analyseert",
+  "summary": "Simon Willison laat in zijn adventsreeks zien hoe de assistent vragen over een database beantwoordt en zelf grafieken maakt.\n\nSimon Willison presenteert in zijn Datasette-adventsreeks Datasette Agent, een AI-assistent die data in SQLite-databases helpt analyseren en verkennen. De demo laat ook de koppeling met Datasette Charts zien. De onderliggende plug-in datasette-llm voegt een eigen commando toe waarmee API-sleutels en modellen te configureren zijn.",
+  "sources": [
+    "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+    "https://simonwillison.net/2026/Dec/5/datasette-llm/"
+  ],
+  "topic": "aitech",
+  "kind": "aitech",
+  "datum_iso": "2026-12-06",
+  "slug": "datasette-agent-ai-assistent-die-data-in-sqlite-analyseert",
+  "tts_slug": "datasette-agent-ai-assistent-die-data-in-sqlite-analyseert",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-06T05:40:23",
+  "size_kb": 15
+}

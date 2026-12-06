@@ -1,0 +1,17 @@
+{
+  "title": "Chinese AI-bouwers richten zich op Gemini 4 voor distillatie",
+  "summary": "Nu OpenAI en Anthropic hun nieuwste modellen beter afschermen, wijken Chinese ontwikkelaars uit naar Google’s Gemini 4 Carbon en Neon.\n\nChinese AI-ontwikkelaars richten zich steeds vaker op Google’s nieuwe Gemini 4 Carbon en Gemini 4 Neon voor ‘distillatie’: het trainen van eigen modellen op de antwoorden van een sterker model. Volgens The Information komt dat doordat OpenAI en Anthropic hun nieuwste modellen beter hebben afgeschermd.",
+  "sources": [
+    "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
+    "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/"
+  ],
+  "topic": "aitech",
+  "kind": "aitech",
+  "datum_iso": "2026-12-06",
+  "slug": "chinese-ai-bouwers-richten-zich-op-gemini-4-voor-distillatie",
+  "tts_slug": "chinese-ai-bouwers-richten-zich-op-gemini-4-voor-distillatie",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-06T05:40:22",
+  "size_kb": 16
+}

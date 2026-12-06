@@ -1,0 +1,17 @@
+{
+  "title": "Anthropic pauzeert brede release van nieuwe modellen minstens zes weken",
+  "summary": "De pretraining van het volgende model is uitgesteld van november naar januari om de beveiliging van de modelgewichten te verbeteren.\n\nAnthropic heeft de brede uitrol van nieuwe geavanceerde modellen gepauzeerd. Het bedrijf heeft ‘de pretraining van ons volgende model met minstens zes weken uitgesteld, van november naar januari, vooral om tijd te hebben om de beveiliging van de modelgewichten te verbeteren’.",
+  "sources": [
+    "https://www.baltimoresun.com/2026/12/01/anthropic-pauses-release-of-advanced-ai-models-at-least-six-weeks-over-safety/",
+    "https://wng.org/sift/anthropic-pauses-release-of-new-advanced-ai-models-ceo-says-1796155176"
+  ],
+  "topic": "claude-desktop",
+  "kind": "claude-desktop",
+  "datum_iso": "2026-12-06",
+  "slug": "anthropic-pauzeert-brede-release-van-nieuwe-modellen-minsten",
+  "tts_slug": "anthropic-pauzeert-brede-release-van-nieuwe-modellen-minsten",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-06T05:40:23",
+  "size_kb": 14
+}

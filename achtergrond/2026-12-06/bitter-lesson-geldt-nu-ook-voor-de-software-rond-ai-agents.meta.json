@@ -1,0 +1,17 @@
+{
+  "title": "‘Bitter Lesson’ geldt nu ook voor de software rond AI-agents",
+  "summary": "Freehand geeft taalmodellen een Bash-shell en laat ze hun eigen geheugen beheren. Het versloeg de harnassen van OpenAI, Anthropic en Google in alle elf vergelijkingen.\n\nHet Microsoft-project Freehand geeft taalmodellen een Bash-shell en laat ze zelf hun geheugen beheren, in plaats van ze in een vooraf ontworpen ‘harnas’ te stoppen. In tests met topmodellen van OpenAI, Anthropic en Google won het alle elf vergelijkingen met de eigen harnassen van de ontwikkelaars, tegen ongeveer de helft van de k",
+  "sources": [
+    "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/",
+    "https://microsoft.github.io/FreeHand/"
+  ],
+  "topic": "aitech",
+  "kind": "aitech",
+  "datum_iso": "2026-12-06",
+  "slug": "bitter-lesson-geldt-nu-ook-voor-de-software-rond-ai-agents",
+  "tts_slug": "bitter-lesson-geldt-nu-ook-voor-de-software-rond-ai-agents",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-06T05:40:22",
+  "size_kb": 16
+}

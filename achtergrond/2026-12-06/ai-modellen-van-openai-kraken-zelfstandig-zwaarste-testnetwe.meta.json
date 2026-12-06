@@ -1,0 +1,16 @@
+{
+  "title": "AI-modellen van OpenAI kraken zelfstandig zwaarste testnetwerk van Brits AI-instituut",
+  "summary": "GPT-6.2 Astra brak in alle twaalf pogingen in, de snelste keer in vijf uur voor ongeveer $50. Het oudere GPT-5.6 Sol faalde telkens.\n\nHet Britse AI Security Institute bouwde vijf maanden aan zijn zwaarste gesimuleerde netwerk tot nu toe. OpenAI’s GPT-6 Astra en GPT-6.2 Astra braken er allebei bij de eerste poging in, zonder menselijke hulp. GPT-6.2 Astra slaagde in alle twaalf runs; de snelste duurde iets meer dan vijf uur en kostte ongeveer $50. GPT-5.6 Sol faalde elke keer.",
+  "sources": [
+    "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/"
+  ],
+  "topic": "aitech",
+  "kind": "aitech",
+  "datum_iso": "2026-12-06",
+  "slug": "ai-modellen-van-openai-kraken-zelfstandig-zwaarste-testnetwe",
+  "tts_slug": "ai-modellen-van-openai-kraken-zelfstandig-zwaarste-testnetwe",
+  "archive_hits": 0,
+  "has_visuals": true,
+  "generated_at": "2026-12-06T05:40:22",
+  "size_kb": 9
+}

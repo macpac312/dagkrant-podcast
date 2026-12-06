@@ -1,0 +1,16 @@
+{
+  "title": "Claude Code desktop: acht nieuwe functies, sub-agents bijsturen terwijl ze werken",
+  "summary": "Een reeks ‘kleine verbeteringen’ in de desktopapp maakt het mogelijk om lopende sub-agents halverwege een taak nieuwe instructies te geven.\n\nDe desktopapp van Claude Code heeft acht verbeteringen gekregen. De belangrijkste: gebruikers kunnen sub-agents die al aan een taak werken halverwege nieuwe instructies geven, in plaats van ze te moeten stoppen en opnieuw te starten. Anthropic noemde het officieel ‘diverse kleine verbeteringen’.",
+  "sources": [
+    "https://note.com/miccell/n/n9cc458c2b515?hl=en"
+  ],
+  "topic": "claude-desktop",
+  "kind": "claude-desktop",
+  "datum_iso": "2026-12-06",
+  "slug": "claude-code-desktop-acht-nieuwe-functies-sub-agents-bijsture",
+  "tts_slug": "claude-code-desktop-acht-nieuwe-functies-sub-agents-bijsture",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-06T05:40:23",
+  "size_kb": 14
+}

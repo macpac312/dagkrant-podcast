@@ -1,0 +1,19 @@
+{
+  "title": "Grok Bot leest nu Apple Health-gegevens op de iPhone",
+  "summary": "Gebruikers kunnen vragen stellen over stappen, slaap en trainingen. Wie toegang geeft, kan dat per categorie instellen.\n\nGrok Bot kan op de iPhone gekoppeld worden aan Apple Health en beantwoordt dan vragen over stappen, slaap en trainingen. De toestemming is per gegevenscategorie in te stellen en later weer in te trekken via de Gezondheid-app.",
+  "sources": [
+    "https://www.iphoneincanada.ca/2026/12/04/grok-bot-apple-health-iphone/",
+    "https://svetapple.sk/tech-zona/ai-umela-inteligencia/grok-bot-sa-prepoji-so-zdravim-na-iphone-co-mu-dovolite-vidiet/",
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeFVKT1dTUWY5WDN5VzR1OFpYb1F5T2Y0dWh1bUVtOFZHa2FQUTBQSjdrOXMtZ3pkcldKX1cwMFdCNlF2d1hWUWdKWTF0UDVuZjhfTEd2ZWs3ZE1kTU9xX0J0N08wZ29vd2NEWVRwRXM1UjZ5ZEpFbGdiR2lRUFlzNl9rVQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUkR4YTRYYkdpd2x2ZTVGZl95SzdJdHU2aFpNNVRxaUtsa0Rrc2JOVXc4YkN2SmZmd0pnaTJqZ3k5Xzh3eVVlYm9reUhETkRfa2R2RUtWRmpkQVQ3VDl2UjRyVFhBS09LWldGbDBkbHBBZVB0Rm9pc2lURll3V0Y2UXo4Y041VGotR0E?oc=5"
+  ],
+  "topic": "grok",
+  "kind": "grok",
+  "datum_iso": "2026-12-06",
+  "slug": "grok-bot-leest-nu-apple-health-gegevens-op-de-iphone",
+  "tts_slug": "grok-bot-leest-nu-apple-health-gegevens-op-de-iphone",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-06T05:40:23",
+  "size_kb": 14
+}
