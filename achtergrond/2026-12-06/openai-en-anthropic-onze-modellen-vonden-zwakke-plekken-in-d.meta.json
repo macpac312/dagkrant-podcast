@@ -1,0 +1,20 @@
+{
+  "title": "OpenAI en Anthropic: onze modellen vonden zwakke plekken in de cryptografie van internet",
+  "summary": "De twee concurrenten bevestigen in een gezamenlijke verklaring dat ongepubliceerde AI-modellen gaten vonden in de wiskunde achter delen van de internetbeveiliging. Geen acuut gevaar, zeggen ze, maar beide stappen vóór medio 2027 over op post-kwantumstandaarden.\n\nOpenAI en Anthropic hebben vrijdag in een zeldzame gezamenlijke verklaring bevestigd dat onderzoekers bij het testen van nog niet uitgebrachte modellen ‘los van elkaar’ zwakheden vonden in een deel van de cryptografie die het internet be",
+  "sources": [
+    "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "https://www.anthropic.com/news/joint-statement-cryptography",
+    "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+    "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/",
+    "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/"
+  ],
+  "topic": "aitech",
+  "kind": "aitech",
+  "datum_iso": "2026-12-06",
+  "slug": "openai-en-anthropic-onze-modellen-vonden-zwakke-plekken-in-d",
+  "tts_slug": "openai-en-anthropic-onze-modellen-vonden-zwakke-plekken-in-d",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-06T05:23:19",
+  "size_kb": 14
+}

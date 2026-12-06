@@ -1,0 +1,77 @@
+<div style="margin:-1.5rem -2rem 1.5rem;overflow:hidden;max-height:220px;position:relative"><img src="https://images.fd.nl/e46d22f258bf6e4882401223e810eac61d2f5b04.png?w=640&fm=jpg&cs=tinysrgb&bg=ffeadb" alt="" loading="lazy" style="width:100%;object-fit:cover;display:block" onerror="this.parentElement.style.display='none'"><div style="position:absolute;bottom:.4rem;right:.6rem;font-size:.55rem;background:rgba(0,0,0,.6);color:#fff;padding:2px 8px;border-radius:3px">© fd.nl</div></div><ul class="bg-bullets">
+<li>S&amp;P 500 verloor 1,47% en de Nasdaq 2,37% na slechte banencijfers en AI-zorgen.</li>
+<li>Berichten over tegenvallende OpenAI-omzet voeden de vrees voor minder vraag naar rekenkracht.</li>
+<li>Oracle (-9,42%), AMD (-8,01%) en Nvidia (-7,81%) kregen de zwaarste klappen.</li>
+<li>Anthropic sloot 4,1% hoger door opname in de Nasdaq 100; cyberbeveiligers stegen.</li>
+</ul>
+<div class="ns-viz"><div class="ns-viz-title">📈 Winnaars en verliezers vrijdag (%)</div>
+<div class="ns-viz-chart"><canvas id="chart-bg-1-37cb0fa8"></canvas></div>
+<script>(function(){
+  if(typeof Chart==='undefined')return;
+  var d=[-9.42,-8.01,-7.81,-2.37,-1.47,4.1,7.28,8.31];
+  new Chart(document.getElementById('chart-bg-1-37cb0fa8'),{
+    type:'bar',
+    data:{labels:['Oracle','AMD','Nvidia','Nasdaq','S&P 500','Anthropic','Akamai','Fortinet'],
+      datasets:[{label:'Slotkoers-verandering (%)',data:d,
+        backgroundColor:d.map(function(v){return v<0?'rgba(220,38,38,.75)':'rgba(22,163,74,.75)';}),borderRadius:4}]},
+    options:{animation:{duration:900,easing:'easeOutQuart'},
+      plugins:{legend:{display:false},tooltip:{backgroundColor:'rgba(28,25,23,.9)',titleColor:'#fafaf9',bodyColor:'#d4d0cb',cornerRadius:8,padding:10}},
+      scales:{y:{grid:{color:'rgba(148,163,184,.15)'},ticks:{color:'#78716c'}},x:{grid:{display:false},ticks:{color:'#78716c'}}},
+      responsive:true,maintainAspectRatio:false}
+  });
+})();</script></div>
+<h5>Twee schokken in één dag</h5>
+<p>De Amerikaanse beurzen sloten vrijdag diep in het rood. De dag begon met slecht economisch nieuws: de werkgelegenheid daalde onverwacht met zesduizend banen, terwijl markten op groei hadden gerekend. Dat is in absolute termen een klein aantal, maar de omslag van groei naar krimp raakt de vraag of de economie nog genoeg veerkracht heeft om hoge waarderingen te dragen. Daarna nam de AI-angst het over, na berichten van The Wall Street Journal over tegenvallende omzet bij OpenAI. De S&amp;P 500 verloor 1,47% en de Nasdaq, zwaar belegd in technologie, 2,37%. Dat verschil is veelzeggend: de klap zat niet in de brede economie maar in de sector waar de afgelopen jaren de verwachtingen het hoogst waren. Bronnen buiten de originele marktberichten zijn voor dit stuk niet geraadpleegd, dus de details van het WSJ-verhaal blijven hier buiten beschouwing.</p>
+<div class="ns-viz"><div class="ns-viz-title">📊 Kerncijfers van de dag</div>
+<div class="ns-viz-stats">
+  <div class="ns-viz-stat"><div class="ns-viz-stat-value ns-viz-count" data-target="6000" data-prefix="-">-6000</div><div class="ns-viz-stat-label">Banen: onverwachte daling</div></div>
+  <div class="ns-viz-stat"><div class="ns-viz-stat-value ns-viz-count" data-target="1.47" data-prefix="-" data-suffix="%">-1.47%</div><div class="ns-viz-stat-label">S&amp;P 500</div></div>
+  <div class="ns-viz-stat"><div class="ns-viz-stat-value ns-viz-count" data-target="2.37" data-prefix="-" data-suffix="%">-2.37%</div><div class="ns-viz-stat-label">Nasdaq</div></div>
+  <div class="ns-viz-stat"><div class="ns-viz-stat-value ns-viz-count" data-target="4.1" data-prefix="+" data-suffix="%">+4.1%</div><div class="ns-viz-stat-label">Anthropic</div></div>
+</div></div>
+<h5>Hoe een omzetbericht door de keten slaat</h5>
+<p>Waarom raakt tegenvallende OpenAI-omzet een databasebedrijf als Oracle of een chipmaker als AMD? Omdat de hele AI-keten op elkaar rust. Modelmakers kopen of huren rekenkracht; cloudbedrijven en datacenters bouwen die capaciteit, vaak met geleend geld; chipmakers leveren de hardware. Als de eindklant minder omzet maakt dan gehoopt, wordt de vraag of die miljardeninvesteringen zich terugverdienen opeens reëel. Oracle, dat miljarden in datacenters stak, verloor 9,42%; AMD 8,01%; Nvidia 7,81%, mede door de Senaatsverhoren van Jensen Huang en een gemiste deadline bij de SEC. Zulke bedrijfsspecifieke zorgen komen bovenop het sectorgevoel en versterken de uitverkoop.</p>
+<div class="ns-viz ns-viz-mech" data-autoplay="0">
+<div class="ns-viz-title">🔬 De AI-angstketen</div>
+<div class="ns-viz-mech-subtitle">Eén omzetbericht verandert de verwachtingen over de hele AI-keten.</div>
+<div class="ns-viz-mech-pills">
+  <button class="ns-viz-mech-pill active" data-fase="0"><span class="num">1</span><span class="label">Omzetbericht</span></button>
+  <button class="ns-viz-mech-pill" data-fase="1"><span class="num">2</span><span class="label">Minder vraag</span></button>
+  <button class="ns-viz-mech-pill" data-fase="2"><span class="num">3</span><span class="label">Hardware</span></button>
+  <button class="ns-viz-mech-pill" data-fase="3"><span class="num">4</span><span class="label">Beurs</span></button>
+</div>
+<div class="ns-viz-mech-stages">
+  <div class="ns-viz-mech-fase active" data-fase="0">
+    <div class="ns-viz-mech-illu"><svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg"><rect x="90" y="40" width="140" height="120" rx="8" fill="#a78bfa" fill-opacity=".15" stroke="#7c3aed" stroke-width="2"/><text x="160" y="70" text-anchor="middle" font-size="13" font-weight="700" fill="#7c3aed">The Wall Street Journal</text><polyline points="110,140 140,120 170,130 200,95" fill="none" stroke="#dc2626" stroke-width="3"/><text x="160" y="155" text-anchor="middle" font-size="11" fill="#44403c">OpenAI-omzet valt tegen</text></svg></div>
+    <div class="ns-viz-mech-info"><h6>Omzetbericht</h6><p class="korte">The Wall Street Journal meldt tegenvallende omzet bij OpenAI.</p><p class="uitleg">OpenAI geldt als grootste afnemer van AI-rekenkracht. Een omzet die achterblijft bij verwachtingen zet het hele groeiverhaal onder druk, terwijl beleggers al gevoelig waren door de zwakke banencijfers.</p></div>
+  </div>
+  <div class="ns-viz-mech-fase" data-fase="1">
+    <div class="ns-viz-mech-illu"><svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg"><rect x="30" y="70" width="110" height="60" rx="9" fill="#7c3aed" fill-opacity=".13" stroke="#7c3aed" stroke-width="1.8"/><text x="85" y="105" text-anchor="middle" font-size="12" font-weight="700" fill="#7c3aed">OpenAI</text><path d="M145 100 L175 100" stroke="#7c3aed" stroke-width="2.5"/><rect x="180" y="70" width="110" height="60" rx="9" fill="#a78bfa" fill-opacity=".13" stroke="#a78bfa" stroke-width="1.8"/><text x="235" y="100" text-anchor="middle" font-size="12" font-weight="700" fill="#7c3aed">Datacenters</text><text x="235" y="116" text-anchor="middle" font-size="11" fill="#44403c">minder bestellingen?</text></svg></div>
+    <div class="ns-viz-mech-info"><h6>Minder vraag</h6><p class="korte">Beleggers vrezen dat de vraag naar rekenkracht afneemt.</p><p class="uitleg">Minder omzet bij een modelmaker kan betekenen dat nieuwe datacentercapaciteit later of kleiner wordt besteld. Bedrijven als Oracle, die miljarden in datacenters stopten, lopen dan extra risico.</p></div>
+  </div>
+  <div class="ns-viz-mech-fase" data-fase="2">
+    <div class="ns-viz-mech-illu"><svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg"><rect x="110" y="60" width="100" height="80" rx="6" fill="#7c3aed" fill-opacity=".2" stroke="#7c3aed" stroke-width="2"/><rect x="130" y="80" width="60" height="40" fill="#7c3aed" fill-opacity=".5"/><g stroke="#7c3aed" stroke-width="3"><line x1="125" y1="60" x2="125" y2="45"/><line x1="160" y1="60" x2="160" y2="45"/><line x1="195" y1="60" x2="195" y2="45"/><line x1="125" y1="140" x2="125" y2="155"/><line x1="160" y1="140" x2="160" y2="155"/><line x1="195" y1="140" x2="195" y2="155"/></g><text x="160" y="105" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">GPU</text><text x="160" y="185" text-anchor="middle" font-size="12" fill="#dc2626">Nvidia -7,81%, AMD -8,01%</text></svg></div>
+    <div class="ns-viz-mech-info"><h6>Hardware</h6><p class="korte">Chipmakers dragen de grootste koersverliezen.</p><p class="uitleg">Nvidia en AMD leveren de chips voor AI-datacenters. Bij Nvidia kwamen de Senaatsverhoren van Jensen Huang en een gemiste SEC-deadline daar nog bovenop, waardoor de daling scherper uitviel.</p></div>
+  </div>
+  <div class="ns-viz-mech-fase" data-fase="3">
+    <div class="ns-viz-mech-illu"><svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg"><line x1="30" y1="170" x2="290" y2="170" stroke="#78716c"/><polyline points="40,60 90,70 140,55 190,100 240,140 280,150" fill="none" stroke="#dc2626" stroke-width="3"/><circle cx="280" cy="150" r="6" fill="#dc2626"/><text x="160" y="190" text-anchor="middle" font-size="12" fill="#44403c">Nasdaq -2,37%, S&amp;P 500 -1,47%</text></svg></div>
+    <div class="ns-viz-mech-info"><h6>Beurs</h6><p class="korte">De zwaarste techaandelen slepen de index mee omlaag.</p><p class="uitleg">Omdat AI-bedrijven zo zwaar wegen in indices, drukt hun daling de Nasdaq harder dan de S&amp;P 500. Alleen defensieve niches, zoals cyberbeveiliging, profiteerden.</p></div>
+  </div>
+</div>
+<div class="ns-viz-mech-controls">
+  <button class="ns-viz-mech-prev" title="Vorige fase">◀</button>
+  <button class="ns-viz-mech-play" title="Auto-play"><span class="play-icon">▶</span></button>
+  <button class="ns-viz-mech-next" title="Volgende fase">▶</button>
+  <span class="ns-viz-mech-progress">1/4</span>
+</div>
+</div>
+<h5>Anthropic tegen de stroom, en de angst voor versleuteling</h5>
+<p>Tegen de trend in sloot Anthropic 4,1% hoger. Het bedrijf werd ’s ochtends nog meegesleurd, maar kreeg steun door de opname in de Nasdaq 100: trackers en indexfondsen moeten dan aandelen aanschaffen, wat een koopimpuls geeft die los staat van het nieuws van de dag. Het is dus een technische stijging, geen oordeel over de kwaliteit van het AI-verhaal. Ook cyberbeveiligers profiteerden: Fortinet won 8,31% en Akamai 7,28%, door zorgen over gekraakte versleuteling. Dezelfde angst joeg bitcoin naar $42.900, het laagste punt in twee jaar; Binance trekt $10 miljoen uit voor post-kwantumbeveiliging. Beleggers zoeken bescherming bij partijen die cybersecurity verkopen, terwijl ze cryptovaluta mijden.</p>
+<div class="ns-viz"><div class="ns-viz-title">💡 Verklaard</div>
+<div class="ns-viz-concepts">
+  <details class="ns-viz-concept"><summary>Nasdaq 100-opname</summary><div class="ns-viz-concept-body">Indexfondsen die de Nasdaq 100 volgen moeten aandelen van nieuwe leden kopen. Dat levert koopdruk op, onafhankelijk van het bedrijfsnieuws van die dag.</div></details>
+  <details class="ns-viz-concept"><summary>Post-kwantumbeveiliging</summary><div class="ns-viz-concept-body">Versleuteling die bestand moet zijn tegen toekomstige kwantumcomputers. De vrees dat huidige methoden te kraken zijn, drukt cryptokoersen en stuwt beveiligers.</div></details>
+  <details class="ns-viz-concept"><summary>Vraag naar rekenkracht</summary><div class="ns-viz-concept-body">De behoefte aan chips en datacenters om AI-modellen te trainen en draaien. Daalt die, dan lopen chipmakers en datacenterbouwers risico.</div></details>
+</div></div>
+<h5>Conclusie</h5>
+<p>Vrijdag toonde hoe fragiel het AI-sentiment is: één krantenbericht en een zwak banenrapport volstonden voor tientallen miljarden aan koersverlies bij Oracle, AMD en Nvidia. De stijging van Anthropic is vooral mechanica, geen vertrouwensstem. Zolang omzet van de modelmakers de investeringen in chips en datacenters niet aantoonbaar draagt, blijven de grootste winnaars van gisteren de gevoeligste verliezers van vandaag.</p><div style="margin:1.4rem 0 .8rem;border-radius:8px;overflow:hidden;background:var(--bg2);border:1px solid var(--border)"><a href="https://www.youtube.com/watch?v=4neoHf4uews" target="_blank" style="display:flex;align-items:center;gap:.8rem;padding:.7rem;text-decoration:none;color:inherit"><img src="https://img.youtube.com/vi/4neoHf4uews/mqdefault.jpg" style="width:120px;height:68px;object-fit:cover;border-radius:4px;flex-shrink:0" onerror="this.parentElement.parentElement.style.display='none'"><div><div style="font-size:.65rem;color:var(--t3);margin-bottom:.25rem">&#9654; YouTube</div><div style="font-size:.85rem;font-weight:600;line-height:1.3">Wall Street rood door OpenAI-omzet, banencijfers en Nvidia; Anthropic stijgt 2026</div></div></a></div>
