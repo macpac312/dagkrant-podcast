@@ -1,0 +1,17 @@
+{
+  "title": "Pangram-topman: vertrouw onze AI-detector niet blind",
+  "summary": "Bij gemengde mens-AI-teksten scoort het detectiesysteem in eigen tests maar 65%.\n\nMax Spero, CEO van AI-detector Pangram, waarschuwt zelf dat zijn product niet ‘onfeilbaar’ is. Het zwakste punt is gemengde tekst, deels door een mens en deels door AI geschreven: daar klopt de classificatie in eigen tests maar in 65% van de gevallen (The Decoder, TechCrunch).",
+  "sources": [
+    "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/",
+    "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
+  ],
+  "topic": "aitech",
+  "kind": "aitech",
+  "datum_iso": "2026-12-07",
+  "slug": "pangram-topman-vertrouw-onze-ai-detector-niet-blind",
+  "tts_slug": "pangram-topman-vertrouw-onze-ai-detector-niet-blind",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-07T05:36:25",
+  "size_kb": 8
+}

@@ -1,0 +1,72 @@
+<ul class="bg-bullets">
+<li>Nadella: GitHub Copilot Fusion leidt de Coding Agent Index met $4,13 per taak.</li>
+<li>Claude Code kost in dezelfde test $12,61 per taak, met Claude Opus 5.5.</li>
+<li>Fusion routeert tussen Anthropic- en OpenAI-modellen en gebruikt minder dan de helft van de tokens.</li>
+<li>De concurrentie verschuift van het beste model naar de beste prijs per taak.</li>
+</ul>
+<div class="ns-viz ns-viz-mech" data-autoplay="0">
+<div class="ns-viz-title">🔬 Hoe Copilot Fusion kosten drukt</div>
+<div class="ns-viz-mech-subtitle">Een router kiest per stap het model dat de meeste waarde levert</div>
+<div class="ns-viz-mech-pills">
+<button class="ns-viz-mech-pill active" data-fase="0"><span class="num">1</span><span class="label">Opdracht</span></button>
+<button class="ns-viz-mech-pill" data-fase="1"><span class="num">2</span><span class="label">Routering</span></button>
+<button class="ns-viz-mech-pill" data-fase="2"><span class="num">3</span><span class="label">Minder tokens</span></button>
+<button class="ns-viz-mech-pill" data-fase="3"><span class="num">4</span><span class="label">Prijs per taak</span></button>
+</div>
+<div class="ns-viz-mech-stages">
+<div class="ns-viz-mech-fase active" data-fase="0">
+<div class="ns-viz-mech-illu"><svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg"><rect x="15" y="70" width="100" height="60" rx="9" fill="#7c3aed" fill-opacity="0.13" stroke="#7c3aed" stroke-width="1.8"/><text x="65" y="98" text-anchor="middle" font-size="12" font-weight="700" fill="#7c3aed">Developer</text><text x="65" y="113" text-anchor="middle" font-size="10.5" fill="#44403c">coding-taak</text><line x1="118" y1="100" x2="152" y2="100" stroke="#7c3aed" stroke-width="2.5" stroke-linecap="round"/><path d="M152,100 l-7,-5 l0,10 z" fill="#7c3aed" transform="rotate(0 152 100)"/><rect x="155" y="70" width="150" height="60" rx="9" fill="#a78bfa" fill-opacity="0.13" stroke="#a78bfa" stroke-width="1.8"/><text x="230" y="98" text-anchor="middle" font-size="12" font-weight="700" fill="#7c3aed">GitHub Copilot</text><text x="230" y="113" text-anchor="middle" font-size="10.5" fill="#44403c">Fusion</text><text x="160" y="165" text-anchor="middle" font-size="10.5" fill="#44403c">GitHub heeft 225 miljoen gebruikers</text></svg></div>
+<div class="ns-viz-mech-info"><h6>Opdracht</h6><p class="korte">Een ontwikkelaar geeft een taak aan Copilot Fusion.</p><p class="uitleg">Fusion is onderdeel van GitHub Copilot, dat volgens het bronartikel 225 miljoen gebruikers heeft.</p></div>
+</div>
+<div class="ns-viz-mech-fase" data-fase="1">
+<div class="ns-viz-mech-illu"><svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg"><rect x="110" y="15" width="100" height="45" rx="9" fill="#7c3aed" fill-opacity="0.13" stroke="#7c3aed" stroke-width="1.8"/><text x="160" y="35" text-anchor="middle" font-size="12" font-weight="700" fill="#7c3aed">Router</text><text x="160" y="50" text-anchor="middle" font-size="10.5" fill="#44403c">kiest per stap</text><line x1="140" y1="62" x2="70" y2="92" stroke="#7c3aed" stroke-width="2.5" stroke-linecap="round"/><path d="M70,92 l-7,-5 l0,10 z" fill="#7c3aed" transform="rotate(157 70 92)"/><line x1="180" y1="62" x2="250" y2="92" stroke="#7c3aed" stroke-width="2.5" stroke-linecap="round"/><path d="M250,92 l-7,-5 l0,10 z" fill="#7c3aed" transform="rotate(23 250 92)"/><rect x="20" y="95" width="100" height="45" rx="9" fill="#7c3aed" fill-opacity="0.13" stroke="#7c3aed" stroke-width="1.8"/><text x="70" y="121" text-anchor="middle" font-size="12" font-weight="700" fill="#7c3aed">Anthropic</text><rect x="200" y="95" width="100" height="45" rx="9" fill="#7c3aed" fill-opacity="0.13" stroke="#7c3aed" stroke-width="1.8"/><text x="250" y="115" text-anchor="middle" font-size="12" font-weight="700" fill="#7c3aed">OpenAI</text><text x="250" y="130" text-anchor="middle" font-size="10.5" fill="#44403c">#a78bfa</text><text x="160" y="175" text-anchor="middle" font-size="10.5" fill="#44403c">Meerdere modelfamilies, per stap het beste</text></svg></div>
+<div class="ns-viz-mech-info"><h6>Routering</h6><p class="korte">Fusion verdeelt het werk tussen modellen van Anthropic en OpenAI.</p><p class="uitleg">Artificial Analysis zegt dat Fusion verzoeken orkestreert met meerdere modelfamilies; Claude zit dus binnen het product dat Claude Code op kosten verslaat.</p></div>
+</div>
+<div class="ns-viz-mech-fase" data-fase="2">
+<div class="ns-viz-mech-illu"><svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg"><rect x="15" y="50" width="130" height="50" rx="9" fill="#a78bfa" fill-opacity="0.13" stroke="#a78bfa" stroke-width="1.8"/><text x="80" y="73" text-anchor="middle" font-size="12" font-weight="700" fill="#7c3aed">7,7 mln</text><text x="80" y="88" text-anchor="middle" font-size="10.5" fill="#44403c">tokens per taak</text><rect x="175" y="50" width="130" height="50" rx="9" fill="#7c3aed" fill-opacity="0.13" stroke="#7c3aed" stroke-width="1.8"/><text x="240" y="73" text-anchor="middle" font-size="12" font-weight="700" fill="#7c3aed">15,9 mln</text><text x="240" y="88" text-anchor="middle" font-size="10.5" fill="#44403c">Claude Code</text><text x="160" y="150" text-anchor="middle" font-size="11" fill="#7c3aed" font-weight="700">Minder dan de helft van het tokenverbruik</text></svg></div>
+<div class="ns-viz-mech-info"><h6>Minder tokens</h6><p class="korte">Fusion gebruikt minder dan de helft van de tokens die Claude Code per taak verbruikt.</p><p class="uitleg">Dat verlaagt de kosten voor Microsoft zelf om het product te draaien; de uitkomst blijft volgens de index bijna even goed.</p></div>
+</div>
+<div class="ns-viz-mech-fase" data-fase="3">
+<div class="ns-viz-mech-illu"><svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg"><rect x="15" y="60" width="125" height="60" rx="9" fill="#a78bfa" fill-opacity="0.13" stroke="#a78bfa" stroke-width="1.8"/><text x="77" y="88" text-anchor="middle" font-size="12" font-weight="700" fill="#7c3aed">$4,13</text><text x="77" y="103" text-anchor="middle" font-size="10.5" fill="#44403c">Copilot Fusion</text><rect x="180" y="60" width="125" height="60" rx="9" fill="#7c3aed" fill-opacity="0.13" stroke="#7c3aed" stroke-width="1.8"/><text x="242" y="88" text-anchor="middle" font-size="12" font-weight="700" fill="#7c3aed">$12,61</text><text x="242" y="103" text-anchor="middle" font-size="10.5" fill="#44403c">Claude Code (Opus 5.5)</text><text x="160" y="160" text-anchor="middle" font-size="11" fill="#7c3aed" font-weight="700">Tot 67% goedkoper, score 60 (+1 punt)</text></svg></div>
+<div class="ns-viz-mech-info"><h6>Prijs per taak</h6><p class="korte">Ongeveer gelijke kwaliteit tegen een derde van de prijs.</p><p class="uitleg">Nadella spreekt van tot 67% lagere kosten per taak. Het kwaliteitsvoordeel is volgens het artikel slechts één punt.</p></div>
+</div>
+</div>
+<div class="ns-viz-mech-controls">
+<button class="ns-viz-mech-prev" title="Vorige fase">◀</button>
+<button class="ns-viz-mech-play" title="Auto-play"><span class="play-icon">▶</span></button>
+<button class="ns-viz-mech-next" title="Volgende fase">▶</button>
+<span class="ns-viz-mech-progress">1/4</span>
+</div>
+</div>
+<h5>Een koppositie op prijs, niet op kwaliteit</h5>
+<p>Microsoft-topman Satya Nadella zegt dat GitHub Copilot Fusion de Coding Agent Index van Artificial Analysis aanvoert met een score van 60, tegen een kostprijs van $4,13 per taak. Claude Opus 5.5 in Anthropics Claude Code kost in dezelfde test $12,61. Daarmee is Fusion tot 67% goedkoper, en volgens Artificial Analysis op een derde van de kosten. Opvallend is het kwaliteitsverschil: dat is slechts één punt. De boodschap is dus niet dat Microsoft het slimste model heeft, maar dat het vrijwel hetzelfde resultaat voor veel minder geld levert. Voor wie bij een bedrijf engineering-tools inkoopt is dat een eenvoudige afweging. Ook de Gemini-agent van Alphabet, die een punt achterblijft, en GitLab met zijn Duo-agents krijgen nu een prijsnorm voorgelegd waar ze aan gemeten worden.</p>
+<div class="ns-viz"><div class="ns-viz-title">📊 Kosten per taak (USD)</div>
+<div class="ns-viz-bars">
+<div class="ns-viz-bar-row"><div class="ns-viz-bar-label">Copilot Fusion</div><div class="ns-viz-bar-track"><div class="ns-viz-bar-fill" style="--w:33%">$4,13</div></div></div>
+<div class="ns-viz-bar-row"><div class="ns-viz-bar-label">Claude Code, Opus 5.5</div><div class="ns-viz-bar-track"><div class="ns-viz-bar-fill" style="--w:100%">$12,61</div></div></div>
+</div></div>
+<h5>De router als strategisch voordeel</h5>
+<p>Fusion routeert werk tussen modelfamilies, waaronder die van Anthropic en OpenAI. Dat is de eigenlijke zet: Microsoft houdt de uitgaven van de ontwikkelaar, ongeacht welk lab de beste modellen levert. Het product verbruikt 7,7 miljoen tokens per taak tegen 15,9 miljoen bij Claude Code, minder dan de helft, wat ook Microsofts eigen kosten drukt. Claude zit dus in het product dat Claude Code op prijs verslaat. Voor Anthropic is dat ongemakkelijk, maar niet noodzakelijk een verlies: de modellen worden nog steeds gebruikt en betaald. Het verschuift wel de verhouding tussen modelmaker en distributeur. Hoe groter het bereik van GitHub, met 225 miljoen gebruikers, hoe meer macht de router heeft om modellen tegen elkaar uit te spelen.</p>
+<div class="bg-inline-viz">
+<table style="font-size:.82rem;width:100%;border-collapse:collapse">
+<thead><tr style="border-bottom:1px solid var(--border)"><th style="text-align:left;padding:.3rem .5rem"></th><th style="text-align:right;padding:.3rem .5rem">Fusion</th><th style="text-align:right;padding:.3rem .5rem">Claude Code</th></tr></thead>
+<tbody>
+<tr><td style="padding:.25rem .5rem;text-align:left">Kosten per taak</td><td style="padding:.25rem .5rem;text-align:right">$4,13</td><td style="padding:.25rem .5rem;text-align:right">$12,61</td></tr>
+<tr><td style="padding:.25rem .5rem;text-align:left">Tokens per taak</td><td style="padding:.25rem .5rem;text-align:right">7,7 mln</td><td style="padding:.25rem .5rem;text-align:right">15,9 mln</td></tr>
+</tbody>
+</table>
+<p style="font-size:.7rem;color:var(--t3);margin-top:.3rem">Cijfers uit het Yahoo Finance-bronartikel.</p>
+</div>
+<blockquote>Microsoft ontving $4,13 per taak tegen $12,61 voor Claude Opus 5.5 in Claude Code, bij een kwaliteitsverschil van één punt.</blockquote>
+<div class="ns-viz"><div class="ns-viz-title">📏 Kostenvoordeel Fusion</div>
+<div class="ns-viz-gauge"><svg viewBox="0 0 200 110"><path d="M 20 100 A 80 80 0 0 1 180 100" stroke="#e5e7eb" stroke-width="14" fill="none" stroke-linecap="round"/><path d="M 20 100 A 80 80 0 0 1 180 100" stroke="#7c3aed" stroke-width="14" fill="none" stroke-linecap="round" class="ns-viz-gauge-arc" style="--off:83"/></svg><div class="ns-viz-gauge-val">67%</div><div class="ns-viz-gauge-label">Lagere kosten per taak, tot</div></div></div>
+<h5>Wat dit betekent voor de markt</h5>
+<p>Elders in dezelfde krant is de prijsdruk al zichtbaar. Amazon brengt Claude via AWS AI Factories on-premises naar de datacenters van klanten, en Alibaba's gratis Qwen4 evenaart Sonnet 5.5 op een boekhoudtest van DualEntry tegen een fractie van de kosten. Tegelijk blijkt uit een ontwikkelaarsbericht dat Claude de eigen tokens gebruikt voor bugrapporten aan Anthropic, en een gids beschrijft hoe nachtelijke claude -p-runs bij een limiet hervat kunnen worden. Samen tekenen ze een markt waarin tokens een schaars en duur goed zijn. Een voorbehoud: de index meet een bepaalde reeks taken, en het artikel zelf vermeldt dat Nadella de claim deelde. Onafhankelijke herhaling op andere taaksoorten is nodig om te weten of het voordeel structureel is.</p>
+<div class="ns-viz"><div class="ns-viz-title">💡 Verklaard</div>
+<div class="ns-viz-concepts">
+<details class="ns-viz-concept"><summary>Coding Agent Index</summary><div class="ns-viz-concept-body">Ranglijst van Artificial Analysis die coding-agents beoordeelt op kwaliteit en kosten. Fusion scoort 60, een punt voor op de Gemini-agent.</div></details>
+<details class="ns-viz-concept"><summary>Router</summary><div class="ns-viz-concept-body">Een laag die per stap bepaalt welk model de taak uitvoert. De winst zit niet in een beter model, maar in een slimmere verdeling van het werk.</div></details>
+<details class="ns-viz-concept"><summary>Kosten per taak</summary><div class="ns-viz-concept-body">Totale uitgaven aan tokens om één opdracht af te ronden. Hangt af van tokenprijs en hoeveel tokens een agent verbruikt.</div></details>
+</div></div>
+<h5>Conclusie</h5>
+<p>De claim zegt vooral dat in coding-agents de marge verschuift van de modelmaker naar de orkestratielaag. Wie het goedkoopste pad naar een bijna even goed resultaat beheert, verdient aan elk model. Anthropic moet daarop antwoorden met zuiniger tokengebruik en een eigen aanbod, anders wordt de beste modelleverancier de onderaannemer van het product waar de klant zijn rekening betaalt.</p><div style="margin:1.4rem 0 .8rem;border-radius:8px;overflow:hidden;background:var(--bg2);border:1px solid var(--border)"><a href="https://www.youtube.com/watch?v=Pv8fYlKcnfk" target="_blank" style="display:flex;align-items:center;gap:.8rem;padding:.7rem;text-decoration:none;color:inherit"><img src="https://img.youtube.com/vi/Pv8fYlKcnfk/mqdefault.jpg" style="width:120px;height:68px;object-fit:cover;border-radius:4px;flex-shrink:0" onerror="this.parentElement.parentElement.style.display='none'"><div><div style="font-size:.65rem;color:var(--t3);margin-bottom:.25rem">&#9654; YouTube</div><div style="font-size:.85rem;font-weight:600;line-height:1.3">Nadella: Copilot Fusion tot 67% goedkoper per taak dan Claude Code 2026</div></div></a></div><div class="bg-footer" style="margin-top:1.5rem;padding-top:.8rem;border-top:1px solid var(--border)"><strong>Bronnen:</strong> <a href="https://finance.yahoo.com/technology/ai/articles/satya-nadella-says-copilot-fusion-165149832.html" target="_blank" style="color:var(--accent)">finance.yahoo.com ↗</a></div>

@@ -1,0 +1,16 @@
+{
+  "title": "Claude gebruikt eigen tokens voor bugrapporten aan Anthropic",
+  "summary": "Een ontwikkelaar ontdekte dat de feedbackfunctie het eigen gebruiksbudget aanspreekt; 257 punten op Hacker News.\n\nEen ontwikkelaar meldt op X dat Claude bij het opstellen van een bugrapport voor Anthropic de tokens van de gebruiker verbruikt. De post leidde op Hacker News tot discussie over wie betaalt voor kwaliteitsfeedback.",
+  "sources": [
+    "https://twitter.com/game00dev/status/2129709935953076495"
+  ],
+  "topic": "claude-desktop",
+  "kind": "claude-desktop",
+  "datum_iso": "2026-12-07",
+  "slug": "claude-gebruikt-eigen-tokens-voor-bugrapporten-aan-anthropic",
+  "tts_slug": "claude-gebruikt-eigen-tokens-voor-bugrapporten-aan-anthropic",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-07T05:36:25",
+  "size_kb": 9
+}

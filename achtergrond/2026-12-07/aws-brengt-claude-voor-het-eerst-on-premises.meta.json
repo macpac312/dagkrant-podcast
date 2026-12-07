@@ -1,0 +1,16 @@
+{
+  "title": "AWS brengt Claude voor het eerst on-premises",
+  "summary": "Via AWS AI Factories draait Claude straks in de eigen datacenters van klanten.\n\nAnthropic maakt Claude voor het eerst beschikbaar in de datacenters van klanten zelf, via de volledig beheerde AI Factories-infrastructuur van AWS, meldt TechCrunch.",
+  "sources": [
+    "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+  ],
+  "topic": "claude-desktop",
+  "kind": "claude-desktop",
+  "datum_iso": "2026-12-07",
+  "slug": "aws-brengt-claude-voor-het-eerst-on-premises",
+  "tts_slug": "aws-brengt-claude-voor-het-eerst-on-premises",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-07T05:36:25",
+  "size_kb": 14
+}

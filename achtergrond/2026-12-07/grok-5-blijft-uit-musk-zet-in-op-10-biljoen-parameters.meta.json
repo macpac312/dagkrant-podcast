@@ -1,0 +1,20 @@
+{
+  "title": "Grok 5 blijft uit; Musk zet in op 10 biljoen parameters",
+  "summary": "Een jaar na de belofte van ‘het slimste model ter wereld’ is Grok 5 er nog niet. xAI herbouwt intussen zijn hele softwarestack.\n\nChinese techmedia constateren dat Grok 5 een jaar na de aankondiging nog steeds niet is verschenen. Musk sprak op 14 november 2025 van een basismodel van 6 biljoen parameters; inmiddels is er een trainingsplan voor 10 biljoen, een herbouwde softwarestack (in C/C++ in plaats van JAX) en data van SpaceX.",
+  "sources": [
+    "https://www.msn.cn/zh-cn/%E6%8A%80%E6%9C%AF/%E9%80%9A%E7%94%A8/grok-5%E8%BF%9F%E8%BF%9F%E6%9C%AA%E8%87%B3-%E9%A9%AC%E6%96%AF%E5%85%8B%E7%9A%8410%E4%B8%87%E4%BA%BF%E5%8F%82%E6%95%B0%E8%B1%AA%E8%B5%8C%E4%BD%95%E6%97%B6%E5%85%91%E7%8E%B0/ar-AA2j0c0x",
+    "https://www.msn.cn/zh-cn/money/%E9%80%9A%E7%94%A8/grok-5%E5%BB%B6%E8%BF%9F%E5%8F%91%E5%B8%83-%E9%A9%AC%E6%96%AF%E5%85%8B%E6%8A%BC%E6%B3%A86%E4%B8%87%E4%BA%BF%E5%8F%82%E6%95%B0%E4%B8%8E%E8%A7%84%E6%A8%A1%E5%AE%9A%E5%BE%8B/ar-AA2iZkil",
+    "https://www.51cto.com/article/863150.html",
+    "https://note.com/shuichi_ai/n/nbc3f0785fef6?hl=ko",
+    "https://finance.sina.com.cn/tech/discovery/2026-11-10/doc-iniyhmwt2440920.shtml"
+  ],
+  "topic": "grok",
+  "kind": "grok",
+  "datum_iso": "2026-12-07",
+  "slug": "grok-5-blijft-uit-musk-zet-in-op-10-biljoen-parameters",
+  "tts_slug": "grok-5-blijft-uit-musk-zet-in-op-10-biljoen-parameters",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-07T05:36:25",
+  "size_kb": 7
+}

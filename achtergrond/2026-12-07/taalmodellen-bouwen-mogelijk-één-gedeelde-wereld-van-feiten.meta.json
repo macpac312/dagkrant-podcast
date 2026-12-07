@@ -1,0 +1,16 @@
+{
+  "title": "Taalmodellen bouwen mogelijk één gedeelde ‘wereld van feiten’",
+  "summary": "Stanford-onderzoekers wisselden interne signalen uit tussen twaalf modellen van acht families, zonder hertraining.\n\nOnderzoekers van Stanford konden met een eenvoudige wiskundige transformatie interne signalen tussen twaalf taalmodellen van acht verschillende families uitwisselen, zonder ze opnieuw te trainen. Het ene model kon de ‘opzoeksleutels’ van het andere gebruiken en zelfs feiten terugvinden die het zelf had opgeslagen.",
+  "sources": [
+    "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/"
+  ],
+  "topic": "aitech",
+  "kind": "aitech",
+  "datum_iso": "2026-12-07",
+  "slug": "taalmodellen-bouwen-mogelijk-één-gedeelde-wereld-van-feiten",
+  "tts_slug": "taalmodellen-bouwen-mogelijk-één-gedeelde-wereld-van-feiten",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-07T05:36:25",
+  "size_kb": 13
+}
