@@ -10,7 +10,7 @@
   ],
   "route": "claude",
   "route_label": "Claude (geplande taak)",
-  "updated_at": "2026-12-07T05:27:34+00:00",
+  "updated_at": "2026-12-07T05:29:24+00:00",
   "history": [
     {
       "date": "2026-11-17",
@@ -346,14 +346,25 @@
     {
       "step": "fout",
       "at": "2026-12-07T05:27:34+00:00"
+    },
+    {
+      "step": "achtergronden_2",
+      "at": "2026-12-07T05:29:24+00:00"
     }
   ],
-  "status": "error",
+  "warnings": [
+    {
+      "step": "publiceren",
+      "error": "publicatie overgeslagen: remote: error: GH013: Repository rule violations found for refs/heads/main.        \nremote: \nremote: - GITHUB PUSH PROTECTION        \nremote:   —————————————————————————————————————————        \nremote:     Resolve the following violations before pushing again        \nremote: \nremote:     - Push cannot contain secrets        \nremote: \nremote:             \nremote:      (?) Learn how to resolve a blo",
+      "at": "2026-12-07T05:27:34+00:00"
+    }
+  ],
+  "status": "running",
   "date": "2026-12-07",
-  "step": "publiceren",
-  "step_index": 5,
-  "progress": 71,
+  "step": "achtergronden (ronde 2)",
+  "step_index": 6,
+  "progress": 86,
   "started_at": "2026-12-07T05:07:39+00:00",
-  "finished_at": "2026-12-07T05:27:34+00:00",
-  "error": "publicatie overgeslagen: remote: error: GH013: Repository rule violations found for refs/heads/main.        \nremote: \nremote: - GITHUB PUSH PROTECTION        \nremote:   —————————————————————————————————————————        \nremote:     Resolve the following violations before pushing again        \nremote: \nremote:     - Push cannot contain secrets        \nremote: \nremote:             \nremote:      (?) Learn how to resolve a blo"
+  "finished_at": null,
+  "error": null
 }
