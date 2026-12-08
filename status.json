@@ -10,23 +10,8 @@
   ],
   "route": "claude",
   "route_label": "Claude (geplande taak)",
-  "updated_at": "2026-12-08T05:28:11+00:00",
+  "updated_at": "2026-12-08T05:37:36+00:00",
   "history": [
-    {
-      "date": "2026-11-18",
-      "route": "claude",
-      "duration_s": 1626,
-      "finished_at": "2026-11-18T05:35:53+00:00",
-      "durations_s": {
-        "nieuws": 133,
-        "artikelen": 457,
-        "krant": 55,
-        "achtergronden_1": 172,
-        "podcast": 454,
-        "publiceren": 38,
-        "achtergronden_2": 317
-      }
-    },
     {
       "date": "2026-11-19",
       "route": "claude",
@@ -312,6 +297,21 @@
         "achtergronden_2": 602
       },
       "warnings": 1
+    },
+    {
+      "date": "2026-12-08",
+      "route": "claude",
+      "duration_s": 1746,
+      "finished_at": "2026-12-08T05:37:36+00:00",
+      "durations_s": {
+        "nieuws": 189,
+        "artikelen": 391,
+        "krant": 43,
+        "achtergronden_1": 165,
+        "podcast": 363,
+        "publiceren": 30,
+        "achtergronden_2": 565
+      }
     }
   ],
   "default_duration_s": 2700,
@@ -347,14 +347,30 @@
     {
       "step": "achtergronden_2",
       "at": "2026-12-08T05:28:11+00:00"
+    },
+    {
+      "step": "klaar",
+      "at": "2026-12-08T05:37:36+00:00"
     }
   ],
-  "status": "running",
+  "status": "done",
   "date": "2026-12-08",
-  "step": "achtergronden (ronde 2)",
-  "step_index": 6,
-  "progress": 86,
+  "step": "klaar",
+  "step_index": 7,
+  "progress": 100,
   "started_at": "2026-12-08T05:08:30+00:00",
-  "finished_at": null,
-  "error": null
+  "finished_at": "2026-12-08T05:37:36+00:00",
+  "duration_s": 1746,
+  "error": null,
+  "durations_s": {
+    "nieuws": 189,
+    "artikelen": 391,
+    "krant": 43,
+    "achtergronden_1": 165,
+    "podcast": 363,
+    "publiceren": 30,
+    "achtergronden_2": 565
+  },
+  "krant_url": "https://macpac312.github.io/dagkrant-podcast/2026-12-08.html",
+  "laatste_url": "https://macpac312.github.io/dagkrant-podcast/laatste.html"
 }
