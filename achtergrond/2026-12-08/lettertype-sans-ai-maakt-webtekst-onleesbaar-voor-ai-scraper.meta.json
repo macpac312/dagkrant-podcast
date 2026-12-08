@@ -1,0 +1,16 @@
+{
+  "title": "Lettertype 'Sans AI' maakt webtekst onleesbaar voor AI-scrapers",
+  "summary": "RMIT University ontwikkelde een font dat voor mensen normaal leest, maar scrapers wartaal voert. Screenshots zijn niet beschermd.\n\nDe Australische RMIT University heeft Sans AI ontwikkeld, een lettertype dat tekst onleesbaar maakt voor AI-bots terwijl mensen het normaal kunnen lezen. Een Chrome-extensie wisselt willekeurig de code achter elke letter, zodat scrapers wartaal binnenhalen. Tekst in screenshots kan het niet beschermen.",
+  "sources": [
+    "https://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots/"
+  ],
+  "topic": "aitech",
+  "kind": "aitech",
+  "datum_iso": "2026-12-08",
+  "slug": "lettertype-sans-ai-maakt-webtekst-onleesbaar-voor-ai-scraper",
+  "tts_slug": "lettertype-sans-ai-maakt-webtekst-onleesbaar-voor-ai-scraper",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-08T05:34:37",
+  "size_kb": 13
+}

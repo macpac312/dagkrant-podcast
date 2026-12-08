@@ -1,0 +1,61 @@
+<ul class="bg-bullets">
+<li>Na tekst-tics krijgen LLM's ook herkenbare ontwerp-tics: paarse gradiënten, kaartjes, emoji-koppen.</li>
+<li>Simon Willison deelt de lijst 'LLM UI smells' van Taylor Finley, ruim 1100 punten op Hacker News.</li>
+<li>De kernregel: elke visuele ingreep moet 'gemotiveerd' zijn en de gebruiker oriënteren.</li>
+<li>De lijst is bedoeld om in een agent te plakken voor een audit-ronde.</li>
+</ul>
+<div class="ns-viz"><div class="ns-viz-title">📊 Kerncijfers</div>
+<div class="ns-viz-stats">
+  <div class="ns-viz-stat"><div class="ns-viz-stat-value ns-viz-count" data-target="1100" data-prefix="&gt;">&gt;1100</div><div class="ns-viz-stat-label">Punten op Hacker News</div></div>
+  <div class="ns-viz-stat"><div class="ns-viz-stat-value ns-viz-count" data-target="6">6</div><div class="ns-viz-stat-label">In de samenvatting genoemde 'smells'</div></div>
+</div></div>
+<h5>Van tekst-tics naar ontwerp-tics</h5>
+<p>Iedereen kent de tics van door AI geschreven tekst: 'worth naming', 'No X, no Y', 'that's why X mattered'. Wie taalmodellen als Claude voor interfaceontwerp gebruikt, ziet inmiddels dezelfde herhaling in ontwerp, schrijft Simon Willison. Hij wijst op een lijst van Taylor Finley die op Hacker News ruim 1100 punten haalde. De lijst noemt onder meer monospace 'eyebrows' en 'tactische' decoratie, context die in koppen en teksten weglekt, de generieke paarse of aurora-esthetiek, 'fingernail'-kaarten en kaarten in kaarten, performatieve marketingtaal en een tweede-orde-valkuil van 'smaakvolle AI'. Willison testte de lijst op een eigen project en vond iets wat hij nog niet had weggewerkt. Het idee is dat je de lijst plakt in een agent die een audit-pass draait.</p>
+<div class="ns-viz"><div class="ns-viz-title">💡 De smells uitgelegd</div>
+<div class="ns-viz-concepts">
+  <details class="ns-viz-concept"><summary>Monospace 'eyebrows'</summary><div class="ns-viz-concept-body">Kleine dikgedrukte of monospace labels boven koppen die iets technisch of 'tactisch' moeten suggereren maar geen informatie toevoegen.</div></details>
+  <details class="ns-viz-concept"><summary>Paars en aurora</summary><div class="ns-viz-concept-body">De generieke paarse gradiënt en gloeiende orbs die modellen telkens kiezen, zodat veel producten er hetzelfde uitzien.</div></details>
+  <details class="ns-viz-concept"><summary>Fingernail-kaarten</summary><div class="ns-viz-concept-body">Kaartjes met afgeronde hoeken, in andere kaartjes, zonder dat de indeling er beter van wordt: 'card inception'.</div></details>
+  <details class="ns-viz-concept"><summary>Context leakage</summary><div class="ns-viz-concept-body">Interne instructies of prompt-taal die in kopteksten en teksten van de interface terechtkomen.</div></details>
+</div></div>
+<h5>De gemotiveerde camerabeweging</h5>
+<p>De lijst gebruikt een vergelijking uit de film. De 'unmotivated camera move' is een pan of dolly-zoom zonder verhaal: een regisseur die laat zien dat hij het kan. Hetzelfde geldt voor software. Scroll-parallax omwille van parallax, glassmorphism en gloeiende orbs zijn de digitale equivalenten. In een interface bestaan opmaak en indeling uitsluitend om de gebruiker te oriënteren, status duidelijk te maken en wrijving te verminderen. Een element dat niet helpt te begrijpen wat de tool doet, waar je bent of wat je hierna doet, is ruis.</p>
+<blockquote>'The worst thing you can have in cinema is an unmotivated camera move.'</blockquote>
+<div class="ns-viz ns-viz-mech" data-autoplay="0">
+<div class="ns-viz-title">🔬 Hoe een smell ontstaat en verdwijnt</div>
+<div class="ns-viz-mech-subtitle">Van modelstandaard naar een opgeschoonde interface</div>
+<div class="ns-viz-mech-pills">
+  <button class="ns-viz-mech-pill active" data-fase="0"><span class="num">1</span><span class="label">Prompt</span></button>
+  <button class="ns-viz-mech-pill" data-fase="1"><span class="num">2</span><span class="label">Standaard</span></button>
+  <button class="ns-viz-mech-pill" data-fase="2"><span class="num">3</span><span class="label">Audit</span></button>
+  <button class="ns-viz-mech-pill" data-fase="3"><span class="num">4</span><span class="label">Schoon</span></button>
+</div>
+<div class="ns-viz-mech-stages">
+  <div class="ns-viz-mech-fase active" data-fase="0">
+    <div class="ns-viz-mech-illu"><svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg"><rect width="320" height="200" fill="#f5f5f4"/><rect x="50" y="60" width="220" height="80" rx="10" fill="#fff" stroke="#7c3aed" stroke-width="2"/><text x="160" y="105" text-anchor="middle" font-size="13" fill="#7c3aed" font-weight="700">"Ontwerp een dashboard"</text><text x="160" y="170" text-anchor="middle" font-size="11" fill="#44403c">korte opdracht aan het model</text></svg></div>
+    <div class="ns-viz-mech-info"><h6>Prompt</h6><p class="korte">De ontwerper geeft het model een open opdracht.</p><p class="uitleg">Zonder strakke ontwerpregels vult het model de leemtes in met wat het het meest heeft gezien.</p></div>
+  </div>
+  <div class="ns-viz-mech-fase" data-fase="1">
+    <div class="ns-viz-mech-illu"><svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg"><rect width="320" height="200" fill="#f5f5f4"/><defs><linearGradient id="g1" x1="0" x2="1"><stop offset="0" stop-color="#7c3aed"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs><rect x="50" y="40" width="220" height="120" rx="14" fill="url(#g1)" opacity=".8"/><rect x="70" y="70" width="80" height="70" rx="12" fill="#fff" opacity=".8"/><rect x="170" y="70" width="80" height="70" rx="12" fill="#fff" opacity=".8"/></svg></div>
+    <div class="ns-viz-mech-info"><h6>Standaard</h6><p class="korte">Het model grijpt naar paarse gradiënten en kaartjes.</p><p class="uitleg">Gloeiende orbs, glassmorphism, afgeronde kaarten en emoji-koppen verschijnen telkens opnieuw.</p></div>
+  </div>
+  <div class="ns-viz-mech-fase" data-fase="2">
+    <div class="ns-viz-mech-illu"><svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg"><rect width="320" height="200" fill="#f5f5f4"/><rect x="60" y="50" width="200" height="110" rx="8" fill="#fff" stroke="#7c3aed" stroke-width="2"/><g fill="#7c3aed"><circle cx="85" cy="80" r="6"/><circle cx="85" cy="105" r="6"/><circle cx="85" cy="130" r="6"/></g><g fill="#a78bfa"><rect x="105" y="76" width="130" height="8" rx="3"/><rect x="105" y="101" width="130" height="8" rx="3"/><rect x="105" y="126" width="130" height="8" rx="3"/></g><text x="160" y="185" text-anchor="middle" font-size="11" fill="#44403c">checklist in een agent</text></svg></div>
+    <div class="ns-viz-mech-info"><h6>Audit</h6><p class="korte">De lijst gaat in een agent voor een controleronde.</p><p class="uitleg">De Gist is bedoeld om in een agent te plakken. Willison vond zo iets in eigen werk dat hij nog niet had weggewerkt.</p></div>
+  </div>
+  <div class="ns-viz-mech-fase" data-fase="3">
+    <div class="ns-viz-mech-illu"><svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg"><rect width="320" height="200" fill="#f5f5f4"/><rect x="60" y="50" width="200" height="110" rx="4" fill="#fff" stroke="#44403c" stroke-width="1.5"/><rect x="75" y="68" width="100" height="10" fill="#7c3aed"/><rect x="75" y="92" width="170" height="6" fill="#a78bfa"/><rect x="75" y="108" width="150" height="6" fill="#a78bfa"/><rect x="75" y="124" width="160" height="6" fill="#a78bfa"/></svg></div>
+    <div class="ns-viz-mech-info"><h6>Schoon</h6><p class="korte">Wat overblijft heeft een reden om er te staan.</p><p class="uitleg">Het resultaat is een terughoudende interface: elk element helpt de gebruiker te begrijpen waar hij is en wat hij kan doen.</p></div>
+  </div>
+</div>
+<div class="ns-viz-mech-controls">
+  <button class="ns-viz-mech-prev" title="Vorige fase">◀</button>
+  <button class="ns-viz-mech-play" title="Auto-play"><span class="play-icon">▶</span></button>
+  <button class="ns-viz-mech-next" title="Volgende fase">▶</button>
+  <span class="ns-viz-mech-progress">1/4</span>
+</div>
+</div>
+<h5>Wat het betekent</h5>
+<p>Dat zo'n lijst viraal gaat, zegt iets over de huidige fase van AI-ontwerp. De technologie is goed genoeg om razendsnel iets aanvaardbaars te maken, en juist daardoor valt de generieke middenmoot op. Willison merkt dat hij de tells zelf ook in eigen projecten herkent. Ook de 'tweede-orde'-valkuil, het 'tasteful AI'-uiterlijk dat zelf een herkenbare stijl wordt, laat zien dat er geen eindpunt is: elke stijl die modellen gaan reproduceren, wordt een kenmerk. Dat sluit aan bij andere AI-berichten van vandaag, zoals de test van Eye Security waarbij de AI-hacktool Artex een op de drie klanten een kritiek lek liet zien: automatische tools vinden snel patronen, maar mensen moeten beoordelen of ze er toe doen.</p>
+<h5>Conclusie</h5>
+<p>De les is niet dat AI slecht ontwerpt, maar dat standaardkeuzes zonder redenering zichtbaar zijn. Een lijst met smells is geen smaakpolitie maar een checklist die dezelfde vraag stelt als een goede ontwerper: waarom staat dit hier? Wie het model die vraag laat beantwoorden, voorkomt dat het tweede-orde-trucs verzint om de eerste te verhullen.</p><div style="margin:1.4rem 0 .8rem;border-radius:8px;overflow:hidden;background:var(--bg2);border:1px solid var(--border)"><a href="https://www.youtube.com/watch?v=iUPUrVMZS30" target="_blank" style="display:flex;align-items:center;gap:.8rem;padding:.7rem;text-decoration:none;color:inherit"><img src="https://img.youtube.com/vi/iUPUrVMZS30/mqdefault.jpg" style="width:120px;height:68px;object-fit:cover;border-radius:4px;flex-shrink:0" onerror="this.parentElement.parentElement.style.display='none'"><div><div style="font-size:.65rem;color:var(--t3);margin-bottom:.25rem">&#9654; YouTube</div><div style="font-size:.85rem;font-weight:600;line-height:1.3">'LLM UI smells': zo herken je een interface die door AI is ontworpen 2026</div></div></a></div><div class="bg-footer" style="margin-top:1.5rem;padding-top:.8rem;border-top:1px solid var(--border)"><strong>Bronnen:</strong> <a href="https://simonwillison.net/2026/Dec/7/llm-ui-smells/" target="_blank" style="color:var(--accent)">simonwillison.net ↗</a> &bull; <a href="https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb" target="_blank" style="color:var(--accent)">gist.github.com ↗</a></div>

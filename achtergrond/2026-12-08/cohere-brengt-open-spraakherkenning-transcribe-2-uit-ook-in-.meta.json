@@ -1,0 +1,16 @@
+{
+  "title": "Cohere brengt open spraakherkenning Transcribe 2 uit, ook in 'nano'-versie",
+  "summary": "Twee modellen onder Apache 2.0-licentie. Simon Willison bouwde er met Claude een webapp voor live transcriptie mee.\n\nCohere heeft Transcribe 2 uitgebracht, een familie spraak-naar-tekstmodellen: een volledige versie en een kleine 'nano'-variant, allebei onder de open Apache 2.0-licentie. Simon Willison liet Claude Opus 5.5 een webapp bouwen die de modellen geschikt maakt voor live transcriptie.",
+  "sources": [
+    "https://simonwillison.net/2026/Dec/7/transcribe-2/"
+  ],
+  "topic": "aitech",
+  "kind": "aitech",
+  "datum_iso": "2026-12-08",
+  "slug": "cohere-brengt-open-spraakherkenning-transcribe-2-uit-ook-in-",
+  "tts_slug": "cohere-brengt-open-spraakherkenning-transcribe-2-uit-ook-in-",
+  "archive_hits": 0,
+  "has_visuals": true,
+  "generated_at": "2026-12-08T05:34:37",
+  "size_kb": 13
+}

@@ -1,0 +1,17 @@
+{
+  "title": "'LLM UI smells': zo herken je een interface die door AI is ontworpen",
+  "summary": "Na de bekende tekst-tics van taalmodellen zijn er nu ook herkenbare ontwerp-tics. Een lijst ging viraal op Hacker News.\n\nIedereen kent de tics van door AI geschreven tekst. Wie Claude en andere modellen gebruikt voor interfaceontwerp, ziet ook daar patronen terug, schrijft Simon Willison over een veelgedeelde lijst van 'LLM UI smells' (ruim 1100 punten op Hacker News). Denk aan overal kaartjes met afgeronde hoeken, paarse gradiënten, emoji in koppen en badges die niets toevoegen.",
+  "sources": [
+    "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+    "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
+  ],
+  "topic": "aitech",
+  "kind": "aitech",
+  "datum_iso": "2026-12-08",
+  "slug": "llm-ui-smells-zo-herken-je-een-interface-die-door-ai-is-ontw",
+  "tts_slug": "llm-ui-smells-zo-herken-je-een-interface-die-door-ai-is-ontw",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-08T05:34:37",
+  "size_kb": 10
+}

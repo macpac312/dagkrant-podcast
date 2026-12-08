@@ -1,0 +1,16 @@
+{
+  "title": "QA-specialist: vertrouw Claude Code niet als het zegt 'ik ben klaar'",
+  "summary": "Zes regels uit codereview om AI-code te controleren: test zelf, vraag om bewijs, en laat het niet zijn eigen werk keuren.\n\nAls je Claude Code een taak geeft, meldt het uiteindelijk 'implementatie voltooid'. Maar wie het zelf probeert, merkt soms dat het niet werkt, en na een fix gaat er iets anders stuk. Een QA-professional op note.com zet zes regels op een rij, gebaseerd op codereviewtechnieken van het oorspronkelijke ontwikkelteam: laat tests draaien, vraag om bewijs en laat het model niet zij",
+  "sources": [
+    "https://note.com/lush_rat3266/n/n3b68097d9e0b?hl=en"
+  ],
+  "topic": "claude-desktop",
+  "kind": "claude-desktop",
+  "datum_iso": "2026-12-08",
+  "slug": "qa-specialist-vertrouw-claude-code-niet-als-het-zegt-ik-ben-",
+  "tts_slug": "qa-specialist-vertrouw-claude-code-niet-als-het-zegt-ik-ben-",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-08T05:34:37",
+  "size_kb": 6
+}

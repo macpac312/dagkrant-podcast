@@ -1,0 +1,50 @@
+<div style="margin:-1.5rem -2rem 1.5rem;overflow:hidden;max-height:220px;position:relative"><img src="https://assets.st-note.com/production/uploads/images/346388348/rectangle_large_type_2_d6895d6e2a0210846f4b1ce66618a926.png?fit=bounds&quality=85&width=1280" alt="" loading="lazy" style="width:100%;object-fit:cover;display:block" onerror="this.parentElement.style.display='none'"><div style="position:absolute;bottom:.4rem;right:.6rem;font-size:.55rem;background:rgba(0,0,0,.6);color:#fff;padding:2px 8px;border-radius:3px">© note.com</div></div><ul class="bg-bullets">
+<li>Een ontwikkelaar op note.com testte zeven tools om Claude Code en Codex naast elkaar te draaien.</li>
+<li>Dezelfde bugfix: 50 seconden met claude -p, ongeveer 18 minuten met herdr.</li>
+<li>Het resultaat was bij alle vier geteste methoden identiek.</li>
+<li>Kies op doel (voortgang, botsingen, rollen, delegeren), niet op snelheid.</li>
+</ul>
+<div class="ns-viz"><div class="ns-viz-title">📊 Zelfde bugfix, twee routes</div>
+<div class="ns-viz-stats">
+  <div class="ns-viz-stat"><div class="ns-viz-stat-value ns-viz-count" data-target="50" data-suffix=" sec">50 sec</div><div class="ns-viz-stat-label">claude -p direct, 0 ingrepen</div></div>
+  <div class="ns-viz-stat"><div class="ns-viz-stat-value ns-viz-count" data-target="18" data-prefix="~" data-suffix=" min">~18 min</div><div class="ns-viz-stat-label">via herdr, 4 ingrepen</div></div>
+  <div class="ns-viz-stat"><div class="ns-viz-stat-value ns-viz-count" data-target="7">7</div><div class="ns-viz-stat-label">Geteste tools</div></div>
+</div></div>
+<h5>Parallel werken is niet automatisch sneller</h5>
+<p>Wie met Claude Code of Codex werkt, wil soms twee agents tegelijk laten werken, of één laten schrijven en de ander laten controleren. De tools daarvoor verschijnen snel achter elkaar. Een ontwikkelaar op note.com testte er tussen 1 november en 6 december zeven en komt tot een nuchtere conclusie: het naast elkaar draaien maakt het werk niet per se sneller. Bij een bugfix in een klein tool voor factuurbedragen met fictieve data duurde het rechtstreeks aanroepen van Claude Code 50 seconden, zonder menselijke tussenkomst. Met herdr was het ongeveer 18 minuten met vier ingrepen, waarvan twee bevestigingen om de map te vertrouwen en twee goedkeuringen voor niet-toegestane commando's. Corgi en Orca gaven hetzelfde resultaat. De tester wijst erop dat taken die in één keer af zijn, zoals samenvatten of kleine fixes, geen tussentool nodig hebben.</p>
+<div class="bg-inline-viz">
+<table style="font-size:.82rem;width:100%;border-collapse:collapse">
+  <thead><tr style="border-bottom:1px solid var(--border)"><th style="text-align:left;padding:.3rem .5rem">Methode</th><th style="text-align:right;padding:.3rem .5rem">Duur</th><th style="text-align:right;padding:.3rem .5rem">Ingrepen</th></tr></thead>
+  <tbody>
+    <tr><td style="padding:.25rem .5rem">claude -p</td><td style="text-align:right">50 sec</td><td style="text-align:right">0</td></tr>
+    <tr><td style="padding:.25rem .5rem">herdr</td><td style="text-align:right">~18 min</td><td style="text-align:right">4</td></tr>
+  </tbody>
+</table>
+<p style="font-size:.7rem;color:var(--t3);margin-top:.3rem">Wachttijd op menselijke reactie zit in de 18 minuten.</p>
+</div>
+<h5>Waarvoor je dan wel een tool wilt</h5>
+<p>De tester ordent de tools op doel. Voor het volgen van voortgang beschrijft hij herdr als terminal die laat zien of elke agent 'werkt', 'wacht op goedkeuring' of 'idle' is, handig bij lange implementaties waar je onderweg vragen en goedkeuringen beantwoordt. Daarnaast noemt hij het voorkomen van botsende taken, het scheiden van rollen en het delegeren van opdrachten. Hij rangschikt de tools niet omdat taken en modellen niet gestandaardiseerd waren. De kern is dat de waarde zit in overzicht en rolverdeling, niet in doorlooptijd. Dat past bij de andere berichten van vandaag: in een gerandomiseerde, door Anthropic gesteunde proef startten onderzoekers met gratis Claude Code 14 procent meer projecten, maar publiceerden ze in zes maanden niet meer. Meer parallelle activiteit levert dus niet vanzelf meer afgeronde output op.</p>
+<div class="ns-viz"><div class="ns-viz-title">⚡ Schrijver en reviewer</div>
+<div class="ns-viz-flow"><svg viewBox="0 0 720 130" xmlns="http://www.w3.org/2000/svg">
+  <defs><marker id="arr-tl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker></defs>
+  <rect class="anim-node" x="10" y="35" width="150" height="60" rx="9" fill="#7c3aed" fill-opacity=".13" stroke="#7c3aed" stroke-width="1.8"/>
+  <text x="85" y="62" text-anchor="middle" font-size="12" font-weight="700" fill="#7c3aed">Claude Code</text>
+  <text x="85" y="78" text-anchor="middle" font-size="11" fill="#44403c">schrijft de code</text>
+  <line class="anim-line" x1="163" y1="65" x2="193" y2="65" stroke="#7c3aed" stroke-width="2.5" marker-end="url(#arr-tl)"/>
+  <rect class="anim-node" x="196" y="35" width="150" height="60" rx="9" fill="#a78bfa" fill-opacity=".13" stroke="#a78bfa" stroke-width="1.8"/>
+  <text x="271" y="62" text-anchor="middle" font-size="12" font-weight="700" fill="#7c3aed">Tussentool</text>
+  <text x="271" y="78" text-anchor="middle" font-size="11" fill="#44403c">herdr, Corgi, Orca</text>
+  <line class="anim-line" x1="349" y1="65" x2="379" y2="65" stroke="#7c3aed" stroke-width="2.5" marker-end="url(#arr-tl)"/>
+  <rect class="anim-node" x="382" y="35" width="150" height="60" rx="9" fill="#a78bfa" fill-opacity=".13" stroke="#a78bfa" stroke-width="1.8"/>
+  <text x="457" y="62" text-anchor="middle" font-size="12" font-weight="700" fill="#7c3aed">Codex</text>
+  <text x="457" y="78" text-anchor="middle" font-size="11" fill="#44403c">controleert</text>
+  <line class="anim-line" x1="535" y1="65" x2="565" y2="65" stroke="#7c3aed" stroke-width="2.5" marker-end="url(#arr-tl)"/>
+  <rect class="anim-node" x="568" y="35" width="140" height="60" rx="9" fill="#7c3aed" fill-opacity=".2" stroke="#7c3aed" stroke-width="1.8"/>
+  <text x="638" y="62" text-anchor="middle" font-size="12" font-weight="700" fill="#7c3aed">Mens</text>
+  <text x="638" y="78" text-anchor="middle" font-size="11" fill="#44403c">keurt goed</text>
+</svg></div></div>
+<blockquote>'Als de taak in één keer af kan, hoef je niets te installeren.' (parafrase van de tester op note.com)</blockquote>
+<h5>Wat dit zegt over agent-gebruik</h5>
+<p>Het artikel laat een bekend spanningsveld zien. Agents zijn vooral nuttig als ze zelfstandig werken, maar elke goedkeuring en bevestiging haalt die winst weg. Daarom is vertrouwen een eigen onderwerp. Een QA-specialist waarschuwt vandaag dat je Claude Code niet moet geloven als het zegt 'ik ben klaar': test zelf, vraag om bewijs en laat het niet zijn eigen werk keuren. Een tweede agent als reviewer past daarbij, maar maakt het proces trager en vraagt om duidelijke rolverdeling. De tester kiest daarom per doel, niet per snelheid. Dat is voorzichtig, want hij testte met niet-gestandaardiseerde taken en modellen en kon dus geen eerlijke ranglijst maken.</p>
+<h5>Conclusie</h5>
+<p>Voor kleine, afgebakende taken wint de directe aanroep. Pas bij lange of risicovolle taken verdient een tussenlaag zijn plek, omdat de winst dan zit in overzicht, scheiding van rollen en controle, niet in minuten. Wie een tool kiest, begint dus met de vraag welk probleem hij oplost, niet met wat het snelst draait.</p><div style="margin:1.4rem 0 .8rem;border-radius:8px;overflow:hidden;background:var(--bg2);border:1px solid var(--border)"><a href="https://www.youtube.com/watch?v=UTAyMZoRitw" target="_blank" style="display:flex;align-items:center;gap:.8rem;padding:.7rem;text-decoration:none;color:inherit"><img src="https://img.youtube.com/vi/UTAyMZoRitw/mqdefault.jpg" style="width:120px;height:68px;object-fit:cover;border-radius:4px;flex-shrink:0" onerror="this.parentElement.parentElement.style.display='none'"><div><div style="font-size:.65rem;color:var(--t3);margin-bottom:.25rem">&#9654; YouTube</div><div style="font-size:.85rem;font-weight:600;line-height:1.3">Zeven tools getest om Claude Code en Codex naast elkaar te draaien 2026</div></div></a></div><div class="bg-footer" style="margin-top:1.5rem;padding-top:.8rem;border-top:1px solid var(--border)"><strong>Bronnen:</strong> <a href="https://note.com/standby_tech/n/ne5067e380a54?hl=en" target="_blank" style="color:var(--accent)">note.com ↗</a></div>
