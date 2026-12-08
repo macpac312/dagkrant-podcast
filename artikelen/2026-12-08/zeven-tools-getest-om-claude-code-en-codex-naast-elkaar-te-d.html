@@ -1,0 +1,46 @@
+<figure class="reader-hero"><img src="https://assets.st-note.com/production/uploads/images/346388348/rectangle_large_type_2_d6895d6e2a0210846f4b1ce66618a926.png?fit=bounds&amp;quality=85&amp;width=1280" alt="A Summary of Testing 7 Tools for Running AI Agents Side-by-Side: How to Choose When Using Claude Code and Codex Simultaneously｜Standby Tech" decoding="async" referrerpolicy="no-referrer-when-downgrade"></figure>
+<h1>A Summary of Testing 7 Tools for Running AI Agents Side-by-Side: How to Choose When Using Claude Code and Codex Simultaneously｜Standby Tech</h1>
+<p>When using Claude Code or Codex, you sometimes find yourself thinking, &quot;I want to run two at the same time&quot; or &quot;I want to have one write the code and the other look at it.&quot; Since tools for this purpose are appearing one after another, I tested seven of them between November and December.</p>
+<p>To start with the results, <strong>running them side-by-side does not necessarily make the work faster.</strong> When I asked for the same bug fix, calling Claude Code directly took 50 seconds with zero human intervention. Using one of the tools took about 18 minutes with four human interventions, and the resulting fix was identical.</p>
+<p>Even so, there is a point to using these tools. Watching the progress, preventing tasks from colliding, separating roles, and delegating assignments. <strong>I felt after lining up all seven that you should choose based on what you want to achieve, not on speed.</strong></p>
+<p>※ These are the results of testing them one by one from November 1 to December 6, 2026. Since the tasks and models were not standardized, I have not ranked them.</p>
+<h2>The 7 tools tested</h2>
+<h2>First, a premise: If the task can be finished in one go, you don&#x27;t need to install anything.</h2>
+<p>On November 2, I had them fix a bug in a small tool that calculates billing amounts (using fictional data) in two different ways.</p>
+<p>The 18 minutes includes the time spent waiting for my response. There were two confirmations for trusting the folder and two approvals for commands that were not permitted.</p>
+<p>I later had Corgi and Orca fix the same bug, and the results were identical across all four methods. For tasks where the answer is determined in one go, such as summarization or small fixes, it is less hassle not to use an intermediary tool.</p>
+<p>From here on, this is how to choose when you &quot;still want to run them side-by-side.&quot;</p>
+<h2>Purpose 1: To run them side-by-side and watch the progress</h2>
+<h2>herdr: A terminal for monitoring while running</h2>
+<p>This is a terminal that allows you to keep running Claude Code or Codex while maintaining your usual chat interface. It displays whether each one is &quot;working,&quot; &quot;waiting for approval,&quot; or &quot;idle.&quot;</p>
+<p>It is suitable for long-running implementations where you want to respond to questions or approvals along the way. One thing to be careful of is that just because it says &quot;idle&quot; does not mean it is okay to approve.</p>
+<h2>Corgi: A terminal that agents can operate</h2>
+<p>This is a terminal-type tool that looks similar to herdr. Because it can be operated via commands, I was able to leave it to another AI agent to &quot;split the screen, send text, and read the results.&quot;</p>
+<p>When I had Codex review the code after Claude fixed it, it pointed out three issues, such as &quot;there is no test to fix the amount for actual data.&quot; This is where I felt the value of having a reviewer on the side.</p>
+<p>What you need to be careful about is that hooks for monitoring status are automatically inserted into Claude Code and Codex.</p>
+<h2>Orca: A desktop app that humans view on screen</h2>
+<p>This is an app that runs multiple agents in a single window. Among herdr, Corgi, and Orca, this one made it easiest to see the diffs of which lines were deleted and which were added.</p>
+<p>However, <strong>the &quot;Yolo mode,&quot; which executes commands and edits without confirmation, was on by default</strong>. I turned it off at the start.</p>
+<p>Comparison between Corgi and Orca is here: <a href="https://note.com/standby_tech/n/n75405ba30486" target="_blank" rel="noopener">https://note.com/standby_tech/n/n75405ba30486</a></p>
+<h2>Objective 2: Avoid conflicting work when running simultaneously</h2>
+<h2>Worktrunk: Separate workspaces for each agent</h2>
+<p>If two agents touch the same folder at the same time, they will break each other&#x27;s work. git worktree (a working copy) is used to avoid this. Worktrunk allows you to create, list, and delete them with short commands.</p>
+<p>When I ran Claude Code in two workspaces simultaneously, adding tests took 13 seconds and updating the README took 11 seconds, finishing without any mixing. You can also see a list of who changed what and by how much.</p>
+<p>When using it in someone else&#x27;s repository, it is safer to start by adding --no-hooks so that the written hooks do not run.</p>
+<h2>Objective 3: Separate the writing role from the viewing role</h2>
+<h2>T3 Code: Claude writes, a human confirms, and Codex reviews</h2>
+<p>This is a tool that allows you to run Claude Code and Codex from a single screen. By using a feature called Workflows (beta), you can set the order: Claude writes, a human confirms, and Codex reviews.</p>
+<p>When I ran it with a small task, the total time was 1 minute and 23 seconds. The breakdown is 36 seconds for Claude, 20 seconds for human confirmation, and 28 seconds for the Codex review.</p>
+<p>The default permission when starting fresh is full access. I lowered it to &quot;Approval Required&quot; before starting. In that case, it will stop even for file-read operations.</p>
+<h2>Objective 4: Delegate even the task allocation</h2>
+<h2>Crunch Code: Ask the GameMaster to allocate tasks</h2>
+<p>When you write what you want to do to the GM (GameMaster), it creates a session and allocates the work. When I asked it to &quot;build a small TODO app in parallel using two Claude Codes,&quot; it created two sessions and finished with three files in about 57 seconds.</p>
+<p>I set this session to require approval, so I manually authorized the file creation and command execution four times using the cards that appeared. The GM itself starts with &quot;automatic editing&quot; and cannot be set to require approval.</p>
+<h2>Goal 5: I want to connect across PCs and people</h2>
+<h2>Reason Network: You can also ask agents on other PCs</h2>
+<p>This is a service that puts separately running agents into a single network so they can send messages to each other. You can also make requests to agents on other PCs or agents belonging to people you have invited.</p>
+<p>For using it alone on one machine, the existing features were sufficient. It comes into play when you need to cross between PCs or people.</p>
+<p>Once installed, session names and other details from Claude Code previously opened on that PC will appear in the network list. Before inviting people, you need to remove any folders you do not want them to see.</p>
+<h2>What you should check before installing is the default permission settings</h2>
+<p>After testing seven of them, this was where the biggest differences were.</p>
+<p class="bg-footer">Bron: <a href="https://note.com/standby_tech/n/ne5067e380a54?hl=en" target="_blank" rel="noopener">note.com</a></p>
