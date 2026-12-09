@@ -1,0 +1,18 @@
+{
+  "title": "Anthropic verbiedt cryptanalyse met Claude, een week na NSA-waarschuwing",
+  "summary": "Claude mag niet meer worden gebruikt om nieuwe methoden te ontwikkelen om gangbare versleuteling te kraken. Anthropic waarschuwt dat de filters ook getaltheorie kunnen raken.\n\nAnthropic heeft zijn gebruiksvoorwaarden aangescherpt: Claude mag niet meer worden ingezet om 'nieuwe of verbeterde methoden te ontwikkelen om breed gebruikte cryptografie te breken, of de wiskundige problemen op te lossen waar de beveiliging op rust'. Het besluit komt een week nadat de Amerikaanse NSA waarschuwde dat vers",
+  "sources": [
+    "https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory/",
+    "https://nos.nl/l/2642961",
+    "https://simonwillison.net/2026/Dec/8/anthropic/"
+  ],
+  "topic": "aitech",
+  "kind": "aitech",
+  "datum_iso": "2026-12-09",
+  "slug": "anthropic-verbiedt-cryptanalyse-met-claude-een-week-na-nsa-w",
+  "tts_slug": "anthropic-verbiedt-cryptanalyse-met-claude-een-week-na-nsa-w",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-09T05:18:56",
+  "size_kb": 12
+}
