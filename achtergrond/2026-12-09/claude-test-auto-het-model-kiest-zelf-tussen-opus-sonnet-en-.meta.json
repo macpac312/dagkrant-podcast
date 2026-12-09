@@ -1,0 +1,16 @@
+{
+  "title": "Claude test 'Auto': het model kiest zelf tussen Opus, Sonnet en Haiku",
+  "summary": "Anthropic test een functie die automatisch het passende model kiest per vraag.\n\n'Ik wil Claude gebruiken, maar twijfel altijd tussen Opus, Sonnet of Haiku.' Voor die vraag test Anthropic een nieuwe 'Auto'-functie, die per verzoek zelf het model kiest, meldden gebruikers op 7 december.",
+  "sources": [
+    "https://note.com/right_crane6288/n/ndfd8c50f8607?hl=en"
+  ],
+  "topic": "claude-desktop",
+  "kind": "claude-desktop",
+  "datum_iso": "2026-12-09",
+  "slug": "claude-test-auto-het-model-kiest-zelf-tussen-opus-sonnet-en-",
+  "tts_slug": "claude-test-auto-het-model-kiest-zelf-tussen-opus-sonnet-en-",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-09T05:34:36",
+  "size_kb": 13
+}
