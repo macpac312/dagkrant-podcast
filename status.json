@@ -10,23 +10,8 @@
   ],
   "route": "claude",
   "route_label": "Claude (geplande taak)",
-  "updated_at": "2026-12-09T05:27:06+00:00",
+  "updated_at": "2026-12-09T05:37:32+00:00",
   "history": [
-    {
-      "date": "2026-11-19",
-      "route": "claude",
-      "duration_s": 1911,
-      "finished_at": "2026-11-19T05:40:00+00:00",
-      "durations_s": {
-        "nieuws": 268,
-        "artikelen": 336,
-        "krant": 104,
-        "achtergronden_1": 180,
-        "podcast": 418,
-        "publiceren": 34,
-        "achtergronden_2": 571
-      }
-    },
     {
       "date": "2026-11-20",
       "route": "claude",
@@ -312,6 +297,21 @@
         "publiceren": 30,
         "achtergronden_2": 565
       }
+    },
+    {
+      "date": "2026-12-09",
+      "route": "claude",
+      "duration_s": 1797,
+      "finished_at": "2026-12-09T05:37:32+00:00",
+      "durations_s": {
+        "nieuws": 150,
+        "artikelen": 345,
+        "krant": 62,
+        "achtergronden_1": 138,
+        "podcast": 444,
+        "publiceren": 32,
+        "achtergronden_2": 626
+      }
     }
   ],
   "default_duration_s": 2700,
@@ -351,14 +351,30 @@
     {
       "step": "achtergronden_2",
       "at": "2026-12-09T05:27:06+00:00"
+    },
+    {
+      "step": "klaar",
+      "at": "2026-12-09T05:37:32+00:00"
     }
   ],
-  "status": "running",
+  "status": "done",
   "date": "2026-12-09",
-  "step": "achtergronden (ronde 2)",
-  "step_index": 6,
-  "progress": 86,
+  "step": "klaar",
+  "step_index": 7,
+  "progress": 100,
   "started_at": "2026-12-09T05:07:35+00:00",
-  "finished_at": null,
-  "error": null
+  "finished_at": "2026-12-09T05:37:32+00:00",
+  "duration_s": 1797,
+  "error": null,
+  "durations_s": {
+    "nieuws": 150,
+    "artikelen": 345,
+    "krant": 62,
+    "achtergronden_1": 138,
+    "podcast": 444,
+    "publiceren": 32,
+    "achtergronden_2": 626
+  },
+  "krant_url": "https://macpac312.github.io/dagkrant-podcast/2026-12-09.html",
+  "laatste_url": "https://macpac312.github.io/dagkrant-podcast/laatste.html"
 }
