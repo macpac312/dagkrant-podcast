@@ -10,7 +10,7 @@
   ],
   "route": "claude",
   "route_label": "Claude (geplande taak)",
-  "updated_at": "2026-12-09T05:19:10+00:00",
+  "updated_at": "2026-12-09T05:20:48+00:00",
   "history": [
     {
       "date": "2026-11-19",
@@ -339,6 +339,10 @@
     {
       "step": "podcast",
       "at": "2026-12-09T05:19:10+00:00"
+    },
+    {
+      "step": "podcast",
+      "at": "2026-12-09T05:20:48+00:00"
     }
   ],
   "status": "running",
