@@ -1,0 +1,16 @@
+{
+  "title": "Watermerk in ChatGPT-tekst te onbetrouwbaar voor dagelijks gebruik",
+  "summary": "OpenAI's textGrain vindt het watermerk in 90% van onbewerkte teksten, maar na het schrappen van 20% van de woorden nog maar in 47%.\n\nOpenAI's detector textGrain herkent zijn watermerk in ongeveer 90% van de onbewerkte GPT-5.4-teksten, meldt The Decoder. Maar wie willekeurig 20% van de woorden schrapt, zakt de detectie naar 47%. Het vervangen van ongeveer 6% van de woorden door synoniemen brengt het terug naar 80%.\n\nDie percentages zijn waarschijnlijk te laag voor routinematig gebruik.",
+  "sources": [
+    "https://the-decoder.com/openais-chatgpt-text-watermark-is-too-unreliable-for-everyday-use/"
+  ],
+  "topic": "aitech",
+  "kind": "aitech",
+  "datum_iso": "2026-12-10",
+  "slug": "watermerk-in-chatgpt-tekst-te-onbetrouwbaar-voor-dagelijks-g",
+  "tts_slug": "watermerk-in-chatgpt-tekst-te-onbetrouwbaar-voor-dagelijks-g",
+  "archive_hits": 0,
+  "has_visuals": true,
+  "generated_at": "2026-12-10T05:36:09",
+  "size_kb": 12
+}

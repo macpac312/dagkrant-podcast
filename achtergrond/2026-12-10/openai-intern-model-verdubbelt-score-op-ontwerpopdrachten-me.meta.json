@@ -1,0 +1,17 @@
+{
+  "title": "OpenAI: intern model verdubbelt score op ontwerpopdrachten met meer rekentijd",
+  "summary": "Een intern model optimaliseert zelfstandig ontwerpen in simulaties van stroming, constructie en robotica. Mazda test het al voor autodesign.\n\nOpenAI trainde een intern model dat zelfstandig technische ontwerpen optimaliseert in simulaties van vloeistofmechanica, constructiemechanica en robotica. Met meer denktijd verdubbelde de gemiddelde score op onbekende opdrachten van 0,26 naar 0,52. OpenAI spreekt van 'exciting frontier capabilities'.\n\nIn een aparte publicatie beschrijft OpenAI hoe Mazda AI",
+  "sources": [
+    "https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities/",
+    "https://openai.com/index/mazda-openai-automotive-design-astra"
+  ],
+  "topic": "aitech",
+  "kind": "aitech",
+  "datum_iso": "2026-12-10",
+  "slug": "openai-intern-model-verdubbelt-score-op-ontwerpopdrachten-me",
+  "tts_slug": "openai-intern-model-verdubbelt-score-op-ontwerpopdrachten-me",
+  "archive_hits": 0,
+  "has_visuals": true,
+  "generated_at": "2026-12-10T05:36:09",
+  "size_kb": 13
+}
