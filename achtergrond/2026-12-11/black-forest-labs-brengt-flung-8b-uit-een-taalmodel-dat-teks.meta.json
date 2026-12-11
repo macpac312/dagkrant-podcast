@@ -1,0 +1,16 @@
+{
+  "title": "Black Forest Labs brengt Flung 8B uit: een taalmodel dat tekst ‘ontruist’ zoals een beeldgenerator",
+  "summary": "Het Freiburgse bedrijf achter Flux maakt tot 6,5 tokens per stap met minder kwaliteitsverlies dan vergelijkbare diffusiemodellen.\n\nBlack Forest Labs uit Freiburg heeft zijn eerste taalmodel uitgebracht, Flung 8B. In plaats van woord voor woord te schrijven, vormt het tekst uit ruis, zoals een beeldgenerator doet. Het model produceert tot 6,5 tokens per stap met minder kwaliteitsverlies dan vergelijkbare diffusiemodellen.",
+  "sources": [
+    "https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique/"
+  ],
+  "topic": "aitech",
+  "kind": "aitech",
+  "datum_iso": "2026-12-11",
+  "slug": "black-forest-labs-brengt-flung-8b-uit-een-taalmodel-dat-teks",
+  "tts_slug": "black-forest-labs-brengt-flung-8b-uit-een-taalmodel-dat-teks",
+  "archive_hits": 0,
+  "has_visuals": true,
+  "generated_at": "2026-12-11T05:35:38",
+  "size_kb": 11
+}

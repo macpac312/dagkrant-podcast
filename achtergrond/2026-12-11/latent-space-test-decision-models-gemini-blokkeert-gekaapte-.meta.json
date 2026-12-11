@@ -1,0 +1,16 @@
+{
+  "title": "Latent Space test ‘decision models’: Gemini blokkeert gekaapte tool-aanroepen het best",
+  "summary": "Welke beslismodellen houden gekaapte agentacties tegen zonder legitiem werk te hinderen? Jev lekt, Clef kost het dubbele.\n\nLatent Space testte drie ‘decision models’ (Gemini, Jev en Clef) op hun vermogen om gekaapte tool-aanroepen van AI-agents te blokkeren zonder legitieme aanroepen in de weg te zitten. Gemini kwam als beste uit de test, Jev bleek lek en Clef kost twee keer zoveel.",
+  "sources": [
+    "https://latent.space/p/decision-models-security/"
+  ],
+  "topic": "aitech",
+  "kind": "aitech",
+  "datum_iso": "2026-12-11",
+  "slug": "latent-space-test-decision-models-gemini-blokkeert-gekaapte-",
+  "tts_slug": "latent-space-test-decision-models-gemini-blokkeert-gekaapte-",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-11T05:35:38",
+  "size_kb": 12
+}
