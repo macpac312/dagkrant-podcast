@@ -1,0 +1,16 @@
+{
+  "title": "Simon Willison voegt GraphQL toe aan Datasette, met queries via Datasette Agent",
+  "summary": "Dag 11 van zijn advent-reeks: de agent stelt GraphQL-queries samen op SQLite-data.\n\nSimon Willison heeft de plugin datasette-graphql bijgewerkt, die een GraphQL-endpoint toevoegt aan Datasette zodat je GraphQL-queries kunt draaien op SQLite-data. In de nieuwe versie kan Datasette Agent die queries zelf samenstellen. Het is dag 11 van zijn advent-reeks.",
+  "sources": [
+    "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/"
+  ],
+  "topic": "aitech",
+  "kind": "aitech",
+  "datum_iso": "2026-12-12",
+  "slug": "simon-willison-voegt-graphql-toe-aan-datasette-met-queries-v",
+  "tts_slug": "simon-willison-voegt-graphql-toe-aan-datasette-met-queries-v",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-12T05:37:31",
+  "size_kb": 14
+}

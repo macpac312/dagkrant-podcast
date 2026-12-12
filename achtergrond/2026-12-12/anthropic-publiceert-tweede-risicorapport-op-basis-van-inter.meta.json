@@ -1,0 +1,16 @@
+{
+  "title": "Anthropic publiceert tweede risicorapport, op basis van intern model ‘Model 7’: focus op recursieve zelfverbetering",
+  "summary": "Taalmodellen kunnen zichzelf nog niet trainen, maar Anthropic meet hoe ver AI-workflows die zichzelf verbeteren al komen.\n\nAnthropic heeft zijn tweede veiligheidsrapport gepubliceerd, gebaseerd op data van het interne model ‘Model 7’, meldt SiliconANGLE. Het rapport gaat over RSI, recursieve zelfverbetering: workflows waarin AI-modellen automatisch hun eigen capaciteiten vergroten. Volgens het rapport kunnen LLM's zichzelf nog niet trainen.",
+  "sources": [
+    "https://siliconangle.com/2026/12/11/anthropic-shares-ai-risk-update-based-on-data-from-internal-model-7/"
+  ],
+  "topic": "claude-desktop",
+  "kind": "claude-desktop",
+  "datum_iso": "2026-12-12",
+  "slug": "anthropic-publiceert-tweede-risicorapport-op-basis-van-inter",
+  "tts_slug": "anthropic-publiceert-tweede-risicorapport-op-basis-van-inter",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-12T05:37:31",
+  "size_kb": 14
+}
