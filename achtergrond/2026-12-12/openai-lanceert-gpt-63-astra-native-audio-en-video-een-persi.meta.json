@@ -1,0 +1,20 @@
+{
+  "title": "OpenAI lanceert GPT-6.3 Astra: native audio en video, een ‘persistent mode’ van meer dan een dag en lagere kosten per taak",
+  "summary": "Minder dan een maand na zijn voorganger komt OpenAI met een model dat beeld en geluid direct verwerkt en zelfstandig dagenlang aan een taak kan werken. Op benchmarks verslaat het Gemini 4 Neon en Claude Fable 5.2.\n\nOpenAI heeft GPT-6.3 Astra uitgebracht, minder dan een maand na het vorige vlaggenschip. Het model verwerkt audio en video rechtstreeks, zonder tussenstap via een transcript, en krijgt een ‘persistent mode’ waarmee het meer dan een dag zelfstandig aan een opdracht kan doorwerken, schr",
+  "sources": [
+    "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
+    "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+    "https://openai.com/index/introducing-gpt-6-3-astra",
+    "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/"
+  ],
+  "topic": "aitech",
+  "kind": "aitech",
+  "datum_iso": "2026-12-12",
+  "slug": "openai-lanceert-gpt-63-astra-native-audio-en-video-een-persi",
+  "tts_slug": "openai-lanceert-gpt-63-astra-native-audio-en-video-een-persi",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-12T05:20:37",
+  "size_kb": 11
+}
