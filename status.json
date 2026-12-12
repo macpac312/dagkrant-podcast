@@ -10,23 +10,8 @@
   ],
   "route": "claude",
   "route_label": "Claude (geplande taak)",
-  "updated_at": "2026-12-12T05:28:33+00:00",
+  "updated_at": "2026-12-12T05:40:10+00:00",
   "history": [
-    {
-      "date": "2026-11-22",
-      "route": "claude",
-      "duration_s": 1864,
-      "finished_at": "2026-11-22T05:38:59+00:00",
-      "durations_s": {
-        "nieuws": 140,
-        "artikelen": 417,
-        "krant": 52,
-        "achtergronden_1": 171,
-        "podcast": 392,
-        "publiceren": 31,
-        "achtergronden_2": 661
-      }
-    },
     {
       "date": "2026-11-23",
       "route": "claude",
@@ -312,6 +297,21 @@
         "publiceren": 28,
         "achtergronden_2": 564
       }
+    },
+    {
+      "date": "2026-12-12",
+      "route": "claude",
+      "duration_s": 1963,
+      "finished_at": "2026-12-12T05:40:10+00:00",
+      "durations_s": {
+        "nieuws": 240,
+        "artikelen": 336,
+        "krant": 60,
+        "achtergronden_1": 164,
+        "podcast": 436,
+        "publiceren": 30,
+        "achtergronden_2": 697
+      }
     }
   ],
   "default_duration_s": 2700,
@@ -347,14 +347,30 @@
     {
       "step": "achtergronden_2",
       "at": "2026-12-12T05:28:33+00:00"
+    },
+    {
+      "step": "klaar",
+      "at": "2026-12-12T05:40:10+00:00"
     }
   ],
-  "status": "running",
+  "status": "done",
   "date": "2026-12-12",
-  "step": "achtergronden (ronde 2)",
-  "step_index": 6,
-  "progress": 86,
+  "step": "klaar",
+  "step_index": 7,
+  "progress": 100,
   "started_at": "2026-12-12T05:07:27+00:00",
-  "finished_at": null,
-  "error": null
+  "finished_at": "2026-12-12T05:40:10+00:00",
+  "duration_s": 1963,
+  "error": null,
+  "durations_s": {
+    "nieuws": 240,
+    "artikelen": 336,
+    "krant": 60,
+    "achtergronden_1": 164,
+    "podcast": 436,
+    "publiceren": 30,
+    "achtergronden_2": 697
+  },
+  "krant_url": "https://macpac312.github.io/dagkrant-podcast/2026-12-12.html",
+  "laatste_url": "https://macpac312.github.io/dagkrant-podcast/laatste.html"
 }
