@@ -1,0 +1,87 @@
+<div style="margin:-1.5rem -2rem 1.5rem;overflow:hidden;max-height:220px;position:relative"><img src="https://images.fd.nl/e46d22f258bf6e4882401223e810eac61d2f5b04.png?w=640&fm=jpg&cs=tinysrgb&bg=ffeadb" alt="" loading="lazy" style="width:100%;object-fit:cover;display:block" onerror="this.parentElement.style.display='none'"><div style="position:absolute;bottom:.4rem;right:.6rem;font-size:.55rem;background:rgba(0,0,0,.6);color:#fff;padding:2px 8px;border-radius:3px">© fd.nl</div></div><ul class="bg-bullets">
+<li>Na bijna 3 procent verlies op donderdag stabiliseerde Wall Street vrijdag met kleine winsten.</li>
+<li>Een fors lagere olieprijs duwde Chevron 4,9 procent omlaag en luchtvaartaandelen tot 10,8 procent omhoog.</li>
+<li>Inflatiezorgen en renteverwachtingen maken de financiering van AI-projecten duurder.</li>
+<li>Het beeld blijft broos: de week eindigde onder de streep in mineur.</li>
+</ul>
+<div class="ns-viz"><div class="ns-viz-title">📊 Kerncijfers van de beursvrijdag</div>
+<div class="ns-viz-stats">
+  <div class="ns-viz-stat"><div class="ns-viz-stat-value ns-viz-count" data-target="10.8" data-suffix="%">10.8%</div><div class="ns-viz-stat-label">United Airlines</div></div>
+  <div class="ns-viz-stat"><div class="ns-viz-stat-value ns-viz-count" data-target="4.9" data-prefix="-" data-suffix="%">-4.9%</div><div class="ns-viz-stat-label">Chevron</div></div>
+  <div class="ns-viz-stat"><div class="ns-viz-stat-value ns-viz-count" data-target="17.6" data-prefix="-" data-suffix="%">-17.6%</div><div class="ns-viz-stat-label">GameStop</div></div>
+  <div class="ns-viz-stat"><div class="ns-viz-stat-value ns-viz-count" data-target="1.09" data-suffix="%">1.09%</div><div class="ns-viz-stat-label">Nasdaq</div></div>
+</div></div>
+<h5>Een week die in twee helften viel</h5>
+<p>Wall Street sloot vrijdag een turbulente week af met kleine koerswinsten voor zowel aandelen als obligaties. Dat herstel verdoezelt hoe zwaar donderdag was: alle grote indices verloren toen bijna 3 procent. De aanleiding was een mengsel van nieuwe twijfels over de toekomst van kunstmatige intelligentie, hogere volatiliteit en een inflatierapport dat beleggers deed vermoeden dat de Federal Reserve de rente verder zal verhogen. Juist dat laatste raakt de AI-sector in de kern, want de enorme investeringen in rekencapaciteit worden grotendeels met geleend geld gefinancierd. Hogere rente betekent duurder krediet en een kritischere blik op verwachte rendementen. Vrijdag stabiliseerden de markten: de Nasdaq steeg 1,09 procent, de S&P 500 0,28 procent en de Dow Jones verloor 0,31 procent. Nvidia won ruim 2 procent en maakte zijn weekverlies bijna volledig goed. De zware verliezen van donderdag werden echter niet helemaal goedgemaakt, waardoor de week per saldo negatief eindigde.</p>
+<div class="bg-inline-viz">
+<table style="font-size:.82rem;width:100%;border-collapse:collapse">
+  <thead><tr style="border-bottom:1px solid var(--border)"><th style="text-align:left;padding:.3rem .5rem">Luchtvaart</th><th style="text-align:right;padding:.3rem .5rem">Vrijdag</th></tr></thead>
+  <tbody>
+    <tr><td style="padding:.25rem .5rem">United Airlines</td><td style="text-align:right">+10,8%</td></tr>
+    <tr><td style="padding:.25rem .5rem">Southwest Airlines</td><td style="text-align:right">+6,8%</td></tr>
+    <tr><td style="padding:.25rem .5rem">Delta Airlines</td><td style="text-align:right">+6,7%</td></tr>
+  </tbody>
+</table>
+<p style="font-size:.7rem;color:var(--t3);margin-top:.3rem">Koersreactie Amerikaanse luchtvaartbedrijven op de olieval.</p>
+</div>
+<div class="ns-viz"><div class="ns-viz-title">📈 Koersbewegingen vrijdag (%)</div>
+<div class="ns-viz-chart"><canvas id="chart-bg-1-d5a8aa32"></canvas></div>
+<script>(function(){
+  if(typeof Chart==='undefined')return;
+  var vals=[10.8,6.8,6.7,3.1,1.09,0.28,-0.31,-4.9,-17.6];
+  new Chart(document.getElementById('chart-bg-1-d5a8aa32'),{
+    type:'bar',
+    data:{
+      labels:['United','Southwest','Delta','Netflix','Nasdaq','S&P 500','Dow Jones','Chevron','GameStop'],
+      datasets:[{label:'Koersverandering (%)',data:vals,
+        backgroundColor:vals.map(function(v){return v>=0?'rgba(124,58,237,.75)':'rgba(220,38,38,.75)';}),
+        borderRadius:5}]
+    },
+    options:{
+      animation:{duration:900,easing:'easeOutQuart'},
+      plugins:{legend:{display:false},
+        tooltip:{backgroundColor:'rgba(28,25,23,.9)',titleColor:'#fafaf9',bodyColor:'#d4d0cb',cornerRadius:8,padding:10}},
+      scales:{
+        y:{grid:{color:'rgba(148,163,184,.15)'},ticks:{color:'#78716c'}},
+        x:{grid:{display:false},ticks:{color:'#78716c'}}
+      },
+      responsive:true,maintainAspectRatio:false
+    }
+  });
+})();</script></div>
+<h5>Waarom olie de winnaars en verliezers bepaalt</h5>
+<p>De sterkste uitslagen kwamen niet uit de techsector maar uit de energie- en luchtvaartwereld, en beide hadden dezelfde oorzaak: een fors dalende olieprijs. Voor Chevron is olie de kern van de omzet; een goedkoper vat drukt direct op de verwachte winst, en het aandeel zakte 4,9 procent. Omdat Chevron in de Dow Jones zit, trok het bedrijf ook de index omlaag. Voor luchtvaartmaatschappijen werkt het spiegelbeeldig. Brandstof is voor hen een van de grootste kostenposten, dus goedkopere kerosine verbetert de marges vrijwel meteen. Daar komt bij dat een lagere olieprijs de inflatieverwachting temperen kan, en daarmee de angst voor verdere renteverhogingen. Beleggers prijsden dat vooruitzicht vrijdag in: Delta won 6,7 procent, Southwest 6,8 procent en United 10,8 procent. Die uitslagen zijn groot voor bedrijven van deze omvang en laten zien hoe gevoelig de sector is voor de brandstofprijs. Of de koersen houdbaar zijn, hangt af van de vraag of de olieprijs laag blijft.</p>
+<blockquote>Beleggers prijsden het vooruitzicht van lagere inflatie en vooral goedkopere kerosine in.</blockquote>
+<div class="ns-viz"><div class="ns-viz-title">⚡ Eén olieval, twee uitkomsten</div>
+<div class="ns-viz-flow"><svg viewBox="0 0 720 220" xmlns="http://www.w3.org/2000/svg">
+  <defs><marker id="arr1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker></defs>
+  <rect class="anim-node" x="10" y="80" width="140" height="60" rx="9" fill="#7c3aed" fill-opacity=".13" stroke="#7c3aed" stroke-width="1.8"/>
+  <text x="80" y="107" text-anchor="middle" font-size="12" font-weight="700" fill="#7c3aed">Olieprijs</text>
+  <text x="80" y="124" text-anchor="middle" font-size="11" fill="#44403c">zakt fors</text>
+  <path class="anim-line" d="M153,95 L233,45" stroke="#7c3aed" stroke-width="2.5" fill="none" marker-end="url(#arr1)"/>
+  <path class="anim-line" d="M153,125 L233,175" stroke="#7c3aed" stroke-width="2.5" fill="none" marker-end="url(#arr1)"/>
+  <rect class="anim-node" x="236" y="15" width="150" height="60" rx="9" fill="#a78bfa" fill-opacity=".13" stroke="#a78bfa" stroke-width="1.8"/>
+  <text x="311" y="42" text-anchor="middle" font-size="12" font-weight="700" fill="#7c3aed">Goedkopere kerosine</text>
+  <text x="311" y="59" text-anchor="middle" font-size="11" fill="#44403c">lagere kosten</text>
+  <rect class="anim-node" x="236" y="145" width="150" height="60" rx="9" fill="#a78bfa" fill-opacity=".13" stroke="#a78bfa" stroke-width="1.8"/>
+  <text x="311" y="172" text-anchor="middle" font-size="12" font-weight="700" fill="#7c3aed">Lagere olie-omzet</text>
+  <text x="311" y="189" text-anchor="middle" font-size="11" fill="#44403c">minder winst</text>
+  <line class="anim-line" x1="389" y1="45" x2="469" y2="45" stroke="#7c3aed" stroke-width="2.5" marker-end="url(#arr1)"/>
+  <line class="anim-line" x1="389" y1="175" x2="469" y2="175" stroke="#7c3aed" stroke-width="2.5" marker-end="url(#arr1)"/>
+  <rect class="anim-node" x="472" y="15" width="170" height="60" rx="9" fill="#7c3aed" fill-opacity=".13" stroke="#7c3aed" stroke-width="1.8"/>
+  <text x="557" y="42" text-anchor="middle" font-size="12" font-weight="700" fill="#7c3aed">Delta, Southwest, United</text>
+  <text x="557" y="59" text-anchor="middle" font-size="11" fill="#44403c">+6,7% / +6,8% / +10,8%</text>
+  <rect class="anim-node" x="472" y="145" width="170" height="60" rx="9" fill="#7c3aed" fill-opacity=".13" stroke="#7c3aed" stroke-width="1.8"/>
+  <text x="557" y="172" text-anchor="middle" font-size="12" font-weight="700" fill="#7c3aed">Chevron</text>
+  <text x="557" y="189" text-anchor="middle" font-size="11" fill="#44403c">-4,9%, ook Dow Jones lager</text>
+</svg></div></div>
+<h5>Wat dit betekent voor beleggers</h5>
+<p>Voor beleggers is de les dat de markt op twee snelheden draait. Aan de ene kant staat de AI-handel, die gevoelig is voor rente en inflatie en daardoor snel van sentiment wisselt. Aan de andere kant staan sectoren die sterk reageren op grondstoffenprijzen. Ook de losse verhalen van de dag laten zien hoe nerveus de markt is. GameStop verloor 17,6 procent na plannen om ruim 600 miljoen nieuwe aandelen uit te geven, waardoor het aantal uitstaande aandelen meer dan zou verdubbelen. Netflix won 3,1 procent na berichten dat het de Amerikaanse rechten op het WK voetbal voor mannen in 2030 en 2034 heeft verworven, ten koste van concurrenten als Fox en Amazon. Voor Europese beleggers speelt mee dat Amerikaanse rente- en olie-ontwikkelingen doorwerken in brandstofkosten en financieringsvoorwaarden, al noemt het bronmateriaal daar zelf geen cijfers over.</p>
+<div class="ns-viz"><div class="ns-viz-title">🔄 Donderdag versus vrijdag</div>
+<div class="ns-viz-scenario">
+  <div class="ns-viz-scenario-side ns-viz-scenario-before"><h6>DONDERDAG</h6><p>Alle grote indices verliezen bijna 3 procent door AI-zorgen, volatiliteit en een inflatierapport dat renteverhoging voedt.</p></div>
+  <div class="ns-viz-scenario-arrow">→</div>
+  <div class="ns-viz-scenario-side ns-viz-scenario-after"><h6>VRIJDAG</h6><p>Nasdaq +1,09 en S&amp;P 500 +0,28 procent; de olieprijs zakt en luchtvaart springt omhoog, Chevron zakt.</p></div>
+</div></div>
+<h5>Conclusie</h5>
+<p>Vrijdag was geen trendbreuk maar een adempauze. De onderliggende spanning, een mogelijk hogere rente tegenover de enorme financieringsbehoefte van AI, is niet weg; de olieprijs bood slechts tijdelijk verlichting. Wie de luchtvaartkoersen als nieuwe norm ziet, rekent op een olieprijs die laag blijft, en dat is precies de variabele die beleggers het minst kunnen sturen. De week in mineur blijft de betere graadmeter dan de herstelrally van één dag.</p><div style="margin:1.4rem 0 .8rem;border-radius:8px;overflow:hidden;background:var(--bg2);border:1px solid var(--border)"><a href="https://www.youtube.com/watch?v=uFTFbU_kzIk" target="_blank" style="display:flex;align-items:center;gap:.8rem;padding:.7rem;text-decoration:none;color:inherit"><img src="https://img.youtube.com/vi/uFTFbU_kzIk/mqdefault.jpg" style="width:120px;height:68px;object-fit:cover;border-radius:4px;flex-shrink:0" onerror="this.parentElement.parentElement.style.display='none'"><div><div style="font-size:.65rem;color:var(--t3);margin-bottom:.25rem">&#9654; YouTube</div><div style="font-size:.85rem;font-weight:600;line-height:1.3">Olieprijs kelderde met 6% — Luchtvaartmaatschappijen stegen sterk ✈️ | 12 december 2026</div></div></a></div><div class="bg-footer" style="margin-top:1.5rem;padding-top:.8rem;border-top:1px solid var(--border)"><strong>Bronnen:</strong> <a href="https://fd.nl/financiele-markten/1622334/wall-street-in-de-ban-van-goedkope-olie" target="_blank" style="color:var(--accent)">fd.nl ↗</a></div>
