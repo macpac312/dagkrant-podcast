@@ -1,0 +1,16 @@
+{
+  "title": "Anthropic bereidt samenvoeging van Chat en Code in Claude voor",
+  "summary": "Een optie in de bèta van Claude desktop zet Chat, Local, Cloud en SSH in één invoerveld. Anthropic heeft het niet aangekondigd.\n\nIn de bèta van de nieuwe Claude-desktopapp is een optie ‘Merge Chat and Code’ opgedoken, meldt TestingCatalog. Daarmee komen de modi Chat, Local, Cloud en SSH samen in één composer. Anthropic heeft de functie niet officieel aangekondigd.",
+  "sources": [
+    "https://www.testingcatalog.com/anthropic-prepares-to-merge-chat-and-code-in-claude/"
+  ],
+  "topic": "claude-desktop",
+  "kind": "claude-desktop",
+  "datum_iso": "2026-12-13",
+  "slug": "anthropic-bereidt-samenvoeging-van-chat-en-code-in-claude-vo",
+  "tts_slug": "anthropic-bereidt-samenvoeging-van-chat-en-code-in-claude-vo",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-13T05:34:19",
+  "size_kb": 14
+}

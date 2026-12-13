@@ -1,0 +1,16 @@
+{
+  "title": "Kritieke kwetsbaarheden in orjson blijven ongepatcht",
+  "summary": "Trail of Bits vond ernstige lekken in de populaire Python JSON-bibliotheek, maar kreeg de maintainer niet zover een fix uit te brengen.\n\nTrail of Bits heeft kritieke kwetsbaarheden gevonden in orjson, een veelgebruikte Python/C-bibliotheek voor het parsen van JSON, meldt Simon Willison. De onderzoekers kregen de maintainer niet zover een gepatchte versie uit te brengen. Wie orjson gebruikt voor JSON uit onbetrouwbare bronnen, loopt risico.",
+  "sources": [
+    "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/"
+  ],
+  "topic": "aitech",
+  "kind": "aitech",
+  "datum_iso": "2026-12-13",
+  "slug": "kritieke-kwetsbaarheden-in-orjson-blijven-ongepatcht",
+  "tts_slug": "kritieke-kwetsbaarheden-in-orjson-blijven-ongepatcht",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-13T05:34:18",
+  "size_kb": 16
+}

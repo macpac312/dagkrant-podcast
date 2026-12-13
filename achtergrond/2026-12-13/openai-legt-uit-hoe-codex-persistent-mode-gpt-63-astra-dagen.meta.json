@@ -1,0 +1,16 @@
+{
+  "title": "OpenAI legt uit hoe Codex’ Persistent Mode GPT-6.3 Astra dagenlang laat doorwerken",
+  "summary": "In Persistent Mode werkt Codex zelfstandig door aan meerstaps-projecten, zonder steeds nieuwe prompts, en gebruikt het geen tokens tijdens rustperiodes.\n\nOpenAI heeft uitgelegd hoe de Persistent Mode van Codex werkt. GPT-6.3 Astra kan daarmee meerstapsprojecten aanpakken zonder herhaalde prompts, van app-migraties tot 3D-scènes. Codex blijft zijn werk zelfstandig verfijnen en gebruikt geen tokens in de ‘rust’-fase.",
+  "sources": [
+    "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/"
+  ],
+  "topic": "aitech",
+  "kind": "aitech",
+  "datum_iso": "2026-12-13",
+  "slug": "openai-legt-uit-hoe-codex-persistent-mode-gpt-63-astra-dagen",
+  "tts_slug": "openai-legt-uit-hoe-codex-persistent-mode-gpt-63-astra-dagen",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-13T05:34:18",
+  "size_kb": 15
+}

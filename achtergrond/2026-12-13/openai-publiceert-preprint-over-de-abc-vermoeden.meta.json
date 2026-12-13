@@ -1,0 +1,16 @@
+{
+  "title": "OpenAI publiceert preprint over de abc-vermoeden",
+  "summary": "Een paper over het abc-vermoeden in de math-repository van OpenAI haalde ruim 500 punten op Hacker News.\n\nIn OpenAI’s openbare math-repository verscheen een preprint over het abc-vermoeden, gedateerd 11 december. Op Hacker News leverde het meer dan 500 punten en bijna 500 reacties op.\n\nHet abc-vermoeden is een van de bekendste open problemen in de getaltheorie; een eerder claimed bewijs van Shinichi Mochizuki wordt door de meeste wiskundigen niet geaccepteerd.",
+  "sources": [
+    "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
+  ],
+  "topic": "aitech",
+  "kind": "aitech",
+  "datum_iso": "2026-12-13",
+  "slug": "openai-publiceert-preprint-over-de-abc-vermoeden",
+  "tts_slug": "openai-publiceert-preprint-over-de-abc-vermoeden",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-13T05:34:18",
+  "size_kb": 14
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Molmo 3: compacte open modellen met 3D-ruimtelijk inzicht",
+  "summary": "Het Allen Institute for AI brengt vision-modellen van 4 en 8 miljard parameters uit die afstanden en oriëntatie inschatten en grotere API-modellen verslaan.\n\nHet Allen Institute for AI heeft Molmo 3 uitgebracht, een open vision-model dat afstanden schat, ziet welke kant oppervlakken op wijzen en objecten in 3D detecteert. De versies van 4 en 8 miljard parameters verslaan op die taken veel grotere API-modellen, waaronder Gemini.",
+  "sources": [
+    "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/"
+  ],
+  "topic": "aitech",
+  "kind": "aitech",
+  "datum_iso": "2026-12-13",
+  "slug": "molmo-3-compacte-open-modellen-met-3d-ruimtelijk-inzicht",
+  "tts_slug": "molmo-3-compacte-open-modellen-met-3d-ruimtelijk-inzicht",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-13T05:34:18",
+  "size_kb": 12
+}

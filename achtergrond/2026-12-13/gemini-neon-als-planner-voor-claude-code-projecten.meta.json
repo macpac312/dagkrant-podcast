@@ -1,0 +1,16 @@
+{
+  "title": "Gemini Neon als planner voor Claude Code-projecten",
+  "summary": "Een XDA-schrijver laat Gemini Neon de architectuur plannen en Claude Code uitvoeren, en ziet een duidelijk verschil.\n\nEen schrijver van XDA Developers vertelt hoe hij Gemini Neon is gaan gebruiken om zijn Claude Code-projecten te plannen. Veel van zijn langste gesprekken met Claude Code vonden al plaats in Plan mode, over architectuurkeuzes; door het plannen bij een ander model te leggen, zag hij een merkbaar verschil.",
+  "sources": [
+    "https://www.xda-developers.com/started-letting-gemini-neon-plan-my-claude-code-projects-difference-was-hard-to-ignore/"
+  ],
+  "topic": "claude-desktop",
+  "kind": "claude-desktop",
+  "datum_iso": "2026-12-13",
+  "slug": "gemini-neon-als-planner-voor-claude-code-projecten",
+  "tts_slug": "gemini-neon-als-planner-voor-claude-code-projecten",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-13T05:34:19",
+  "size_kb": 17
+}

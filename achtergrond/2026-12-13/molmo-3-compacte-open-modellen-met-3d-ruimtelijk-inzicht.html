@@ -1,0 +1,68 @@
+<div style="margin:-1.5rem -2rem 1.5rem;overflow:hidden;max-height:220px;position:relative"><img src="https://the-decoder.com/wp-content/uploads/2026/12/molmo-3-01-hero.jpg" alt="" loading="lazy" style="width:100%;object-fit:cover;display:block" onerror="this.parentElement.style.display='none'"><div style="position:absolute;bottom:.4rem;right:.6rem;font-size:.55rem;background:rgba(0,0,0,.6);color:#fff;padding:2px 8px;border-radius:3px">© the-decoder.com</div></div><ul class="bg-bullets">
+<li>Ai2 brengt Molmo 3 uit in versies van 4 en 8 miljard parameters, met open gewichten, code en trainingsdata.</li>
+<li>Het model schat afstanden in meters en ziet welke kant oppervlakken op wijzen.</li>
+<li>Afstandsschattingen zitten in 83 procent van de gevallen dicht bij de waarheid, tegen 62 procent bij Gemini 4 Argon.</li>
+<li>Op sommige taken blijven gespecialiseerde of grotere modellen voor.</li>
+</ul>
+<div class="ns-viz"><div class="ns-viz-title">📊 Afstand tot punt in beeld: nauwkeurigheid</div>
+<div class="ns-viz-bars">
+<div class="ns-viz-bar-row"><div class="ns-viz-bar-label">Molmo 3</div><div class="ns-viz-bar-track"><div class="ns-viz-bar-fill" style="--w:83%">83%</div></div></div>
+<div class="ns-viz-bar-row"><div class="ns-viz-bar-label">Gemini 4 Argon</div><div class="ns-viz-bar-track"><div class="ns-viz-bar-fill" style="--w:62%">62%</div></div></div>
+</div>
+</div>
+<h5>Van herkennen naar begrijpen</h5>
+<p>Visuele modellen herkennen doorgaans wat er in een foto staat, maar falen vaak bij ruimtelijke vragen: hoe ver staat dat object, welke kant wijst dit oppervlak op, waar zit hetzelfde punt vanuit een andere camerahoek? Het Allen Institute for AI (Ai2) wil dat gat dichten met Molmo 3. Het model schat afstanden in meters, bepaalt de oriëntatie van oppervlakken, koppelt punten tussen camerabeelden en geeft aan wanneer een punt in een van de beelden verborgen is. Op verzoek markeert het een object met een punt, trekt het de contour of tekent een driedimensionale omlijnende doos, zonder een apart model zoals Meta's SAM. Er zijn versies van 4 en 8 miljard parameters, en Ai2 publiceert naast de gewichten ook de code en de trainingsdata, wat verder gaat dan de open-weight-releases van veel andere laboratoria.</p>
+<div class="ns-viz ns-viz-mech" data-autoplay="0">
+<div class="ns-viz-title">🔬 Hoe Molmo 3 ruimte leest</div>
+<div class="ns-viz-mech-subtitle">Van een foto naar afstand, richting en een 3D-omlijning</div>
+<div class="ns-viz-mech-pills">
+<button class="ns-viz-mech-pill active" data-fase="0"><span class="num">1</span><span class="label">Beeld in</span></button>
+<button class="ns-viz-mech-pill" data-fase="1"><span class="num">2</span><span class="label">Ruimte schatten</span></button>
+<button class="ns-viz-mech-pill" data-fase="2"><span class="num">3</span><span class="label">Aanwijzen</span></button>
+<button class="ns-viz-mech-pill" data-fase="3"><span class="num">4</span><span class="label">DoPoints</span></button>
+</div>
+<div class="ns-viz-mech-stages">
+<div class="ns-viz-mech-fase active" data-fase="0">
+<div class="ns-viz-mech-illu"><svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg"><rect width="320" height="200" fill="#f5f5f4"/><rect x="40" y="50" width="100" height="90" fill="#a78bfa" fill-opacity=".2" stroke="#7c3aed"/><rect x="180" y="50" width="100" height="90" fill="#a78bfa" fill-opacity=".2" stroke="#7c3aed"/><circle cx="90" cy="95" r="6" fill="#7c3aed"/><circle cx="235" cy="85" r="6" fill="#7c3aed"/><text x="90" y="165" text-anchor="middle" font-size="11" font-weight="400" fill="#44403c">Beeld 1</text><text x="230" y="165" text-anchor="middle" font-size="11" font-weight="400" fill="#44403c">Beeld 2</text><text x="160" y="30" text-anchor="middle" font-size="11" font-weight="700" fill="#7c3aed">Hetzelfde punt, twee hoeken</text></svg></div>
+<div class="ns-viz-mech-info"><h6>Beeld in</h6><p class="korte">Het model krijgt één of meer foto’s.</p><p class="uitleg">Anders dan een gewone vision-taak vraagt dit om inzicht in diepte en camerahoek. Meerdere gezichtspunten helpen om punten te matchen.</p></div>
+</div>
+<div class="ns-viz-mech-fase" data-fase="1">
+<div class="ns-viz-mech-illu"><svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg"><rect width="320" height="200" fill="#f5f5f4"/><rect x="30" y="70" width="100" height="50" rx="9" fill="#7c3aed" stroke="#7c3aed" stroke-width="1.8"/><text x="80.0" y="99.0" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">Camera</text><line x1="132" y1="95" x2="220" y2="95" stroke="#7c3aed" stroke-width="2.5"/><circle cx="220" cy="95" r="4" fill="#7c3aed"/><rect x="222" y="70" width="70" height="50" rx="9" fill="#a78bfa" fill-opacity=".15" stroke="#a78bfa" stroke-width="1.8"/><text x="257.0" y="92.0" text-anchor="middle" font-size="12" font-weight="700" fill="#a78bfa">x meter</text><text x="257.0" y="108.0" text-anchor="middle" font-size="10" fill="#44403c">afstand</text><text x="160" y="150" text-anchor="middle" font-size="11" font-weight="700" fill="#7c3aed">Afstand + oppervlakte-oriëntatie</text></svg></div>
+<div class="ns-viz-mech-info"><h6>Ruimte schatten</h6><p class="korte">Afstand in meters en richting van oppervlakken.</p><p class="uitleg">Het model schat hoe ver een punt weg is en welke kant een oppervlak op staat. Verborgen punten worden herkend als ze in een van de beelden niet te zien zijn.</p></div>
+</div>
+<div class="ns-viz-mech-fase" data-fase="2">
+<div class="ns-viz-mech-illu"><svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg"><rect width="320" height="200" fill="#f5f5f4"/><circle cx="160" cy="100" r="6" fill="#7c3aed"/><polygon points="110,70 210,70 230,100 130,100" fill="none" stroke="#7c3aed" stroke-width="2"/><polygon points="110,70 110,120 130,150 130,100" fill="none" stroke="#a78bfa" stroke-width="2"/><text x="160" y="185" text-anchor="middle" font-size="11" font-weight="700" fill="#7c3aed">Punt · contour · 3D-doos</text></svg></div>
+<div class="ns-viz-mech-info"><h6>Aanwijzen</h6><p class="korte">Punt, contour of 3D-doos op verzoek.</p><p class="uitleg">Molmo 3 markeert objecten met een punt, trekt hun contour zonder apart segmentatiemodel en tekent een 3D-omlijning rond het object.</p></div>
+</div>
+<div class="ns-viz-mech-fase" data-fase="3">
+<div class="ns-viz-mech-illu"><svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg"><rect width="320" height="200" fill="#f5f5f4"/><rect x="30" y="60" width="90" height="70" rx="9" fill="#a78bfa" fill-opacity=".15" stroke="#a78bfa" stroke-width="1.8"/><text x="75.0" y="92.0" text-anchor="middle" font-size="12" font-weight="700" fill="#a78bfa">Apparaat</text><text x="75.0" y="108.0" text-anchor="middle" font-size="10" fill="#44403c">foto</text><line x1="122" y1="95" x2="190" y2="80" stroke="#7c3aed" stroke-width="2.5"/><circle cx="190" cy="80" r="4" fill="#7c3aed"/><circle cx="200" cy="80" r="10" fill="none" stroke="#7c3aed" stroke-width="3"/><text x="220" y="110" text-anchor="middle" font-size="11" font-weight="700" fill="#7c3aed">druk</text><text x="160" y="170" text-anchor="middle" font-size="10" font-weight="400" fill="#44403c">Training: 552 mensen markeerden locaties</text></svg></div>
+<div class="ns-viz-mech-info"><h6>DoPoints</h6><p class="korte">Stappen en handelingen op de foto zelf.</p><p class="uitleg">Bij een foto van een waterdistilleerder markeert het model per stap de relevante plek, zoals handvat of startknop, met een pijl of icoon voor vasthouden, schuiven, drukken of trekken.</p></div>
+</div>
+</div>
+<div class="ns-viz-mech-controls">
+<button class="ns-viz-mech-prev" title="Vorige fase">◀</button>
+<button class="ns-viz-mech-play" title="Auto-play"><span class="play-icon">▶</span></button>
+<button class="ns-viz-mech-next" title="Volgende fase">▶</button>
+<span class="ns-viz-mech-progress">1/4</span>
+</div>
+</div>
+<h5>Waar het wint en waar niet</h5>
+<p>Volgens het technisch rapport van Ai2 liggen de afstandsschattingen van Molmo 3 voor losse punten in 83 procent van de gevallen dicht bij de werkelijke waarde, tegen 62 procent voor Gemini 4 Argon. De voorsprong is het grootst wanneer punten tussen meerdere beelden moeten worden gematcht en de afstand moet worden geschat; GPT-6 Astra blijft daar ver achter. Op Ai2's eigen benchmark voor oppervlakte-oriëntatie verslaat het model nipt de specialist Metric3D v2, maar op gevestigde benchmarks als NYUv2 blijven gespecialiseerde modellen voorop. Gemini 4 Argon is nog steeds beter in het markeren en uitsnijden van objecten. Bij vragen over ruimtelijke relaties is Molmo 3 het beste open model, al scoren enkele commerciële modellen hoger. Zelfs de 4B-versie presteert beter dan het veel grotere Qwen3.8-27B. Let op: dit zijn cijfers van de ontwikkelaar zelf.</p>
+<div class="ns-viz"><div class="ns-viz-title">📊 Molmo 3 in cijfers</div>
+<div class="ns-viz-stats">
+<div class="ns-viz-stat"><div class="ns-viz-stat-value ns-viz-count" data-target="4" data-prefix="" data-suffix=" mrd">4 mrd</div><div class="ns-viz-stat-label">Parameters, kleinste versie</div></div>
+<div class="ns-viz-stat"><div class="ns-viz-stat-value ns-viz-count" data-target="8" data-prefix="" data-suffix=" mrd">8 mrd</div><div class="ns-viz-stat-label">Parameters, grotere versie</div></div>
+<div class="ns-viz-stat"><div class="ns-viz-stat-value ns-viz-count" data-target="552" data-prefix="" data-suffix="">552</div><div class="ns-viz-stat-label">Mensen die locaties en bewegingen markeerden</div></div>
+</div>
+</div>
+<div class="ns-viz"><div class="ns-viz-title">💡 Verklaard</div>
+<div class="ns-viz-concepts">
+<details class="ns-viz-concept"><summary>Open gewichten vs. open data</summary><div class="ns-viz-concept-body">Veel labs delen alleen de modelgewichten. Ai2 publiceert ook de trainingsdata, zodat anderen kunnen nagaan en hertrainen.</div></details>
+<details class="ns-viz-concept"><summary>3D-omlijnende doos</summary><div class="ns-viz-concept-body">Een driedimensionale doos rond een object, die positie, afmeting en richting in de ruimte aangeeft, niet alleen een vlak kader.</div></details>
+<details class="ns-viz-concept"><summary>DoPoints</summary><div class="ns-viz-concept-body">Functie waarmee het model op een foto laat zien hoe een apparaat te bedienen is, stap voor stap, met punten en pijlen.</div></details>
+</div>
+</div>
+<h5>Betekenis voor de markt</h5>
+<p>Het resultaat past in een bredere beweging: compacte, gespecialiseerde modellen die op een smal terrein grotere API-modellen overtreffen. Dat is relevant voor robotica, navigatie en hulpmiddelen die op een apparaat draaien, waar latentie en kosten tellen. Tegelijk maakt de openheid van Ai2 het controleerbaar, iets wat bij gesloten aanbieders ontbreekt, en dat is in een week waarin de sector discussieert over transparantie en toezicht een niet te onderschatten voordeel. De kanttekening is dat voorsprongen op eigen benchmarks niet hetzelfde zijn als voorsprong in de praktijk.</p>
+<h5>Conclusie</h5>
+<p>Molmo 3 bewijst niet dat klein beter is dan groot, maar dat gerichte training op ruimtelijke taken meer oplevert dan schaal alleen. Dat de data openbaar is, maakt de claim toetsbaar. Voor wie robots, camera’s of apparaten bouwt, is dit het meest bruikbare open uitgangspunt van het moment, met de beperking dat gespecialiseerde modellen op vertrouwde benchmarks nog gelden.</p><div style="margin:1.4rem 0 .8rem;border-radius:8px;overflow:hidden;background:var(--bg2);border:1px solid var(--border)"><a href="https://www.youtube.com/watch?v=zPyMMtOo8Rw" target="_blank" style="display:flex;align-items:center;gap:.8rem;padding:.7rem;text-decoration:none;color:inherit"><img src="https://img.youtube.com/vi/zPyMMtOo8Rw/mqdefault.jpg" style="width:120px;height:68px;object-fit:cover;border-radius:4px;flex-shrink:0" onerror="this.parentElement.parentElement.style.display='none'"><div><div style="font-size:.65rem;color:var(--t3);margin-bottom:.25rem">&#9654; YouTube</div><div style="font-size:.85rem;font-weight:600;line-height:1.3">Molmo 3: compacte open modellen met 3D-ruimtelijk inzicht 2026</div></div></a></div><div class="bg-footer" style="margin-top:1.5rem;padding-top:.8rem;border-top:1px solid var(--border)"><strong>Bronnen:</strong> <a href="https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/" target="_blank" style="color:var(--accent)">the-decoder.com ↗</a></div>
