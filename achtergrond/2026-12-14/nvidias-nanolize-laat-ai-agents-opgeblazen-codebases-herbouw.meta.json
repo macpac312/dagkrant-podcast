@@ -1,0 +1,16 @@
+{
+  "title": "Nvidia's Nanolize laat AI-agents opgeblazen codebases herbouwen met de helft minder code",
+  "summary": "Open-sourceprojecten krijgen 45 tot 59% minder code met behoud van functionaliteit. Een 'firewall' voorkomt dat de AI de tests beïnvloedt.\n\nNvidia Research introduceert Nanolize, een methode waarbij AI-agents open-sourceprojecten opnieuw schrijven met gemiddeld 45 tot 59% minder code, met behoud van volledige functionaliteit. Een firewall scheidt de agent die code schrijft van de agent die tests ontwerpt, zodat de AI zijn eigen toetsen niet kan bespelen.",
+  "sources": [
+    "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/"
+  ],
+  "topic": "aitech",
+  "kind": "aitech",
+  "datum_iso": "2026-12-14",
+  "slug": "nvidias-nanolize-laat-ai-agents-opgeblazen-codebases-herbouw",
+  "tts_slug": "nvidias-nanolize-laat-ai-agents-opgeblazen-codebases-herbouw",
+  "archive_hits": 0,
+  "has_visuals": true,
+  "generated_at": "2026-12-14T05:37:13",
+  "size_kb": 14
+}

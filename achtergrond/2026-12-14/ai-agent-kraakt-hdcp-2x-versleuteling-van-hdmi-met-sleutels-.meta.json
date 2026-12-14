@@ -1,0 +1,16 @@
+{
+  "title": "AI-agent kraakt HDCP 2.x-versleuteling van HDMI met sleutels uit 303 monitoren",
+  "summary": "De agent verzamelde private keys uit firmware van honderden monitormodellen. Hacker News-bericht met bijna 500 punten.\n\nEen AI-agent heeft de HDCP 2.x-kopieerbeveiliging van HDMI gekraakt met private keys uit 303 monitormodellen, meldt MLQ.ai. De agent haalde de sleutels uit firmware en gebruikte ze om de versleuteling te omzeilen.\n\nHet bericht trok op Hacker News bijna 500 punten.",
+  "sources": [
+    "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/"
+  ],
+  "topic": "aitech",
+  "kind": "aitech",
+  "datum_iso": "2026-12-14",
+  "slug": "ai-agent-kraakt-hdcp-2x-versleuteling-van-hdmi-met-sleutels-",
+  "tts_slug": "ai-agent-kraakt-hdcp-2x-versleuteling-van-hdmi-met-sleutels-",
+  "archive_hits": 0,
+  "has_visuals": true,
+  "generated_at": "2026-12-14T05:37:13",
+  "size_kb": 15
+}

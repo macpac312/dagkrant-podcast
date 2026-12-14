@@ -1,0 +1,17 @@
+{
+  "title": "GPT-6.3 Astra: van microfilmscanner tot 3D-animatie",
+  "summary": "OpenAI's nieuwe model bedient zelfstandig een robotscanner en blinkt uit in video en 3D. Eerste tests zijn indrukwekkend.\n\nIn een test van historicus Mark Humphries leerde OpenAI's GPT-6.3 Astra in twintig minuten zelf een robotische microfilmscanner bedienen via Computer Use, van focus en zoom tot het benoemen van bestanden. Het kostte 3,7 seconden per pagina en ongeveer 50 cent per filmrol.\n\nSimon Willison, 48 uur na de algemene beschikbaarheid, noemt het model 'een beest' in 2D- en 3D-animati",
+  "sources": [
+    "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/",
+    "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+  ],
+  "topic": "aitech",
+  "kind": "aitech",
+  "datum_iso": "2026-12-14",
+  "slug": "gpt-63-astra-van-microfilmscanner-tot-3d-animatie",
+  "tts_slug": "gpt-63-astra-van-microfilmscanner-tot-3d-animatie",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-14T05:37:13",
+  "size_kb": 14
+}
