@@ -1,0 +1,18 @@
+{
+  "title": "OpenAI en Google lanceren op één dag een AI die je computer bedient",
+  "summary": "OpenAI's Skydive bekijkt je Mac via een live videobeeld en handelt op spraak. Google maakt van Gemini een agent die zelf taken uitvoert en elke ochtend uit zichzelf contact zoekt.\n\nOpenAI introduceerde maandag Skydive, een functie in de ChatGPT-app voor macOS waarmee het model je computer in realtime ziet en bedient. In plaats van telkens één screenshot te analyseren, kijkt de AI naar een live beeld van het scherm. Je geeft instructies met tekst of stem en kunt bijsturen terwijl hij werkt. Op Ha",
+  "sources": [
+    "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+    "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/",
+    "https://openai.com/index/meet-skydive"
+  ],
+  "topic": "aitech",
+  "kind": "aitech",
+  "datum_iso": "2026-12-15",
+  "slug": "openai-en-google-lanceren-op-één-dag-een-ai-die-je-computer-",
+  "tts_slug": "openai-en-google-lanceren-op-één-dag-een-ai-die-je-computer-",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-15T05:20:18",
+  "size_kb": 13
+}
