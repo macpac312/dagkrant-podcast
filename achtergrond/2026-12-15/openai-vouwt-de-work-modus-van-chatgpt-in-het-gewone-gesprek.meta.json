@@ -1,0 +1,16 @@
+{
+  "title": "OpenAI vouwt de 'Work'-modus van ChatGPT in het gewone gesprek",
+  "summary": "Bij complexe taken schakelt ChatGPT zelf naar een hoger redeneerniveau; ChatGPT en Codex delen voortaan één tokenbudget.\n\nOpenAI schrapt de aparte 'Work'-modus van ChatGPT. De agentfuncties zitten voortaan in het gewone gesprek; bij complexe taken schakelt ChatGPT automatisch naar een hoger redeneerniveau of stelt dat voor. ChatGPT en Codex delen voortaan één tokenbudget, meldt The Decoder.",
+  "sources": [
+    "https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat/"
+  ],
+  "topic": "aitech",
+  "kind": "aitech",
+  "datum_iso": "2026-12-15",
+  "slug": "openai-vouwt-de-work-modus-van-chatgpt-in-het-gewone-gesprek",
+  "tts_slug": "openai-vouwt-de-work-modus-van-chatgpt-in-het-gewone-gesprek",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-15T05:34:31",
+  "size_kb": 10
+}
