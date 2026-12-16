@@ -1,0 +1,16 @@
+{
+  "title": "OpenAI: GPT-6 Cyber maakt NGINX-lek betrouwbaarder uitbuitbaar",
+  "summary": "Met 'dynamic weird machine programming' blijken sommige fouten makkelijker te misbruiken dan gedacht.\n\nOpenAI heeft met GPT-6 Cyber en een techniek die het 'dynamic weird machine programming' noemt een kwetsbaarheid in NGINX' HTTP/2-implementatie onderzocht. Sommige fouten blijken betrouwbaarder uitbuitbaar dan eerder gedacht.\n\nOpenAI presenteert het als verdedigend onderzoek.",
+  "sources": [
+    "https://openai.com/index/dynamic-weird-machine-programming"
+  ],
+  "topic": "aitech",
+  "kind": "aitech",
+  "datum_iso": "2026-12-16",
+  "slug": "openai-gpt-6-cyber-maakt-nginx-lek-betrouwbaarder-uitbuitbaa",
+  "tts_slug": "openai-gpt-6-cyber-maakt-nginx-lek-betrouwbaarder-uitbuitbaa",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-16T05:34:18",
+  "size_kb": 15
+}
