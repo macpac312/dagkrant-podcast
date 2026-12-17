@@ -1,0 +1,23 @@
+<figure class="reader-hero"><img src="https://q3.itc.cn/q_70/images03/20261216/931c1bf8bf83475a97a3dea44cb2eda4.jpeg" alt="Grok Bot首席工程师土豆姐演讲：所有代码都是垃圾，除了我的！" decoding="async" referrerpolicy="no-referrer-when-downgrade"></figure>
+<h1>Grok Bot首席工程师土豆姐演讲：所有代码都是垃圾，除了我的！</h1>
+<p>AI Coding Agent已经能生成大量代码。但代码写得越快，一个问题越绕不开：这些代码到底可不可信？能不能不逐行检查，就直接交付到生产环境？</p>
+<p>在AI Engineer CODE 2026上，SpaceXSI首席工程师、Grok Bot团队成员Lauren Tan（网名“poteto”，中文社区称她为“土豆姐”）带来了题为《All Code Is Slop (Except Mine)》（所有代码都是垃圾，除了我的）的演讲。</p>
+<p>演讲中，“土豆姐”分享了自己和团队在Coding Agent规模化应用中的工程实践。</p>
+<p>她说的信任，不是靠一句提示词换来的，而是把工程约束一层层做进代码库：代码架构、Lint规则、类型系统、运行时验证和形式化验证。她把这套结构比作一个倒置的金字塔——确定性的代码约束在最底层，自然语言写的Rules和AGENTS.md在最上层。</p>
+<p>她花了六个月，才逐渐达到可以交付数千个Pull Request的状态，其中不少工作甚至可以在睡觉时完成。上个月，她个人向生产环境交付了3000个Pull Request，团队同期交付11000个，PR回滚比例约为0.5%。</p>
+<p>代码库是Agent最重要的输入：里面若堆满反模式和技术债务，Agent会把它们当成正常做法继续复制；约束要写进API、架构、Lint和类型系统，而不是留在AGENTS.md里靠提醒。</p>
+<p>速度和质量不矛盾，前提是工程基础扎实：团队一个月交付11000个Pull Request、回滚比例约0.5%，靠的是改造代码库和把验证融入日常流程，而不是某个神奇的提示词。</p>
+<p>我把Agent的工作环境看作一个倒置的金字塔。最底层是确定性的代码约束，包括API设计、软件架构、重构规范、Lint规则、类型系统、编译器和测试；中间一层是运行时验证和形式化验证；最上层才是Rules、Skills和AGENTS.md等自然语言规则。</p>
+<p>自然语言规则当然有用，但它不应该承担所有工程约束。如果Agent反复犯同一种错误，我们不应该只是再往AGENTS.md里加一条“不要这样做”，而应该想办法通过API设计、架构调整或Lint规则，让这种错误更难发生。</p>
+<p>我们开发了一个叫Dune的客户端框架，可以把它理解为一个面向Electron应用的Next.js式框架。在这个框架里，我们会通过Lint和其他工程约束，明确哪些代码可以写，哪些模式应该避免。</p>
+<p>React的useEffect就是一个例子。Agent经常会在没有充分理解组件生命周期和状态管理的情况下，用useEffect解决各种问题。所以，我们直接在产品代码中禁用了useEffect，只允许在Dune API的少数特定位置使用。</p>
+<p>在Grok Bot项目中，我们还从过去的经验里吸取了教训，决定禁止99%的代码注释。注释很容易过时，开发者也很少认真阅读冗长的注释。更重要的是，注释可能给Agent留下一个“逃生口”：当正确的实现方式比较困难时，Agent可能抓住注释中的某句话，为自己的错误实现寻找理由，而不是解决真正的问题。</p>
+<p>我们在Cursor中还遇到过一个典型问题：Agent经常使用setTimeout、requestAnimationFrame和requestIdleCallback等定时器作为快速修复方案，试图绕过VS Code命令式编程风格与React声明式编程风格之间的架构冲突。</p>
+<p>但这种做法并没有解决根本问题。大量定时器被快速创建和销毁，会带来严重的垃圾回收问题，导致应用卡顿、性能下降。更麻烦的是，Agent还会在代码中添加大量注释，为这些临时修复解释理由。没过多久，类似的定时器就在代码库中不断蔓延。</p>
+<p>为了让Agent更好地理解应用，我们还建立了类似Feature Map的功能地图。它让人和Agent能够使用一套共同的语言描述产品功能。这样，我们就可以明确告诉Agent应该检查应用的哪个部分，以及这个功能应该表现成什么样。</p>
+<p>上个月，我们团队向生产环境交付了11000个Pull Request。稳定版本基本上每天都会发布。仅在10月份，就有大约227名成员至少贡献过一个Pull Request。与此同时我们的PR回滚比例大约只有0.5%。</p>
+<p>我们正在使用Grok Bot的Connectors和Routines等能力，启动Cursor Cloud Agents和Cursor Projects，让多个Agent协同完成更复杂的开发任务，甚至编排数百乃至数千个Agent。</p>
+<p>例如，当一个新版本发布后，我们可以自动创建Cursor Project，让Agent对整个应用和构建产物进行模糊测试。Agent会像真实用户一样操作应用，尝试不同的功能和交互路径，寻找潜在Bug。如果发现问题，它还可以分析原因、提交修复代码，并创建Pull Request。对于符合团队规则的改动，系统甚至可以自动合并。</p>
+<p class="bg-footer">Bron: <a href="https://www.sohu.com/a/1115641635_122980439" target="_blank" rel="noopener">sohu.com</a></p>
+<p class="reader-truncated">Dit artikel lijkt onvolledig (teaser of meter). Open bij de bron voor de volledige tekst.</p>
+<p><a class="reader-bron-link" href="https://www.sohu.com/a/1115641635_122980439" target="_blank" rel="noopener">Open bij de bron ↗</a></p>
