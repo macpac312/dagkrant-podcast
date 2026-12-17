@@ -1,0 +1,17 @@
+{
+  "title": "Claude Enterprise krijgt automatische modelrouter",
+  "summary": "Auto kiest per gesprek tussen Haiku 5.5, Sonnet 5.5 en Opus 5.5.\n\nAnthropic rolt Auto uit in bèta voor Claude Enterprise. De functie routeert chats op basis van het openingsbericht naar Haiku 5.5, Sonnet 5.5 of Opus 5.5.",
+  "sources": [
+    "https://cryptobriefing.com/anthropic-auto-model-router-claude-enterprise-2/",
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxORzctMzhFd0lBUG5reDdfM1JQVjhMNThzeGtYd0Eyb3BsMFVzVnMxcjhDZVJoMnNXaFFkN2dXTWd6cTRmcGZJd3R1Z21hWVNLamtkc0pGM2toeVM0RUJmdUpMX1RZTlR5Uk13WUtqWkQwM2QxMEphSTZmMlFBVk9ic3BjN2NFNzJNdFMxNTJTaFpLUQ?oc=5"
+  ],
+  "topic": "claude-desktop",
+  "kind": "claude-desktop",
+  "datum_iso": "2026-12-17",
+  "slug": "claude-enterprise-krijgt-automatische-modelrouter",
+  "tts_slug": "claude-enterprise-krijgt-automatische-modelrouter",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-17T05:37:03",
+  "size_kb": 11
+}

@@ -1,0 +1,42 @@
+<ul class="bg-bullets">
+<li>Grok Bot heeft een Apple Watch-app (versie 1.31.0) met bot-wissel en directe spraakgesprekken.</li>
+<li>Welke watchOS-versie nodig is en of het zonder iPhone werkt, is nog niet bekend.</li>
+<li>Elders in de keten: Grok in de Tesla zonder premium-abonnement, Grok Bot als persoonlijke agent.</li>
+<li>Het grotere verhaal is vertrouwen: Grok Bot-engineers leveren duizenden PR's af met 0,5% terugdraaien.</li>
+</ul>
+<div class="ns-viz"><div class="ns-viz-title">⚖ Grok op elk scherm</div>
+<div class="ns-viz-compare">
+  <div class="ns-viz-compare-col"><h6>⌚ Apple Watch</h6><ul><li>Wisselen tussen bots</li><li>Knop voor direct spraakgesprek</li><li>Apple Watch-ondersteuning volgens Japanse bron alleen met betaald plan</li></ul></div>
+  <div class="ns-viz-compare-col"><h6>🚗 Tesla</h6><ul><li>Software 2026.44.25 of nieuwer</li><li>Werkt zonder premium connectiviteit</li><li>Stuurknop start Grok</li></ul></div>
+  <div class="ns-viz-compare-col"><h6>💬 Slack en Teams</h6><ul><li>Meerdere mensen, één bot</li><li>Taken via e-mail of bericht</li><li>Koppelingen met zakelijke tools</li></ul></div>
+</div></div>
+<h5>De pols als nieuw loket</h5>
+<p>Grok Bot heeft een versie voor de Apple Watch gekregen, met de App Store-release 1.31.0. In de demo kun je wisselen tussen bots en met één knop direct een spraakgesprek starten. De informatie is mager: welke watchOS-versie nodig is en of de app zonder gekoppelde iPhone werkt, is nog onbekend. Een Japanse techsite noemt de Watch-ondersteuning elders een betaalde-planfunctie, wat past bij het model waarin de agent zelf een Grok Premium-abonnement vraagt. Strategisch is het logisch: een bot die taken overneemt, moet bereikbaar zijn op het moment dat de taak opkomt. Spraak is daarvoor het natuurlijke kanaal, zeker op een scherm van enkele centimeters waar typen geen optie is. De Watch werkt dan als afstandsbediening voor een dienst die elders draait.</p>
+<div class="ns-viz"><div class="ns-viz-title">📏 Grok in de Tesla</div>
+<div class="ns-viz-gauge">
+  <svg viewBox="0 0 200 110">
+    <path d="M 20 100 A 80 80 0 0 1 180 100" stroke="#e5e7eb" stroke-width="14" fill="none" stroke-linecap="round"/>
+    <path d="M 20 100 A 80 80 0 0 1 180 100" stroke="#7c3aed" stroke-width="14" fill="none" stroke-linecap="round" class="ns-viz-gauge-arc" style="--off:54"/>
+  </svg>
+  <div class="ns-viz-gauge-val">135/172</div>
+  <div class="ns-viz-gauge-label">Oude spraakcommando's die Grok nu aankan (circa 78%)</div>
+</div></div>
+<h5>Een ecosysteem rond één bot</h5>
+<p>De Watch-app past in een bredere beweging. In de Tesla verschijnt met de holiday-update Grok op meer oudere Model 3's en Y's, zonder premium connectiviteit of wifi, zo blijkt uit de officiële supportpagina voor software 2026.44.25. In Japan was in juli nog één van beide nodig; premium connectiviteit kost daar 1990 yen per maand. Een enkele druk op de stuurknop start Grok, en van de 172 oude spraakcommando's kan Grok er volgens tellingen van eigenaren 135 uitvoeren. Voor gewoon praten is geen account nodig, voor koppelingen met bijvoorbeeld Gmail en agenda wel, en voor de Grok Bot-agent een Grok Premium-abonnement. Het patroon is helder: Grok moet overal zijn waar een microfoon zit, en de betaalmuur zit bij de agent die het eigenlijke werk doet.</p>
+<div class="ns-viz"><div class="ns-viz-title">📊 Grok Bot-engineering in cijfers</div>
+<div class="ns-viz-stats">
+  <div class="ns-viz-stat"><div class="ns-viz-stat-value ns-viz-count" data-target="3000">3000</div><div class="ns-viz-stat-label">PR's van één engineer in een maand</div></div>
+  <div class="ns-viz-stat"><div class="ns-viz-stat-value ns-viz-count" data-target="11000">11000</div><div class="ns-viz-stat-label">PR's van het team</div></div>
+  <div class="ns-viz-stat"><div class="ns-viz-stat-value ns-viz-count" data-target="0.5" data-suffix="%">0.5%</div><div class="ns-viz-stat-label">Teruggedraaid</div></div>
+</div></div>
+<blockquote>Het gaat niet om een slimmere agent, maar om een werkomgeving waarin je hem kunt vertrouwen.</blockquote>
+<h5>Vertrouwen als productkwaliteit</h5>
+<p>Op AI Engineer CODE 2026 beschreef Lauren Tan van het Grok Bot-team hoe zij en haar collega's in een maand 11.000 pull requests leverden, 3000 daarvan van haarzelf, met een terugdraaipercentage van ongeveer 0,5 procent. Haar verklaring is niet een beter model, maar een omgeving die vertrouwen afdwingt: een omgekeerde piramide met aan de basis deterministische beperkingen zoals architectuur, lintregels, typesystemen en tests, daarboven runtime- en formele verificatie, en bovenaan natuurlijke-taalregels. Zo verbood het team de React-hook useEffect in productcode en 99 procent van de codecommentaren, omdat comments agents een uitvlucht geven. Het is een les die ook voor de Watch-app geldt: een bot die op je pols iets mag doen, moet je kunnen vertrouwen, en dat vertrouwen volgt uit de techniek, niet uit marketing. Zes maanden duurde het volgens Tan voordat zij die productiviteit haalde.</p>
+<div class="ns-viz"><div class="ns-viz-title">💡 De omgekeerde piramide</div>
+<div class="ns-viz-concepts">
+  <details class="ns-viz-concept"><summary>Onderlaag: deterministische beperkingen</summary><div class="ns-viz-concept-body">API-ontwerp, architectuur, lint, typesysteem, compiler en tests. Fouten worden onmogelijk of direct zichtbaar.</div></details>
+  <details class="ns-viz-concept"><summary>Middenlaag: verificatie</summary><div class="ns-viz-concept-body">Runtime-verificatie (de agent draait zijn eigen werk) en formele verificatie voor complexe toestanden.</div></details>
+  <details class="ns-viz-concept"><summary>Toplaag: natuurlijke taal</summary><div class="ns-viz-concept-body">Rules, Skills en AGENTS.md. Nuttig, maar mag niet alle beperkingen dragen.</div></details>
+</div></div>
+<h5>Conclusie</h5>
+<p>De Apple Watch-app is klein nieuws met grote implicaties. Elk nieuw scherm verlaagt de drempel om een agent iets te laten doen, en daarmee de eisen aan betrouwbaarheid. Grok Bot kan de race winnen als de technische discipline waar zijn engineers over spreken ook in het product zichtbaar wordt. De onzekerheid over watchOS-versie en iPhone-afhankelijkheid is een detail; de vraag of je jouw pols aan een bot toevertrouwt is dat niet.</p><div style="margin:1.4rem 0 .8rem;border-radius:8px;overflow:hidden;background:var(--bg2);border:1px solid var(--border)"><a href="https://www.youtube.com/watch?v=0N6SpnVPwqI" target="_blank" style="display:flex;align-items:center;gap:.8rem;padding:.7rem;text-decoration:none;color:inherit"><img src="https://img.youtube.com/vi/0N6SpnVPwqI/mqdefault.jpg" style="width:120px;height:68px;object-fit:cover;border-radius:4px;flex-shrink:0" onerror="this.parentElement.parentElement.style.display='none'"><div><div style="font-size:.65rem;color:var(--t3);margin-bottom:.25rem">&#9654; YouTube</div><div style="font-size:.85rem;font-weight:600;line-height:1.3">Wat is er nieuw in Grok Bot - 15 dec. 2026</div></div></a></div><div class="bg-footer" style="margin-top:1.5rem;padding-top:.8rem;border-top:1px solid var(--border)"><strong>Bronnen:</strong> <a href="https://touchlab.jp/2026/12/tesla-grok-no-premium-connectivity/" target="_blank" style="color:var(--accent)">touchlab.jp ↗</a> &bull; <a href="https://www.sohu.com/a/1115641635_122980439" target="_blank" style="color:var(--accent)">sohu.com ↗</a> &bull; <a href="https://news.qq.com/rain/a/20261214A0FVCD00" target="_blank" style="color:var(--accent)">news.qq.com ↗</a></div>
