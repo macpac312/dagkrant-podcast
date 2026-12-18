@@ -1,0 +1,16 @@
+{
+  "title": "Nvidia Nemotron 3.5 Transcribe: voor Arabische spraakherkenning telt de taal van de prompt",
+  "summary": "Hugging Face laat zien dat de prompttaal de nauwkeurigheid van transcriptie beïnvloedt.\n\nEen blog op Hugging Face onderzoekt Arabische spraakherkenning met Nvidia's Nemotron 3.5 Transcribe en laat zien dat de taal waarin de prompt is geschreven uitmaakt voor de kwaliteit van de transcriptie.",
+  "sources": [
+    "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
+  ],
+  "topic": "aitech",
+  "kind": "aitech",
+  "datum_iso": "2026-12-18",
+  "slug": "nvidia-nemotron-35-transcribe-voor-arabische-spraakherkennin",
+  "tts_slug": "nvidia-nemotron-35-transcribe-voor-arabische-spraakherkennin",
+  "archive_hits": 0,
+  "has_visuals": true,
+  "generated_at": "2026-12-18T05:37:33",
+  "size_kb": 13
+}

@@ -1,0 +1,17 @@
+{
+  "title": "Vermoedelijke AI-cyberaanvallen treffen verzekeraar Allstate en ruim 80 Amerikaanse overheidsdiensten",
+  "summary": "Weken aan IT-storingen bij Allstate; een IIS-kwetsbaarheid wordt misbruikt bij onder meer NASA.\n\nDe Amerikaanse verzekeraar Allstate wijt weken aan IT-storingen aan vermoedelijke AI-gedreven cyberaanvallen, die klantenservice en nieuwe verkoop raakten. Tegelijk treft een golf van inbraken via een kwetsbaarheid in Microsoft IIS zo'n tachtig Amerikaanse overheidsdiensten, waaronder NASA.\n\nOok de AFM haalde haar meldloket uit voorzorg offline vanwege een kwetsbaarheid in Microsoft-software.",
+  "sources": [
+    "https://the-decoder.com/suspected-ai-powered-cyberattacks-continue-to-hit-the-private-sector-and-us-government/",
+    "https://www.afm.nl/nl-nl/sector/actueel/2026/dec/pb-persstatement-afm-loket"
+  ],
+  "topic": "aitech",
+  "kind": "aitech",
+  "datum_iso": "2026-12-18",
+  "slug": "vermoedelijke-ai-cyberaanvallen-treffen-verzekeraar-allstate",
+  "tts_slug": "vermoedelijke-ai-cyberaanvallen-treffen-verzekeraar-allstate",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-18T05:37:33",
+  "size_kb": 9
+}
