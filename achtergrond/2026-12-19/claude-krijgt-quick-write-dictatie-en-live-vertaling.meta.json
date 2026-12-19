@@ -1,0 +1,20 @@
+{
+  "title": "Claude krijgt Quick Write-dictatie en live vertaling",
+  "summary": "Quick Write dicteert in bijna elke app op Mac, Windows en Linux; live vertaling komt naar iPhone en Android.\n\nAnthropic heeft Quick Write in bèta uitgebracht in de Claude-desktopapp voor Mac, Windows en Linux. Daarmee kun je in bijna elke andere app of website tekst dicteren; Claude luistert alleen zolang je een sneltoets ingedrukt houdt.\n\nOp iPhone en Android komt live vertaling beschikbaar. Daarnaast kan de spraakmodus taken uitvoeren en is de taalondersteuning uitgebreid.",
+  "sources": [
+    "https://www.online-tech-tips.com/claude-quick-write-dictation-live-translation-apple-watch/",
+    "https://www.pymnts.com/news/artificial-intelligence/2026/anthropic-adds-dictation-live-translation-features-claude/",
+    "https://www.testingcatalog.com/anthropic-launches-claude-quick-write-and-live-translation/",
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQmxDbEVIWGRLRXZhZzA0RHJwRmNreVNrM0w2aUNBWEFpZC1taFBZakY5VjdxRzFnSWJIYkxJemdDbUpqUEhoa1lMSnF2LUNoekJpYzZxZHM5d2REUGpiNTdMQ2FsUU05em9DdlhKRjNJek5GcjlyM2xkZmVadmZ1OTFQcGhBUHpZM25WSzZ1QTRzZEI1a2tDdzkteUNsTk5HNW1oOENXNk1EcGp6MkxFcWNLRQ?oc=5",
+    "https://seekingalpha.com/news/4684339-anthropic-rolls-out-voice-dictation-live-translation-in-claude-app"
+  ],
+  "topic": "claude-desktop",
+  "kind": "claude-desktop",
+  "datum_iso": "2026-12-19",
+  "slug": "claude-krijgt-quick-write-dictatie-en-live-vertaling",
+  "tts_slug": "claude-krijgt-quick-write-dictatie-en-live-vertaling",
+  "archive_hits": 0,
+  "has_visuals": true,
+  "generated_at": "2026-12-19T05:36:05",
+  "size_kb": 11
+}

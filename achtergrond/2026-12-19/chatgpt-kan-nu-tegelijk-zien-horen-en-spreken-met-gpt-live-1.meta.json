@@ -1,0 +1,17 @@
+{
+  "title": "ChatGPT kan nu tegelijk zien, horen en spreken met GPT-Live-1.2",
+  "summary": "OpenAI vervangt Advanced Voice Mode door een model dat live video verwerkt en 15 nieuwe stemmen krijgt.\n\nOpenAI heeft Advanced Voice Mode vervangen door GPT-Live-1.2, een spraakmodel dat ook live video verwerkt. ChatGPT kan nu in real time reageren op wat het via de camera of een gedeeld scherm ziet, terwijl het luistert en praat (full-duplex). Er komen 15 nieuwe stemmen bij.\n\nOntwikkelaars krijgen ook toegang via de API.",
+  "sources": [
+    "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/",
+    "https://openai.com/index/introducing-gpt-live-1-2"
+  ],
+  "topic": "aitech",
+  "kind": "aitech",
+  "datum_iso": "2026-12-19",
+  "slug": "chatgpt-kan-nu-tegelijk-zien-horen-en-spreken-met-gpt-live-1",
+  "tts_slug": "chatgpt-kan-nu-tegelijk-zien-horen-en-spreken-met-gpt-live-1",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-19T05:36:05",
+  "size_kb": 11
+}

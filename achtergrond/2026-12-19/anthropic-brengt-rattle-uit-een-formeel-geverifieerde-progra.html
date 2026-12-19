@@ -1,0 +1,81 @@
+<ul class="bg-bullets">
+<li>Anthropic lanceert Rattle als onderzoekstaal met formele verificatie, voor een tijd waarin AI code schrijft.</li>
+<li>Bewijzen blijven geldig als een implementatie wordt vervangen, zolang de specificatie gelijk blijft.</li>
+<li>Binnen een dag vond een onderzoeker drie bugs in de 'geverifieerde' parser.</li>
+<li>Het bewijs is zo goed als de specificatie waartegen het wordt gevoerd.</li>
+</ul>
+<div class="ns-viz ns-viz-mech" data-autoplay="0">
+<div class="ns-viz-title">🔬 Hoe Rattle een programma bewijst</div>
+<div class="ns-viz-mech-subtitle">Van contract naar bewijs, en waar het toch wringt</div>
+<div class="ns-viz-mech-pills">
+<button class="ns-viz-mech-pill active" data-fase="0"><span class="num">1</span><span class="label">Contract</span></button>
+<button class="ns-viz-mech-pill" data-fase="1"><span class="num">2</span><span class="label">Bewijs</span></button>
+<button class="ns-viz-mech-pill" data-fase="2"><span class="num">3</span><span class="label">Verwisselen</span></button>
+<button class="ns-viz-mech-pill" data-fase="3"><span class="num">4</span><span class="label">Specgat</span></button>
+</div>
+<div class="ns-viz-mech-stages">
+<div class="ns-viz-mech-fase active" data-fase="0">
+<div class="ns-viz-mech-illu"><svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg"><rect width="320" height="200" fill="#f5f5f4"/><rect x="20" y="50" width="100" height="90" rx="10" fill="#7c3aed" fill-opacity=".13" stroke="#7c3aed" stroke-width="2"/><text x="70" y="78" text-anchor="middle" font-size="12" font-weight="700" fill="#7c3aed">aanroeper</text><text x="70" y="100" text-anchor="middle" font-size="11" fill="#44403c">bewijst: index</text><text x="70" y="115" text-anchor="middle" font-size="11" fill="#44403c">&lt; lengte</text><rect x="200" y="50" width="100" height="90" rx="10" fill="#a78bfa" fill-opacity=".13" stroke="#a78bfa" stroke-width="2"/><text x="250" y="78" text-anchor="middle" font-size="12" font-weight="700" fill="#7c3aed">functie</text><text x="250" y="100" text-anchor="middle" font-size="11" fill="#44403c">garandeert:</text><text x="250" y="115" text-anchor="middle" font-size="11" fill="#44403c">juiste resultaat</text><line x1="122" y1="95" x2="198" y2="95" stroke="#7c3aed" stroke-width="2.5"/><text x="160" y="88" text-anchor="middle" font-size="11" font-weight="700" fill="#7c3aed">contract</text><text x="160" y="176" text-anchor="middle" font-size="11" fill="#44403c">Geen bounds-check meer tijdens het draaien</text></svg></div>
+<div class="ns-viz-mech-info"><h6>Contract</h6><p class="korte">Elke functie legt vast wat de aanroeper moet bewijzen en wat zij garandeert.</p><p class="uitleg">In Rattle, met een Rust-achtige syntaxis, staan voorwaarden en garanties als contract. Bij het lezen van een array-element bewijst de aanroeper dat de positie binnen de grenzen valt, dus controleert de functie dat niet meer tijdens het draaien.</p><a class="ns-viz-mech-bron" href="https://xenospectrum.com" target="_blank">📖 XenoSpectrum ↗</a></div>
+</div>
+<div class="ns-viz-mech-fase" data-fase="1">
+<div class="ns-viz-mech-illu"><svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg"><rect width="320" height="200" fill="#f5f5f4"/><rect x="20" y="60" width="90" height="70" rx="10" fill="#7c3aed" fill-opacity=".13" stroke="#7c3aed" stroke-width="2"/><text x="65" y="90" text-anchor="middle" font-size="12" font-weight="700" fill="#7c3aed">code</text><text x="65" y="108" text-anchor="middle" font-size="11" fill="#44403c">+ contract</text><rect x="125" y="50" width="70" height="90" rx="10" fill="#a78bfa" fill-opacity=".2" stroke="#a78bfa" stroke-width="2"/><text x="160" y="90" text-anchor="middle" font-size="13" font-weight="700" fill="#7c3aed">AnTT</text><text x="160" y="108" text-anchor="middle" font-size="10" fill="#44403c">proof assistant</text><rect x="210" y="60" width="90" height="70" rx="10" fill="#7c3aed" fill-opacity=".13" stroke="#7c3aed" stroke-width="2"/><text x="255" y="90" text-anchor="middle" font-size="12" font-weight="700" fill="#7c3aed">bewijs</text><text x="255" y="108" text-anchor="middle" font-size="11" fill="#44403c">gecontroleerd</text><line x1="112" y1="95" x2="123" y2="95" stroke="#7c3aed" stroke-width="2.5"/><line x1="197" y1="95" x2="208" y2="95" stroke="#7c3aed" stroke-width="2.5"/><text x="160" y="176" text-anchor="middle" font-size="11" fill="#44403c">AI doet het bewijswerk, de checker bewaakt het</text></svg></div>
+<div class="ns-viz-mech-info"><h6>Bewijs</h6><p class="korte">Het proof assistant AnTT controleert dat code aan het contract voldoet.</p><p class="uitleg">Anthropic wil AI de moeite van het bewijzen laten doen voor complexe programma's. Het resultaat moet door een kleine, controleerbare kern worden goedgekeurd, zodat niet de AI maar de checker bepaalt wat geldt.</p></div>
+</div>
+<div class="ns-viz-mech-fase" data-fase="2">
+<div class="ns-viz-mech-illu"><svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg"><rect width="320" height="200" fill="#f5f5f4"/><rect x="115" y="20" width="90" height="40" rx="9" fill="#7c3aed" fill-opacity=".18" stroke="#7c3aed" stroke-width="2"/><text x="160" y="45" text-anchor="middle" font-size="12" font-weight="700" fill="#7c3aed">specificatie</text><rect x="20" y="120" width="80" height="44" rx="9" fill="#a78bfa" fill-opacity=".15" stroke="#a78bfa" stroke-width="2"/><text x="60" y="140" text-anchor="middle" font-size="11" font-weight="700" fill="#7c3aed">simpel</text><text x="60" y="154" text-anchor="middle" font-size="10" fill="#44403c">zlib</text><rect x="120" y="120" width="80" height="44" rx="9" fill="#a78bfa" fill-opacity=".15" stroke="#a78bfa" stroke-width="2"/><text x="160" y="140" text-anchor="middle" font-size="11" font-weight="700" fill="#7c3aed">snel</text><text x="160" y="154" text-anchor="middle" font-size="10" fill="#44403c">zlib</text><rect x="220" y="120" width="80" height="44" rx="9" fill="#a78bfa" fill-opacity=".15" stroke="#a78bfa" stroke-width="2"/><text x="260" y="140" text-anchor="middle" font-size="11" font-weight="700" fill="#7c3aed">assembly</text><text x="260" y="154" text-anchor="middle" font-size="10" fill="#44403c">zlib</text><line x1="145" y1="62" x2="65" y2="118" stroke="#7c3aed" stroke-width="2"/><line x1="160" y1="62" x2="160" y2="118" stroke="#7c3aed" stroke-width="2"/><line x1="175" y1="62" x2="255" y2="118" stroke="#7c3aed" stroke-width="2"/><text x="160" y="186" text-anchor="middle" font-size="11" fill="#44403c">Drie implementaties, één bewijs</text></svg></div>
+<div class="ns-viz-mech-info"><h6>Verwisselen</h6><p class="korte">Drie zlib-implementaties voldoen aan dezelfde specificatie, dus ze zijn onderling verwisselbaar.</p><p class="uitleg">Het team bouwde zlib-compressie en -decompressie op drie manieren, waaronder een snelle versie met handgeschreven assembly. Wie de implementatie verwisselt om sneller te worden, hoeft de bewijzen van afnemende code niet opnieuw te voeren.</p></div>
+</div>
+<div class="ns-viz-mech-fase" data-fase="3">
+<div class="ns-viz-mech-illu"><svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg"><rect width="320" height="200" fill="#f5f5f4"/><circle cx="160" cy="95" r="70" fill="#a78bfa" fill-opacity=".12" stroke="#7c3aed" stroke-width="2.5" stroke-dasharray="6 5"/><text x="160" y="40" text-anchor="middle" font-size="11" font-weight="700" fill="#7c3aed">wat de spec zegt</text><rect x="120" y="70" width="80" height="36" rx="8" fill="#7c3aed" fill-opacity=".2" stroke="#7c3aed" stroke-width="2"/><text x="160" y="93" text-anchor="middle" font-size="11" fill="#44403c">parser klopt</text><circle cx="270" cy="95" r="14" fill="#7c3aed"/><text x="270" y="99" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">bug</text><text x="270" y="124" text-anchor="middle" font-size="10" fill="#44403c">bedoeld, maar</text><text x="270" y="136" text-anchor="middle" font-size="10" fill="#44403c">niet gespecificeerd</text><text x="160" y="186" text-anchor="middle" font-size="11" fill="#44403c">Bewijs is alleen zo goed als de specificatie</text></svg></div>
+<div class="ns-viz-mech-info"><h6>Specgat</h6><p class="korte">Een correct bewijs kan een specificatie bewijzen die iets anders zegt dan bedoeld.</p><p class="uitleg">De parser komt overeen met zijn specificatie, een grammatica als uitvoerbaar programma. Maar die specificatie wijst bestanden af die de makers vermoedelijk wel wilden toestaan, zoals een hint voor een char-literal.</p><a class="ns-viz-mech-bron" href="https://modulovalue.com" target="_blank">📖 modulovalue.com ↗</a></div>
+</div>
+</div>
+<div class="ns-viz-mech-controls">
+<button class="ns-viz-mech-prev" title="Vorige fase">◀</button>
+<button class="ns-viz-mech-play" title="Auto-play"><span class="play-icon">▶</span></button>
+<button class="ns-viz-mech-next" title="Volgende fase">▶</button>
+<span class="ns-viz-mech-progress">1/4</span>
+</div>
+</div>
+<h5>Een taal voor machines die code schrijven</h5>
+<p>Anthropic heeft Rattle uitgebracht als onderzoekstaal met formele verificatie: wiskundig bewijs dat een programma doet wat de specificatie vraagt. De redenering is eenvoudig. Als taalmodellen straks het meeste code schrijven, kunnen mensen die niet meer regel voor regel nalezen; dan moet een machine de correctheid kunnen bewijzen. Het project staat open op GitHub en haalde ruim 600 punten op Hacker News. De bijbehorende demo is zlib-compressie en -decompressie, op drie manieren geïmplementeerd, allemaal bewezen conform dezelfde specificatie. Ze vormen een bewijsstuk voor het kernidee: een implementatie mag worden vervangen zonder dat bewijzen van programma's die haar gebruiken opnieuw hoeven. Dat verschilt van gewone tests, die gedrag steekproefsgewijs controleren. Rattle belooft zekerheid over alle invoer, binnen de grenzen van het contract.</p>
+<h5>Snelheid en de grenzen van het bewijs</h5>
+<p>De eerste prestatiecijfers van Anthropic zijn tweeslachtig. Op een AMD EPYC 9R45 draaide de assemblyversie bij het achtereenvolgens decomprimeren van benchmarkbestanden 1,56 keer zo snel als de snelle bibliotheek libdeflate. Bij het decomprimeren van één stukje data van 4 KiB in een vers proces haalde ze slechts 0,36 keer die snelheid. Daarnaast heeft de implementatie beperkingen: geen streaming en geen compressie met een vooraf gedefinieerde woordenlijst. Het referentiegedrag is een decoder van ongeveer 500 regels; of die identiek is aan de echte zlib wordt door testen gecontroleerd, niet bewezen. Dat laatste voert naar het probleem dat een onderzoeker binnen een dag blootlegde: bij drie syntactische eigenaardigheden wijst de geverifieerde parser programma's af die bedoeld lijken te zijn bruikbaar.</p>
+<div class="bg-inline-viz">
+<table style="font-size:.82rem;width:100%;border-collapse:collapse">
+  <thead><tr style="border-bottom:1px solid var(--border)">
+    <th style="text-align:left;padding:.3rem .5rem">Bug in de parser</th>
+    <th style="text-align:left;padding:.3rem .5rem">Wat faalt</th>
+  </tr></thead>
+  <tbody>
+    <tr><td style="padding:.25rem .5rem">1. Hint voor literal</td><td style="padding:.25rem .5rem">String-, char- of byte-literal na een hint wordt geweigerd</td></tr>
+    <tr><td style="padding:.25rem .5rem">2. Trait 'spec'</td><td style="padding:.25rem .5rem">Laatste bound met naam spec breekt de traitdeclaratie</td></tr>
+    <tr><td style="padding:.25rem .5rem">3. Target-clause</td><td style="padding:.25rem .5rem">Na impl Copy als returntype geweigerd, zonder bounds ervoor</td></tr>
+  </tbody>
+</table>
+<p style="font-size:.7rem;color:var(--t3);margin-top:.3rem">Drie bugs gemeld door modulovalue.com.</p>
+</div>
+<blockquote>De parser doet precies wat de specificatie zegt; de specificatie zegt alleen iets anders dan de makers vermoedelijk bedoelden.</blockquote>
+<div class="ns-viz"><div class="ns-viz-title">📊 Snelheid ten opzichte van libdeflate</div>
+<div class="ns-viz-bars">
+  <div class="ns-viz-bar-row"><div class="ns-viz-bar-label">Assembly, benchmarkbestanden</div>
+    <div class="ns-viz-bar-track"><div class="ns-viz-bar-fill" style="--w:100%">1,56x</div></div></div>
+  <div class="ns-viz-bar-row"><div class="ns-viz-bar-label">libdeflate (referentie)</div>
+    <div class="ns-viz-bar-track"><div class="ns-viz-bar-fill" style="--w:64%">1,00x</div></div></div>
+  <div class="ns-viz-bar-row"><div class="ns-viz-bar-label">Assembly, 4 KiB in vers proces</div>
+    <div class="ns-viz-bar-track"><div class="ns-viz-bar-fill" style="--w:23%">0,36x</div></div></div>
+</div></div>
+<h5>Wat dit betekent voor het AI-codeertijdperk</h5>
+<p>De discussie sluit aan bij het bredere beeld in dezelfde krant. Google brengt met Gemini Helium een model voor coderen en parallelle agents op de markt voor een derde van de prijs, en de investeerder Martin Casado zegt dat verdedigers in cyberveiligheid net zo goed van AI profiteren als aanvallers. Als code goedkoper en sneller ontstaat, wordt verificatie de schaarse schakel. Rattle probeert dat met bewijzen, maar de bugs tonen dat het probleem verschuift in plaats van verdwijnt: van 'klopt de code' naar 'klopt de specificatie'. Sceptici zullen zeggen dat het bewijsproces een schijnzekerheid geeft; voorstanders dat zelfs een lekkende specificatie veel kleiner en leesbaarder is dan miljoenen regels code. Beide kampen hebben gelijk, en het onderzoeksstatus van Rattle suggereert dat dat debat nu pas begint. Ook uit de cryptografie komt het signaal: Microsoft vervroegt zijn quantumveilige deadline naar eind 2027.</p>
+<div class="ns-viz"><div class="ns-viz-title">💡 Verklaard</div>
+<div class="ns-viz-concepts">
+  <details class="ns-viz-concept"><summary>Formele verificatie</summary>
+    <div class="ns-viz-concept-body">Wiskundig bewijs dat een programma voor alle toegestane invoer aan zijn specificatie voldoet, in plaats van het gedrag met voorbeelden te testen.</div></details>
+  <details class="ns-viz-concept"><summary>Proof assistant (AnTT)</summary>
+    <div class="ns-viz-concept-body">Software waarin bewijzen worden geschreven en door een kleine kern worden gecontroleerd. In Rattle staan contracten en bewijzen in AnTT.</div></details>
+  <details class="ns-viz-concept"><summary>Contract</summary>
+    <div class="ns-viz-concept-body">Afspraak tussen aanroeper en functie: wat de aanroeper moet bewijzen vooraf en wat de functie na afloop garandeert.</div></details>
+</div></div>
+<h5>Conclusie</h5>
+<p>Rattle is een serieuze poging om vertrouwen in AI-geschreven code te schalen, en de drie bugs maken het idee niet minder waardevol. Ze leggen precies bloot waar de aandacht moet liggen: bij de specificatie, niet bij het bewijs. Wie verificatie ziet als keurmerk dat testen overbodig maakt, misleidt zichzelf. Wie het ziet als verschuiving van vertrouwen van miljoenen regels naar enkele honderden, ziet de echte winst. Dat de bugs binnen een dag opdoken, bewijst vooral dat openheid werkt.</p><div style="margin:1.4rem 0 .8rem;border-radius:8px;overflow:hidden;background:var(--bg2);border:1px solid var(--border)"><a href="https://www.youtube.com/watch?v=lr2NCBCk8t4" target="_blank" style="display:flex;align-items:center;gap:.8rem;padding:.7rem;text-decoration:none;color:inherit"><img src="https://img.youtube.com/vi/lr2NCBCk8t4/mqdefault.jpg" style="width:120px;height:68px;object-fit:cover;border-radius:4px;flex-shrink:0" onerror="this.parentElement.parentElement.style.display='none'"><div><div style="font-size:.65rem;color:var(--t3);margin-bottom:.25rem">&#9654; YouTube</div><div style="font-size:.85rem;font-weight:600;line-height:1.3">Anthropic brengt Rattle uit, een formeel geverifieerde programmeertaal 2026</div></div></a></div><div class="bg-footer" style="margin-top:1.5rem;padding-top:.8rem;border-top:1px solid var(--border)"><strong>Bronnen:</strong> <a href="https://xenospectrum.com/en/anthropic-rattle-verified-zlib/" target="_blank" style="color:var(--accent)">xenospectrum.com ↗</a> &bull; <a href="https://modulovalue.com/blog/bugs-in-a-verified-parser/" target="_blank" style="color:var(--accent)">modulovalue.com ↗</a></div>

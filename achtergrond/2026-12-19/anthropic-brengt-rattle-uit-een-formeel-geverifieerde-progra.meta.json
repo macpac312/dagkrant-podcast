@@ -1,0 +1,18 @@
+{
+  "title": "Anthropic brengt Rattle uit, een formeel geverifieerde programmeertaal",
+  "summary": "De taal is gebouwd voor een tijdperk waarin AI code schrijft. Een onderzoeker vond meteen drie bugs in de geverifieerde parser.\n\nAnthropic heeft Rattle uitgebracht, een onderzoekstaal met formele verificatie, bedoeld voor een tijd waarin AI veel code schrijft. In Rattle blijven bewijzen geldig, ook als een implementatie wordt vervangen. Het project staat open op GitHub en haalde ruim 600 punten op Hacker News.\n\nBinnen een dag publiceerde een onderzoeker een blog over drie bugs in de 'geverifieer",
+  "sources": [
+    "https://github.com/anthropics/rattle",
+    "https://xenospectrum.com/en/anthropic-rattle-verified-zlib/",
+    "https://modulovalue.com/blog/bugs-in-a-verified-parser/"
+  ],
+  "topic": "aitech",
+  "kind": "aitech",
+  "datum_iso": "2026-12-19",
+  "slug": "anthropic-brengt-rattle-uit-een-formeel-geverifieerde-progra",
+  "tts_slug": "anthropic-brengt-rattle-uit-een-formeel-geverifieerde-progra",
+  "archive_hits": 0,
+  "has_visuals": true,
+  "generated_at": "2026-12-19T05:36:05",
+  "size_kb": 15
+}
