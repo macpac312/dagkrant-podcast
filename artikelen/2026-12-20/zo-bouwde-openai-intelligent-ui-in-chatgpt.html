@@ -1,0 +1,41 @@
+<figure class="reader-hero"><img src="https://images.ctfassets.net/kftzwdyauwt9/6bhvTXKW1JPm2mO2KzI88c/44a3409e56c69f6f31ed69781b376c3c/how-we-built-intelligent-ui-social.png?w=1600&amp;h=900&amp;fit=fill" alt="How we built Intelligent UI in ChatGPT" decoding="async" referrerpolicy="no-referrer-when-downgrade"></figure>
+<h1>How we built Intelligent UI in ChatGPT</h1>
+<p>By Andrew Chen and Ethan Kay, Members of Technical Staff</p>
+<p>There’s almost no limit to the kinds of questions and tasks people bring to ChatGPT. In the four years since launching it, our models have become much more capable of answering questions and getting things done, mostly in text. Eventually, the answer format itself became a limit to tapping our models’ usefulness. A model that understands a difficult idea, for example, should be able to draw a diagram to make it click. A model that understands what you’re trying to do should be able to build a tool to help you take action.</p>
+<p>To give ChatGPT expressive freedom while keeping the speed and native feel of chat, we built Intelligent UI, a system that allows ChatGPT to answer questions with a user interface designed just for that answer. In this post, we’ll explain how we built Intelligent UI by introducing a new, more expressive response format that determines both what the user sees and how they can interact with it. Supporting this format required our team to build a new server-side compiler, a client runtime, and platform-native renderers into ChatGPT’s response stack. These changes make up some of the largest updates to ChatGPT’s response system since its original launch.</p>
+<h2>Why do star trails curve?</h2>
+<p>Star trails curve because Earth rotates.</p>
+<h2>What changed in this draft?</h2>
+<p>Launch moves to Thursday, and Support now signs off.</p>
+<p>The beta opens Tuesday Thursday. Get approval from Design and Support before launch. Invite 50 teams.</p>
+<p>The beta opens Tuesday. Get approval from Design before launch. Invite 50 teams.</p>
+<p>The beta opens Thursday. Get approval from Design and Support before launch. Invite 50 teams.</p>
+<h2>Teach me to clap three against two.</h2>
+<p>We’ll use your left hand for 2 and right hand for 3.</p>
+<h2>Scale my recipe from 3 bagels to 7.</h2>
+<p>For 7 bagels, multiply the 3-bagel recipe by 7/3.</p>
+<h2>When are we both awake?</h2>
+<p>With 7 am–11 pm days, you overlap for 8 hours.</p>
+<h2>Plot my last eight 5Ks.</h2>
+<h2>Moving beyond Markdown</h2>
+<p>For ChatGPT’s first few years, Markdown worked well as the default response format. It gave the model a compact, token-efficient way to format text, and its syntactic simplicity allowed us to render an answer progressively as it streamed. Markdown was also well represented in our pretraining data, so our models already knew how to write it. However, Markdown is limited to text-only responses and basic formatting, like tables and headings. We’d known for a while that we wanted to make answers more visual and interactive because, even when the model had a good answer, text alone sometimes made it hard to understand information or put it to use. To move beyond text responses we started with two familiar approaches to augmenting Markdown: 1) letting the model write HTML directly and 2) letting it configure and place an answer card we’d designed in advance.</p>
+<p>Inline HTML was the obvious first step. Our models already knew how to write it, and it was straightforward to display in a browser or a mobile WebView—we didn’t need to rewrite our product code around it. We shipped a version that let the model write inline HTML directly inside a ChatGPT response, giving it considerable freedom to create a visualization or interaction for a particular request. However, HTML had two important limitations that prevented us from using it widely as the default format for ChatGPT responses:</p>
+<p>HTML is slow to generate. Even a small inline experience can require a substantial number of tokens just to describe its layout, styling, and behavior. We reserved HTML for requests where someone could start the work, step away, and come back to the result.</p>
+<p>On mobile, we have to render HTML in a WebView. This created performance limitations—our apps sometimes crashed when multiple WebViews were open—and, even when the answer looked right, it felt like a web page embedded in the conversation. The seam between the HTML and the rest of ChatGPT was obvious.</p>
+<p>HTML turned out to be excellent for one-off mini apps, site building, and even some inline diagrams. But we couldn’t justify putting it in the path of every response we served. It was too slow and too awkward.</p>
+<p>Prebuilt answer cards gave us a different tradeoff. Our teams designed and built each card ahead of time, choosing what it could show and how it would look. For common requests with predictable formats, like checking the weather or displaying a stock’s price history, answer cards were fast and beautiful. The model could specify the parameters in just a few tokens, and our clients could render a polished, native interface. However, answer cards could become much less useful with even a small change in the user’s ask. For example, our prebuilt weather card showed a forecast for one location. If someone wanted to compare the weather in two cities, ChatGPT could show the card twice, but it couldn’t put the forecasts side by side to make the comparison easier. Investing in designing, building, and testing a card for each new user request didn’t make sense. Across the<a href="https://openai.com/global-affairs/new-economic-analysis/" target="_blank" rel="noopener">billions of messages⁠</a>our users send to ChatGPT each day, the diversity and scope called for far more interfaces than we could reasonably anticipate and build ahead of time. Even if we built all of these interfaces (perhaps agentically), the model would still need to do more work deciding whether each request could benefit from a card and, if so, which one.</p>
+<h2>Before · Prebuilt answer cards</h2>
+<p>Both cities look cool on Sunday, with Portland a few degrees warmer than Seattle.</p>
+<h2>After · Intelligent UI</h2>
+<p>For <strong>Sunday</strong>, both Seattle and Portland are looking pleasantly dry, with sunshine developing through the day. Portland will be slightly warmer and sunnier earlier.</p>
+<p>If you’re planning outdoor activities, <strong>Portland has the edge.</strong> It’s a better bet for morning walks, brunch patios, and exploring outdoors.</p>
+<p>Seattle should be lovely too, but I’d plan outdoor activities for the afternoon once the fog clears.</p>
+<p><strong>Bottom line:</strong> Bring a light jacket in either city. Expect crisp mornings, comfortable afternoons, and very little chance of rain.</p>
+<p>Our experience trying to build richer answers with Markdown, HTML, and answer cards clarified what we wanted in ChatGPT’s responses:</p>
+<p><strong>The expressive range of HTML</strong>to create the right interface for each answer.</p>
+<p><strong>The polish of answer cards</strong>so that even an interface we never anticipated would feel at home in ChatGPT on each platform.</p>
+<p><strong>The responsiveness of everyday chat</strong>to give users rich answers at the speed they’ve come to expect.</p>
+<p>Our bet with Intelligent UI was that we could do all three: keep the power of HTML and still make it feel fast and polished on every platform, like it was always part of ChatGPT.</p>
+<h2>Creating a new response format</h2>
+<p>We kept a few principles in mind when considering our model’s new response format, leading us to a combination of choices that allowed us to balance across multiple independent priorities—factors like expressivity, speed, polish, native feel, familiar syntax, and token efficiency. The result is a format that communicates model intelligence in rich and novel ways.</p>
+<p class="bg-footer">Bron: <a href="https://openai.com/index/how-we-built-intelligent-ui" target="_blank" rel="noopener">openai.com</a></p>
