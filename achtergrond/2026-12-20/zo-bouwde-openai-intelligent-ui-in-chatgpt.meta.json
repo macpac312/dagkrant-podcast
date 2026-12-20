@@ -1,0 +1,16 @@
+{
+  "title": "Zo bouwde OpenAI 'Intelligent UI' in ChatGPT",
+  "summary": "Een nieuw antwoordformaat, een server-side compiler en native renderers moeten interactieve antwoorden mogelijk maken.\n\nOpenAI legt uit hoe het Intelligent UI in ChatGPT bouwde: een nieuw antwoordformaat, een compiler op de server, een runtime in de client en platform-eigen renderers.",
+  "sources": [
+    "https://openai.com/index/how-we-built-intelligent-ui"
+  ],
+  "topic": "aitech",
+  "kind": "aitech",
+  "datum_iso": "2026-12-20",
+  "slug": "zo-bouwde-openai-intelligent-ui-in-chatgpt",
+  "tts_slug": "zo-bouwde-openai-intelligent-ui-in-chatgpt",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-20T05:38:24",
+  "size_kb": 12
+}
