@@ -1,0 +1,16 @@
+{
+  "title": "OpenAI-modellen schrijven zelf code voor onbekende chips: 97% van het plafond",
+  "summary": "In 28 uur maakten de modellen inferentiecode voor Etched-chips. Het laat het zelfoptimalisatiepotentieel zien waar Anthropic voor waarschuwde.\n\nModellen van OpenAI schreven in 28 uur inferentiecode voor chips van Etched, waarvan de architectuur niet in hun trainingsdata zat. Voor één bewerking haalde de code 97% van het geschatte prestatieplafond. Met Deepseek-V3.1 werd het genereren van output tot 116% sneller, meldt The Decoder.",
+  "sources": [
+    "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/"
+  ],
+  "topic": "aitech",
+  "kind": "aitech",
+  "datum_iso": "2026-12-21",
+  "slug": "openai-modellen-schrijven-zelf-code-voor-onbekende-chips-97-",
+  "tts_slug": "openai-modellen-schrijven-zelf-code-voor-onbekende-chips-97-",
+  "archive_hits": 0,
+  "has_visuals": true,
+  "generated_at": "2026-12-21T05:39:37",
+  "size_kb": 11
+}
