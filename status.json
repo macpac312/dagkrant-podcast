@@ -10,23 +10,8 @@
   ],
   "route": "claude",
   "route_label": "Claude (geplande taak)",
-  "updated_at": "2026-12-22T05:29:30+00:00",
+  "updated_at": "2026-12-22T05:36:32+00:00",
   "history": [
-    {
-      "date": "2026-12-02",
-      "route": "claude",
-      "duration_s": 1880,
-      "finished_at": "2026-12-02T05:40:46+00:00",
-      "durations_s": {
-        "nieuws": 143,
-        "artikelen": 400,
-        "krant": 54,
-        "achtergronden_1": 189,
-        "podcast": 466,
-        "publiceren": 38,
-        "achtergronden_2": 590
-      }
-    },
     {
       "date": "2026-12-03",
       "route": "claude",
@@ -312,6 +297,21 @@
         "publiceren": 30,
         "achtergronden_2": 173
       }
+    },
+    {
+      "date": "2026-12-22",
+      "route": "claude",
+      "duration_s": 1686,
+      "finished_at": "2026-12-22T05:36:32+00:00",
+      "durations_s": {
+        "nieuws": 494,
+        "artikelen": 9,
+        "krant": 51,
+        "achtergronden_1": 200,
+        "podcast": 482,
+        "publiceren": 28,
+        "achtergronden_2": 422
+      }
     }
   ],
   "default_duration_s": 2700,
@@ -347,14 +347,30 @@
     {
       "step": "achtergronden_2",
       "at": "2026-12-22T05:29:30+00:00"
+    },
+    {
+      "step": "klaar",
+      "at": "2026-12-22T05:36:32+00:00"
     }
   ],
-  "status": "running",
+  "status": "done",
   "date": "2026-12-22",
-  "step": "achtergronden (ronde 2)",
-  "step_index": 6,
-  "progress": 86,
+  "step": "klaar",
+  "step_index": 7,
+  "progress": 100,
   "started_at": "2026-12-22T05:08:26+00:00",
-  "finished_at": null,
-  "error": null
+  "finished_at": "2026-12-22T05:36:32+00:00",
+  "duration_s": 1686,
+  "error": null,
+  "durations_s": {
+    "nieuws": 494,
+    "artikelen": 9,
+    "krant": 51,
+    "achtergronden_1": 200,
+    "podcast": 482,
+    "publiceren": 28,
+    "achtergronden_2": 422
+  },
+  "krant_url": "https://macpac312.github.io/dagkrant-podcast/2026-12-22.html",
+  "laatste_url": "https://macpac312.github.io/dagkrant-podcast/laatste.html"
 }
