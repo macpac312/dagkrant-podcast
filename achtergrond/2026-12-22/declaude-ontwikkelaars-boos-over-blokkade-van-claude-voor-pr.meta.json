@@ -1,0 +1,18 @@
+{
+  "title": "#DeClaude: ontwikkelaars boos over blokkade van Claude voor pretraining van nieuwe modellen",
+  "summary": "Anthropic laat Opus 5.6 niet meewerken aan het trainen van concurrerende modellen. Op Hacker News gaat een weigering viraal.\n\nAnthropic gaat voorkomen dat Claude wordt gebruikt om nieuwe AI-modellen te pretrainen, meldde CNBC. Bij Opus 5.6 vallen zulke verzoeken terug op oudere modellen. Onder ontwikkelaars leidde dat tot de hashtag #DeClaude, schrijft Latent Space, dat er tegelijk op wijst dat Opus 5.6 op intelligentie en kostenefficiëntie vooroploopt.\n\nEen gedeeld Claude-gesprek met de titel '",
+  "sources": [
+    "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+    "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+    "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1"
+  ],
+  "topic": "aitech",
+  "kind": "aitech",
+  "datum_iso": "2026-12-22",
+  "slug": "declaude-ontwikkelaars-boos-over-blokkade-van-claude-voor-pr",
+  "tts_slug": "declaude-ontwikkelaars-boos-over-blokkade-van-claude-voor-pr",
+  "archive_hits": 0,
+  "has_visuals": true,
+  "generated_at": "2026-12-22T05:34:08",
+  "size_kb": 13
+}

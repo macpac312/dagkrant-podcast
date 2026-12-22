@@ -1,0 +1,16 @@
+{
+  "title": "Nvidia: robot-eend Microduck bestuurd met taalprompts, van simulatie tot Jetson Orin Nano",
+  "summary": "Op de Hugging Face-blog laat Nvidia zien hoe een agent een kleine robot aanstuurt, eerst in Isaac Sim, daarna op echte hardware.\n\nNvidia beschrijft op de blog van Hugging Face hoe een AI-agent de kleine robot Microduck aanstuurt vanuit gewone taalopdrachten. Het systeem wordt eerst getraind en getest in de simulatieomgeving Isaac Sim en draait daarna op de compacte Jetson Orin Nano-computer.",
+  "sources": [
+    "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
+  ],
+  "topic": "aitech",
+  "kind": "aitech",
+  "datum_iso": "2026-12-22",
+  "slug": "nvidia-robot-eend-microduck-bestuurd-met-taalprompts-van-sim",
+  "tts_slug": "nvidia-robot-eend-microduck-bestuurd-met-taalprompts-van-sim",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-22T05:34:08",
+  "size_kb": 12
+}

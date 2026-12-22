@@ -1,0 +1,61 @@
+<div style="margin:-1.5rem -2rem 1.5rem;overflow:hidden;max-height:220px;position:relative"><img src="https://the-decoder.com/wp-content/uploads/2026/12/poker_ai.png" alt="" loading="lazy" style="width:100%;object-fit:cover;display:block" onerror="this.parentElement.style.display='none'"><div style="position:absolute;bottom:.4rem;right:.6rem;font-size:.55rem;background:rgba(0,0,0,.6);color:#fff;padding:2px 8px;border-radius:3px">© the-decoder.com</div></div><ul class="bg-bullets">
+<li>GPT-Ada bouwde in 48 uur zelfstandig een heads-up pokerbot.</li>
+<li>Het model optimaliseerde inzetgroottes met gradiënten uit het waardenetwerk.</li>
+<li>Noam Brown noemt het de sterkste bot voor deze pokervorm.</li>
+<li>Grote vraag: volgt AI-onderzoek nu dezelfde curve als wiskunde?</li>
+</ul>
+<div class="ns-viz"><div class="ns-viz-title">📊 Kerncijfers</div>
+<div class="ns-viz-stats">
+<div class="ns-viz-stat"><div class="ns-viz-stat-value ns-viz-count" data-target="48" data-suffix=" uur">48 uur</div><div class="ns-viz-stat-label">Zelfstandig werk</div></div>
+<div class="ns-viz-stat"><div class="ns-viz-stat-value ns-viz-count" data-target="6" data-suffix=" jaar">6 jaar</div><div class="ns-viz-stat-label">Browns promotie, probleem onopgelost</div></div>
+</div></div>
+<h5>Een weekend tegen zes jaar</h5>
+<p>OpenAI's GPT-Ada, onderdeel van het nieuwe programma Voyager, kreeg 48 uur om een bot te bouwen voor heads-up no-limit Texas hold'em, zonder aanwijzingen over de aanpak. Volgens OpenAI-onderzoeker Noam Brown is het resultaat de sterkste bot die er voor deze variant bestaat. Brown is geen willekeurige waarnemer: hij ontwikkelde eerder Libratus en Pluribus, de eerste pokerprogramma's die menselijke professionals versloegen, werkte bij Meta aan de Diplomacy-AI CICERO en leidde mede de doorbraak achter OpenAI's o-serie. Hij stelt dat GPT-5.2 en Opus 4.5 in januari zelfs eenvoudigere onderdelen van deze opdracht niet aankonden. De claim komt wel uit het bedrijf zelf, en onafhankelijke toetsing is in het bronbericht niet gemeld.</p>
+<div class="ns-viz ns-viz-mech" data-autoplay="0">
+<div class="ns-viz-title">🔬 Hoe de bot inzetgroottes kiest</div>
+<div class="ns-viz-mech-subtitle">Van vaste keuzelijst naar geoptimaliseerde inzetten</div>
+<div class="ns-viz-mech-pills">
+<button class="ns-viz-mech-pill active" data-fase="0"><span class="num">1</span><span class="label">Probleem</span></button>
+<button class="ns-viz-mech-pill" data-fase="1"><span class="num">2</span><span class="label">Waarde</span></button>
+<button class="ns-viz-mech-pill" data-fase="2"><span class="num">3</span><span class="label">Gradiënt</span></button>
+<button class="ns-viz-mech-pill" data-fase="3"><span class="num">4</span><span class="label">Test</span></button>
+</div>
+<div class="ns-viz-mech-stages">
+<div class="ns-viz-mech-fase active" data-fase="0">
+<div class="ns-viz-mech-illu"><svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg"><g fill="#a78bfa"><circle cx="70" cy="110" r="24"/><circle cx="160" cy="110" r="24"/><circle cx="250" cy="110" r="24"/></g><g fill="#fff" font-size="12" text-anchor="middle"><text x="70" y="114">klein</text><text x="160" y="114">midden</text><text x="250" y="114">groot</text></g><text x="160" y="50" text-anchor="middle" font-size="13" fill="#44403c">slechts enkele inzetten</text></svg></div>
+<div class="ns-viz-mech-info"><h6>Probleem</h6><p class="korte">Alle mogelijke inzetten doorrekenen kost te veel rekentijd.</p><p class="uitleg">Pokerbots beperken zich daarom meestal tot een handvol vaste inzetgroottes. Welke je kiest, bepaalt mede hoe sterk de bot speelt.</p></div>
+</div>
+<div class="ns-viz-mech-fase" data-fase="1">
+<div class="ns-viz-mech-illu"><svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg"><g stroke="#a78bfa" stroke-width="1.5"><path d="M60 60 L160 40 M60 60 L160 100 M60 140 L160 100 M60 140 L160 160 M160 40 L260 100 M160 100 L260 100 M160 160 L260 100"/></g><g fill="#7c3aed"><circle cx="60" cy="60" r="10"/><circle cx="60" cy="140" r="10"/><circle cx="160" cy="40" r="10"/><circle cx="160" cy="100" r="10"/><circle cx="160" cy="160" r="10"/><circle cx="260" cy="100" r="14"/></g><text x="260" y="135" text-anchor="middle" font-size="11" fill="#44403c">winst?</text></svg></div>
+<div class="ns-viz-mech-info"><h6>Waardenetwerk</h6><p class="korte">Een netwerk schat de verwachte winst.</p><p class="uitleg">Het waardenetwerk van de bot schat wat een situatie oplevert. Die schatting wordt het kompas voor welke inzetten de moeite waard zijn.</p></div>
+</div>
+<div class="ns-viz-mech-fase" data-fase="2">
+<div class="ns-viz-mech-illu"><svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg"><path d="M30 170 Q110 180 170 70 Q200 20 290 100" fill="none" stroke="#7c3aed" stroke-width="4"/><circle cx="100" cy="142" r="8" fill="#a78bfa"/><path d="M108 132 L148 92" stroke="#a78bfa" stroke-width="4"/><path d="M140 88 l14 -2 l-3 14 z" fill="#a78bfa"/><circle cx="190" cy="50" r="10" fill="#7c3aed"/><text x="240" y="40" font-size="12" fill="#44403c">beter</text></svg></div>
+<div class="ns-viz-mech-info"><h6>Gradiënt</h6><p class="korte">Gradiënten wijzen de richting van een betere inzet.</p><p class="uitleg">GPT-Ada gebruikt de helling van de winstschatting om automatisch te verschuiven welke inzetgroottes de bot overweegt. Daarop was Brown vastgelopen.</p></div>
+</div>
+<div class="ns-viz-mech-fase" data-fase="3">
+<div class="ns-viz-mech-illu"><svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg"><rect x="50" y="60" width="90" height="80" rx="8" fill="#7c3aed"/><text x="95" y="105" text-anchor="middle" font-size="12" fill="#fff">CPU-bot</text><text x="160" y="106" text-anchor="middle" font-size="18" fill="#44403c">&gt;</text><rect x="180" y="60" width="100" height="80" rx="8" fill="#a78bfa"/><text x="230" y="105" text-anchor="middle" font-size="11" fill="#fff">GTO Wizard v3</text></svg></div>
+<div class="ns-viz-mech-info"><h6>Test</h6><p class="korte">Zelfs een uitgeklede CPU-versie wint.</p><p class="uitleg">In tests versloeg een afgeslankte versie zonder grafische rekenkracht de pokertrainer GTO Wizard v3, een gangbaar hulpmiddel voor spelers.</p></div>
+</div>
+</div>
+<div class="ns-viz-mech-controls">
+<button class="ns-viz-mech-prev" title="Vorige fase">◀</button>
+<button class="ns-viz-mech-play" title="Auto-play"><span class="play-icon">▶</span></button>
+<button class="ns-viz-mech-next" title="Volgende fase">▶</button>
+<span class="ns-viz-mech-progress">1/4</span>
+</div>
+</div>
+<h5>Van rekenen naar onderzoeken</h5>
+<p>Het opvallende is niet dat een model code schrijft, maar dat het een open onderzoeksvraag herkent en oplost. Poker is daarvoor een nuttige proeftuin: onvolledige informatie, bluf en een duidelijke maatstaf voor succes. Je kunt meten of de nieuwe bot wint, wat veel andere onderzoeksvragen niet toestaan. Brown vergelijkt GPT-Ada's onderzoeksvaardigheid met de wiskundige capaciteiten van taalmodellen aan het begin van dit jaar. Als die parallel klopt, zou het snel kunnen gaan. Maar een afgebakend spel met harde score is iets anders dan wetenschap waarin de vraag zelf onduidelijk is, metingen ruisen en niemand meteen weet of een antwoord deugt.</p>
+<blockquote>"Ik denk dat het goed mogelijk, misschien zelfs waarschijnlijk is, dat AI-onderzoek een vergelijkbaar traject volgt als wiskunde", zegt Noam Brown.</blockquote>
+<div class="ns-viz"><div class="ns-viz-title">🔄 Verschuiving in januari en nu</div>
+<div class="ns-viz-scenario">
+<div class="ns-viz-scenario-side ns-viz-scenario-before"><h6>JANUARI</h6><p>Volgens Brown haalden GPT-5.2 en Opus 4.5 zelfs eenvoudigere delen van de taak niet.</p></div>
+<div class="ns-viz-scenario-arrow">→</div>
+<div class="ns-viz-scenario-side ns-viz-scenario-after"><h6>DECEMBER</h6><p>GPT-Ada bouwt de hele bot zelfstandig en lost een jarenlang vastgelopen optimalisatie op.</p></div>
+</div></div>
+<h5>Gevolgen voor de sector</h5>
+<p>Het nieuws past in een week waarin de strijd om de top verhardt. Anthropic lanceerde Claude Opus 5.6 en Sonnet 5.6 met strengere grenzen, waaronder een rem op pretraining van concurrerende modellen, en kreeg daarop boze ontwikkelaars over zich heen. Axios meldde dat OpenAI en Anthropic voor negen cijfers exclusieve toegang tot ongelanceerde modellen aanbieden. Als onderzoekskracht echt in die modellen zit, raakt dat universiteiten en Europese bedrijven: wie geen toegang koopt, loopt achter. Voor online poker ligt bovendien een misbruikrisico op de loer, al meldt de bron daar niets over.</p>
+<p>Voor de praktijk van onderzoek zou dit een verschuiving in de rolverdeling betekenen. Als een model zelf kan bepalen welk deelprobleem de moeite waard is en daarvoor een methode bedenkt, wordt de onderzoeker vooral opdrachtgever en controleur. Dat vraagt andere vaardigheden: een goede vraag stellen, resultaten wantrouwig toetsen en nagaan of een winst niet op een meetfout berust. Juist bij een claim uit een enkel weekend is herhaling door anderen nodig. Zolang het model alleen binnen een gesloten programma beschikbaar is, kunnen buitenstaanders dat maar beperkt doen. Dat maakt de bewering interessant, maar nog niet controleerbaar voor de wetenschap als geheel.</p>
+<h5>Conclusie</h5>
+<p>Een sterk resultaat, maar nog geen bewijs voor de brede voorspelling. Brown is deskundig en belanghebbend tegelijk. De echte test is of zulke doorbraken buiten spellen en zonder de maker als jury standhouden. Intussen is de strategische vraag al urgent: wie mag over het beste onderzoeksgereedschap beschikken, en tegen welke prijs?</p><div style="margin:1.4rem 0 .8rem;border-radius:8px;overflow:hidden;background:var(--bg2);border:1px solid var(--border)"><a href="https://www.youtube.com/watch?v=DaKNkOm3KXY" target="_blank" style="display:flex;align-items:center;gap:.8rem;padding:.7rem;text-decoration:none;color:inherit"><img src="https://img.youtube.com/vi/DaKNkOm3KXY/mqdefault.jpg" style="width:120px;height:68px;object-fit:cover;border-radius:4px;flex-shrink:0" onerror="this.parentElement.parentElement.style.display='none'"><div><div style="font-size:.65rem;color:var(--t3);margin-bottom:.25rem">&#9654; YouTube</div><div style="font-size:.85rem;font-weight:600;line-height:1.3">GPT-Ada pokerbot: OpenAI-model lost in 48 uur een zes jaar oud probleem op #Shorts</div></div></a></div><div class="bg-footer" style="margin-top:1.5rem;padding-top:.8rem;border-top:1px solid var(--border)"><strong>Bronnen:</strong> <a href="https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/" target="_blank" style="color:var(--accent)">the-decoder.com ↗</a></div>
