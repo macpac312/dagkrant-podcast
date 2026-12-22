@@ -6,10 +6,16 @@
     <atom:link href="https://macpac312.github.io/dagkrant-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Ochtendpodcast bij De Dagkrant (Marit en Max).</description>
     <language>nl-nl</language>
-    <lastBuildDate>Mon, 21 Dec 2026 05:39:13 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 05:29:11 +0000</lastBuildDate>
     <itunes:category text="News"/>
     <itunes:author>De Dagkrant</itunes:author>
     <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>De Dagkrant — 2026-12-22</title>
+      <guid isPermaLink="false">2026-12-22_01.mp3</guid>
+      <pubDate>Tue, 22 Dec 2026 07:00:00 +0000</pubDate>
+      <enclosure url="https://macpac312.github.io/dagkrant-podcast/audio/2026-12-22_01.mp3" length="6821194" type="audio/mpeg"/>
+    </item>
     <item>
       <title>De Dagkrant — 2026-12-21</title>
       <guid isPermaLink="false">2026-12-21_01.mp3</guid>
@@ -21,12 +27,6 @@
       <guid isPermaLink="false">2026-12-20_01.mp3</guid>
       <pubDate>Sun, 20 Dec 2026 07:00:00 +0000</pubDate>
       <enclosure url="https://macpac312.github.io/dagkrant-podcast/audio/2026-12-20_01.mp3" length="7165114" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>De Dagkrant — 2026-12-19</title>
-      <guid isPermaLink="false">2026-12-19_01.mp3</guid>
-      <pubDate>Sat, 19 Dec 2026 07:00:00 +0000</pubDate>
-      <enclosure url="https://macpac312.github.io/dagkrant-podcast/audio/2026-12-19_01.mp3" length="6690130" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
