@@ -6,7 +6,7 @@
  * - <datum>.html, achtergrond/<datum>/…, artikelen/<datum>/…: bewaard zodra ze
  *   geopend worden, in cache "dagkrant-pages-<datum>" (stale-while-revalidate,
  *   ?t=… cache-busters genegeerd).
- * - audio/*.mp3: alleen uit de cache als "Bewaar voor offline" hem bewaarde
+ * - *.mp3 (podcast, tekenfilms): alleen uit de cache als "Bewaar voor offline" hem bewaarde
  *   (met Range-ondersteuning); anders gewoon netwerk.
  * - JSON/XML (deepdive-status.json, offline/<datum>.json, feed.xml): netwerk eerst.
  * - Opruimen: datum-caches ouder dan 3 dagen; per datum max 400 runtime-items.
@@ -147,7 +147,7 @@ self.addEventListener("fetch", (event) => {
   if (rel === "sw.js") return;
   if (rel === "" || rel === "laatste.html" || rel === "index.html") {
     event.respondWith(staleWhileRevalidate(event, rel, CORE));
-  } else if (/^audio\/[^/]+\.mp3$/.test(rel)) {
+  } else if (/\.mp3$/.test(rel)) {
     event.respondWith(audio(event));
   } else if (/\.(json|xml)$/.test(rel) && !/_url_index\.json$/.test(rel)) {
     event.respondWith(networkFirst(event, rel, cacheFor(rel)));
