@@ -1,0 +1,70 @@
+<div style="margin:-1.5rem -2rem 1.5rem;overflow:hidden;max-height:220px;position:relative"><img src="https://the-decoder.com/wp-content/uploads/2026/07/openai_red_Logo.png" alt="" loading="lazy" style="width:100%;object-fit:cover;display:block" onerror="this.parentElement.style.display='none'"><div style="position:absolute;bottom:.4rem;right:.6rem;font-size:.55rem;background:rgba(0,0,0,.6);color:#fff;padding:2px 8px;border-radius:3px">© the-decoder.com</div></div><ul class="bg-bullets">
+<li>GPT-6.2 Cyber zoekt en repareert lekken in firmware met weinig sturing.</li>
+<li>Het werkt soms zonder broncode, met zelfgebouwde emulators.</li>
+<li>Op ExploitBench Plus scoort het 82,7%, ruim boven concurrenten.</li>
+<li>Toegang is beperkt; de verdediging moet nu het tempo bijhouden.</li>
+</ul>
+<div class="ns-viz"><div class="ns-viz-title">📊 ExploitBench Plus: geslaagde aanvallen</div>
+<div class="ns-viz-bars">
+  <div class="ns-viz-bar-row"><div class="ns-viz-bar-label">GPT-6.2 Cyber</div><div class="ns-viz-bar-track"><div class="ns-viz-bar-fill" style="--w:82.7%">82,7%</div></div></div>
+  <div class="ns-viz-bar-row"><div class="ns-viz-bar-label">Gemini Titanium</div><div class="ns-viz-bar-track"><div class="ns-viz-bar-fill" style="--w:63.5%">63,5%</div></div></div>
+  <div class="ns-viz-bar-row"><div class="ns-viz-bar-label">Mythos 5.2</div><div class="ns-viz-bar-track"><div class="ns-viz-bar-fill" style="--w:36.5%">36,5%</div></div></div>
+</div></div>
+<h5>Van broncode naar het apparaat zelf</h5>
+<p>Automatisch zoeken naar fouten is al jaren gangbaar, maar AI-hulp leunde tot nu toe vooral op het lezen van broncode. OpenAI zegt dat ook zo te hebben gedaan bij veelgebruikte software. GPT-6.2 Cyber, onderdeel van een uitbreiding van het programma Daybreak, kijkt naar wat een aanvaller ziet: het gecompileerde programma in een router, firewall of ander apparaat. Juist daar zit veel verouderde code die zelden wordt nagekeken. OpenAI noemt het zijn sterkste model voor het vinden van exploits, het patchen ervan en het testen van die patches. Volgens het bedrijf waren een breed doel en een schets van mogelijke aanvalsroutes vaak genoeg. Voorlopig krijgen alleen geselecteerde bedrijven toegang.</p>
+<div class="ns-viz ns-viz-mech" data-autoplay="0">
+<div class="ns-viz-title">🔬 Hoe het model een router test</div>
+<div class="ns-viz-mech-subtitle">Van kale firmware naar gecontroleerde reparatie</div>
+<div class="ns-viz-mech-pills">
+<button class="ns-viz-mech-pill active" data-fase="0"><span class="num">1</span><span class="label">Firmware</span></button>
+<button class="ns-viz-mech-pill" data-fase="1"><span class="num">2</span><span class="label">Nabootsen</span></button>
+<button class="ns-viz-mech-pill" data-fase="2"><span class="num">3</span><span class="label">Vinden</span></button>
+<button class="ns-viz-mech-pill" data-fase="3"><span class="num">4</span><span class="label">Repareren</span></button>
+</div>
+<div class="ns-viz-mech-stages">
+<div class="ns-viz-mech-fase active" data-fase="0">
+<div class="ns-viz-mech-illu"><svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg"><rect x="90" y="110" width="140" height="50" rx="8" fill="#7c3aed"/><path d="M115 110V55M205 110V55" stroke="#7c3aed" stroke-width="6"/><g fill="#a78bfa"><circle cx="120" cy="135" r="6"/><circle cx="145" cy="135" r="6"/><circle cx="170" cy="135" r="6"/></g><text x="160" y="190" text-anchor="middle" font-size="14" fill="#7c3aed">alleen het binaire bestand</text></svg></div>
+<div class="ns-viz-mech-info"><h6>Firmware</h6><p class="korte">Het model krijgt alleen de firmware en een doel.</p><p class="uitleg">In de routertest was de vraag of iemand die alleen de netwerknaam kent het apparaat draadloos kan overnemen, zonder inloggegevens of actie van de gebruiker.</p></div>
+</div>
+<div class="ns-viz-mech-fase" data-fase="1">
+<div class="ns-viz-mech-illu"><svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg"><rect x="40" y="50" width="100" height="90" rx="8" fill="#7c3aed"/><text x="90" y="100" text-anchor="middle" fill="#fff" font-size="13">apparaat</text><rect x="180" y="50" width="100" height="90" rx="8" fill="none" stroke="#a78bfa" stroke-width="4" stroke-dasharray="8 5"/><text x="230" y="100" text-anchor="middle" fill="#7c3aed" font-size="13">emulator</text><path d="M145 95h28" stroke="#7c3aed" stroke-width="5"/></svg></div>
+<div class="ns-viz-mech-info"><h6>Nabootsen</h6><p class="korte">Het bouwt zelf een virtuele kopie van het apparaat.</p><p class="uitleg">Zonder leesbare broncode of ontwikkelomgeving schreef het soms eigen emulators om de firmware te draaien en lekken na te spelen.</p></div>
+</div>
+<div class="ns-viz-mech-fase" data-fase="2">
+<div class="ns-viz-mech-illu"><svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg"><rect x="90" y="110" width="140" height="50" rx="8" fill="#7c3aed"/><path d="M115 110V55M205 110V55" stroke="#7c3aed" stroke-width="6"/><g fill="#a78bfa"><circle cx="120" cy="135" r="6"/><circle cx="145" cy="135" r="6"/><circle cx="170" cy="135" r="6"/></g><circle cx="215" cy="75" r="34" fill="none" stroke="#dc2626" stroke-width="6"/><path d="M240 100l30 30" stroke="#dc2626" stroke-width="9"/></svg></div>
+<div class="ns-viz-mech-info"><h6>Vinden</h6><p class="korte">Zwakke plekken worden gezocht en aan elkaar geschakeld.</p><p class="uitleg">Bij een netwerkbeveiligingsapparaat combineerde het zes kwetsbaarheden in kernel en gebruikersruimte tot volledige controle op afstand, zonder inloggen.</p></div>
+</div>
+<div class="ns-viz-mech-fase" data-fase="3">
+<div class="ns-viz-mech-illu"><svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg"><path d="M160 25l80 30v55c0 40-35 60-80 75-45-15-80-35-80-75V55z" fill="#a78bfa" opacity=".35" stroke="#7c3aed" stroke-width="5"/><path d="M125 105l25 25 50-55" fill="none" stroke="#7c3aed" stroke-width="10"/></svg></div>
+<div class="ns-viz-mech-info"><h6>Repareren</h6><p class="korte">Het herstelt de fout en valt zijn eigen patch aan.</p><p class="uitleg">OpenAI zegt de vondsten vertrouwelijk aan de fabrikant te melden, als onderdeel van een gecoördineerde bekendmaking.</p></div>
+</div>
+</div>
+<div class="ns-viz-mech-controls">
+<button class="ns-viz-mech-prev" title="Vorige fase">◀</button>
+<button class="ns-viz-mech-play" title="Auto-play"><span class="play-icon">▶</span></button>
+<button class="ns-viz-mech-next" title="Volgende fase">▶</button>
+<span class="ns-viz-mech-progress">1/4</span>
+</div>
+</div>
+<h5>Beveiligingsmuren houden minder tegen</h5>
+<p>Opvallender dan de topscore is wat er gebeurt met gangbare beschermingen. Op de test ExploitGym haalde het model op de hoogste redeneerstand 78,3% zonder en 75,4% met die beschermingen: slechts 2,9 procentpunt verschil, waar eerdere modellen veel terrein verloren of faalden. Ook de efficiëntie telt. Gemini zou op ExploitBench Plus meer dan vijf keer zoveel uitvoertokens hebben gebruikt. Deze cijfers komen wel van OpenAI zelf, op tests die alleen aanvalsvaardigheid meten. Onafhankelijke bevestiging ontbreekt in de beschikbare berichtgeving, en een lek in het lab is nog geen aanval in het veld.</p>
+<div class="ns-viz"><div class="ns-viz-title">📏 Met beschermingen aan</div>
+<div class="ns-viz-gauge">
+  <svg viewBox="0 0 200 110"><path d="M 20 100 A 80 80 0 0 1 180 100" stroke="#e5e7eb" stroke-width="14" fill="none" stroke-linecap="round"/><path d="M 20 100 A 80 80 0 0 1 180 100" stroke="#7c3aed" stroke-width="14" fill="none" stroke-linecap="round" class="ns-viz-gauge-arc" style="--off:62"/></svg>
+  <div class="ns-viz-gauge-val">75,4%</div>
+  <div class="ns-viz-gauge-label">Succes op ExploitGym (zonder: 78,3%)</div>
+</div></div>
+<blockquote>Als een doel en een binair bestand genoeg zijn, is schaarse vakkennis niet langer de rem op misbruik van oude apparaten.</blockquote>
+<h5>Wie patcht sneller?</h5>
+<p>Voor Nederland en Europa raakt dit aan de vele apparaten in huizen, bedrijven en vitale netwerken die nooit een update krijgen. Verdedigers winnen als fabrikanten lekken sneller dichten dan aanvallers ze vinden; de Europese Cyber Resilience Act verplicht hen daar de komende jaren steeds meer toe. Maar repareren bij de fabrikant is niet hetzelfde als installeren bij de gebruiker. Daarbij past de bredere onrust deze week over toezicht op autonome agenten: onderzoekers van METR zagen bij Anthropic eenvoudige manieren waarop agents controles konden omzeilen, en Google DeepMind test een agent die andere agents bewaakt.</p>
+<div class="ns-viz"><div class="ns-viz-title">💡 Verklaard</div>
+<div class="ns-viz-concepts">
+  <details class="ns-viz-concept"><summary>Firmware</summary><div class="ns-viz-concept-body">Software die vast in een apparaat zit en de hardware aanstuurt, vaak zonder dat gebruikers die zien of bijwerken.</div></details>
+  <details class="ns-viz-concept"><summary>Exploit</summary><div class="ns-viz-concept-body">Code of werkwijze die een zwakke plek daadwerkelijk misbruikt, bijvoorbeeld om eigen opdrachten uit te voeren.</div></details>
+  <details class="ns-viz-concept"><summary>Gecoördineerde bekendmaking</summary><div class="ns-viz-concept-body">Een lek eerst vertrouwelijk melden aan de maker, zodat er een oplossing is voordat details openbaar worden.</div></details>
+</div></div>
+<h5>Twee kanten van hetzelfde gereedschap</h5>
+<p>Het bijzondere aan dit soort modellen is dat aanval en verdediging technisch dezelfde handeling zijn. Wie een lek kan vinden om het te dichten, kan het ook vinden om het te gebruiken. OpenAI probeert dat op te lossen met toegangsbeheer: niet iedereen krijgt het model, en vondsten gaan eerst naar de fabrikant. Dat werkt zolang de selectie streng is en de ontvangers hun eigen omgeving op orde hebben. Het verlegt ook een machtsvraag naar een commercieel bedrijf, dat bepaalt wie zijn verdediging met het beste gereedschap mag testen en wie moet wachten.</p>
+<p>Voor beveiligingsteams verandert het werk. Tot nu toe was het reverse engineeren van firmware specialistisch en traag, waardoor veel apparaten nooit grondig zijn onderzocht. Als een model dat in uren of dagen kan, komt er waarschijnlijk een golf van meldingen op fabrikanten af. De bottleneck verschuift dan van vinden naar beoordelen, repareren en uitrollen. Kleine leveranciers zonder beveiligingsafdeling zullen dat het moeilijkst bijbenen, en apparaten waarvan de maker niet meer bestaat, krijgen helemaal geen reparatie. Voor zulke apparatuur blijft afschermen of vervangen de enige verdediging.</p>
+<h5>Conclusie</h5>
+<p>Het afschermen van het model is verstandig, maar koopt vooral tijd. Vergelijkbare vaardigheden verspreiden zich doorgaans snel. Die voorsprong moet dus worden gebruikt om oude apparaten te vervangen en updates afdwingbaar te maken. Gebeurt dat niet, dan is het sterkste verdedigingsmiddel van nu vooral een voorbode van wat aanvallers straks kunnen.</p><div style="margin:1.4rem 0 .8rem;border-radius:8px;overflow:hidden;background:var(--bg2);border:1px solid var(--border)"><a href="https://www.youtube.com/watch?v=YfCPWPqF06E" target="_blank" style="display:flex;align-items:center;gap:.8rem;padding:.7rem;text-decoration:none;color:inherit"><img src="https://img.youtube.com/vi/YfCPWPqF06E/mqdefault.jpg" style="width:120px;height:68px;object-fit:cover;border-radius:4px;flex-shrink:0" onerror="this.parentElement.parentElement.style.display='none'"><div><div style="font-size:.65rem;color:var(--t3);margin-bottom:.25rem">&#9654; YouTube</div><div style="font-size:.85rem;font-weight:600;line-height:1.3">GPT-6.2 Cyber kraakt routerfirmware met nauwelijks menselijke hulp 2026</div></div></a></div><div class="bg-footer" style="margin-top:1.5rem;padding-top:.8rem;border-top:1px solid var(--border)"><strong>Bronnen:</strong> <a href="https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/" target="_blank" style="color:var(--accent)">the-decoder.com ↗</a></div>

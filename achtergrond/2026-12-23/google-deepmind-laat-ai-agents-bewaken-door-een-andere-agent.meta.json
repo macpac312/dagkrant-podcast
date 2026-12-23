@@ -1,0 +1,16 @@
+{
+  "title": "Google DeepMind laat AI-agents bewaken door een andere agent",
+  "summary": "Een ingebouwde beveiligingsagent kijkt in realtime mee; er ligt een eerste evaluatie.\n\nGoogle DeepMind heeft een eerste beoordeling gepubliceerd van een ingebouwde toezichtagent, die in realtime meekijkt met het werk van andere AI-agents.\n\nHet bedrijf wil zo ingrijpen terwijl een agent bezig is, in plaats van achteraf.",
+  "sources": [
+    "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+  ],
+  "topic": "aitech",
+  "kind": "aitech",
+  "datum_iso": "2026-12-23",
+  "slug": "google-deepmind-laat-ai-agents-bewaken-door-een-andere-agent",
+  "tts_slug": "google-deepmind-laat-ai-agents-bewaken-door-een-andere-agent",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-23T05:26:24",
+  "size_kb": 10
+}

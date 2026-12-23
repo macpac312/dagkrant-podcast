@@ -1,0 +1,17 @@
+{
+  "title": "Claude kan nu wachtwoorden onthouden en zelf inloggen; AppleInsider raadt het af",
+  "summary": "Saved Logins gebruikt versleutelde gegevens, met goedkeuring per keer of automatisch.\n\nMet de nieuwe functie Saved Logins kan Claude inloggen op websites met versleuteld opgeslagen gegevens. Gebruikers kunnen elke toegang goedkeuren of automatisch inloggen toestaan, schrijft Digital Trends.\n\nAppleInsider raadt aan de functie uit te laten. Claude kan anders accounts gebruiken terwijl je er zelf niet bij bent, en daarmee vervalt een van de weinige remmen op een ontspoorde agent.",
+  "sources": [
+    "https://www.digitaltrends.com/computing/claude-can-now-remember-your-website-passwords-and-log-in-for-you-but-theres-a-catch/",
+    "https://appleinsider.com/articles/26/12/22/dont-let-claude-save-your-website-passwords-even-though-it-can"
+  ],
+  "topic": "claude-desktop",
+  "kind": "claude-desktop",
+  "datum_iso": "2026-12-23",
+  "slug": "claude-kan-nu-wachtwoorden-onthouden-en-zelf-inloggen-applei",
+  "tts_slug": "claude-kan-nu-wachtwoorden-onthouden-en-zelf-inloggen-applei",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-23T05:26:24",
+  "size_kb": 10
+}

@@ -1,0 +1,16 @@
+{
+  "title": "OpenAI legt uit wanneer het een training start of stillegt",
+  "summary": "Een 'safety case' moet aantonen dat uitlijning, insluiting en toezicht op orde zijn.\n\nOpenAI heeft beschreven hoe het 'safety cases' gebruikt om te beslissen of een trainingsronde mag beginnen of moet worden stilgelegd. Teams beoordelen daarbij of een model doet wat de bedoeling is, of het voldoende is ingesloten en hoe het wordt gevolgd.",
+  "sources": [
+    "https://openai.com/index/openai-safety-cases-update"
+  ],
+  "topic": "aitech",
+  "kind": "aitech",
+  "datum_iso": "2026-12-23",
+  "slug": "openai-legt-uit-wanneer-het-een-training-start-of-stillegt",
+  "tts_slug": "openai-legt-uit-wanneer-het-een-training-start-of-stillegt",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-23T05:26:24",
+  "size_kb": 10
+}

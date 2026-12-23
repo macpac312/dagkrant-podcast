@@ -1,0 +1,16 @@
+{
+  "title": "GPT-6.2 Cyber kraakt routerfirmware met nauwelijks menselijke hulp",
+  "summary": "Het model van OpenAI vindt en repareert lekken, soms zonder leesbare broncode.\n\nGPT-6.2 Cyber, een nieuw model van OpenAI, kan beveiligingslekken vinden en repareren in gecompileerde software en firmware, soms zonder leesbare broncode en met weinig menselijke sturing. Op de test ExploitBench Plus haalde het 82,7%, ruim meer dan Gemini Titanium en Mythos 5.2.\n\nAlleen geselecteerde bedrijven krijgen voorlopig toegang, via het uitgebreide beveiligingsprogramma Daybreak.",
+  "sources": [
+    "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/"
+  ],
+  "topic": "aitech",
+  "kind": "aitech",
+  "datum_iso": "2026-12-23",
+  "slug": "gpt-62-cyber-kraakt-routerfirmware-met-nauwelijks-menselijke",
+  "tts_slug": "gpt-62-cyber-kraakt-routerfirmware-met-nauwelijks-menselijke",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-23T05:26:24",
+  "size_kb": 11
+}
