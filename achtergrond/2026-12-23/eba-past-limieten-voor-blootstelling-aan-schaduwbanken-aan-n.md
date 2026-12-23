@@ -90,7 +90,7 @@ Openbare cijfers. Peildata en definities kunnen per bron verschillen; houd de mu
 
 PD, LGD en EAD van woninghypotheken veranderen niet, en ook definitie van wanbetaling, risicogewicht en output floor blijven buiten schot. Raakvlakken kunnen ontstaan waar hypotheken buiten de bankbalans worden gefinancierd: financieringslijnen aan originators of vehikels. Vallen die onder de definitie, dan tellen zij mee. Voor de EAD van zulke toegezegde lijnen is de opnamekans in stress relevant, maar dat hoort bij de zakelijke modellen. In IFRS 9 en stresstests kan hetzelfde kanaal terugkomen: als niet-bancaire financiers onder druk staan, kan kredietaanbod in de woningmarkt verschralen. Dat is een gevolgtrekking, geen onderdeel van de richtsnoeren, en het rechtvaardigt nu geen aanpassing van parameters of een extra veiligheidsmarge.
 
-Drie punten om na te gaan. Eén: zijn er posities in vehikels die hypotheken financieren, en hoe zijn die geclassificeerd? Twee: verschuift de lijst van materiële posities met de Tier 1-noemer? Drie: vraag risicobeheer welke aanpak de bank volgt en vanaf wanneer de aangepaste richtsnoeren intern gelden; het bronbericht noemt geen toepassingsdatum.
+Drie punten om na te gaan. Eén: zijn er posities in vehikels die hypotheken financieren, en hoe zijn die geclassificeerd? Twee: verschuift de lijst van materiële posities met de Tier 1-noemer? Drie: vraag risicobeheer welke aanpak de bank volgt en vanaf wanneer de aangepaste richtsnoeren intern gelden; volgens de EBA zijn ze van toepassing vanaf 1 april 2027.
 
 Conclusie
 
