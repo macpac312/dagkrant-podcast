@@ -1173,7 +1173,10 @@ html[data-layout="overzicht"] .ov-aside{display:block;padding:1.5rem 0 0 1.75rem
 .ov-blok{border-top:1px solid var(--border);padding:1rem 0}
 .ov-blok h3{font:600 1.125rem/1.3 var(--ov-f);letter-spacing:-.02em;margin:0 0 .4rem}
 .ov-blok .l{display:block;width:100%;font:400 .94rem/1.4 var(--ov-f);color:var(--t1);text-align:left;background:none;border:0;padding:.4rem 0;overflow-wrap:anywhere}
-.ov-blok .om{font-weight:700;margin-right:.5rem;font-variant-numeric:tabular-nums}.ov-blok .meer{display:none}.ov-blok.alles .meer{display:block}
+.ov-blok .lijst{max-height:min(26rem,60vh);overflow-y:auto;scrollbar-width:thin;scrollbar-color:var(--t3) transparent;padding-right:.4rem}
+.ov-blok .lijst .l{display:flex;gap:.6rem}
+.ov-blok .lijst h4{position:sticky;top:0;background:var(--bg);font:600 .84rem/1.3 var(--ov-f);color:var(--t2);margin:0;padding:.35rem 0}
+.ov-blok .om{font-weight:700;flex:0 0 2.7rem;font-variant-numeric:tabular-nums}
 .ov-blok button.l{cursor:pointer}.ov-blok button.l:hover{text-decoration:underline;text-underline-offset:3px}
 .ov-blok .leeg{font-size:.9rem;color:var(--t3);margin:0}
 html[data-layout="overzicht"] .ov-aside>.ov-blok:first-child{border:0;padding-top:0}
@@ -8972,21 +8975,36 @@ document.addEventListener('click', function(e) {
     return punt >= 3 && punt >= w.length * .5 ? best : null;
   }
   function lijstblok(titel, id) { var b = el('div', 'ov-blok'); if (id) b.id = id; b.appendChild(el('h3', '', titel)); aside.appendChild(b); return b; }
+  var MND = ['jan', 'feb', 'mrt', 'apr', 'mei', 'jun', 'jul', 'aug', 'sep', 'okt', 'nov', 'dec'];
+  function krantdag() { var d = String(window.DAGKRANT_DATE || ''); return /^\d{4}-\d\d-\d\d$/.test(d) ? d : new Date().toLocaleDateString('sv-SE'); }
+  function binnenOm(c) {  // [dag, tijd]: moment van toevoegen, anders dat van publicatie ("23 dec, 21:42 CET")
+    var t = c.getAttribute('data-toegevoegd'), m, k = krantdag(), mm;
+    if (t) return [t.slice(0, 10), t.slice(11, 16)];
+    m = /^(\d{1,2}) ([a-z]{3})[a-z.]*(?:,? (\d\d:\d\d))?/.exec(c.getAttribute('data-reader-datum') || '');
+    if (!m || (mm = MND.indexOf(m[2]) + 1) < 1) return ['', ''];
+    return [(+k.slice(0, 4) - (mm > +k.slice(5, 7) ? 1 : 0)) + '-' + ('0' + mm).slice(-2) + '-' + ('0' + m[1]).slice(-2), m[3] || ''];
+  }
+  function dagnaam(d) {
+    var g = new Date(krantdag() + 'T12:00'); g.setDate(g.getDate() - 1);
+    return !d ? 'Zonder datum' : d === krantdag() ? 'Vandaag' : d === g.toLocaleDateString('sv-SE') ? 'Gisteren' : +d.slice(8) + ' ' + MND[+d.slice(5, 7) - 1];
+  }
   function zijkant() {
-    var bt = $('.breaking-text'), b = lijstblok('Net binnen', 'ov-live');
-    // Overdag bijgekomen artikelen eerst, nieuwste bovenaan, met tijdstip
-    var nieuw = $$('.article-card[data-toegevoegd]').sort(function(x, y) { return y.getAttribute('data-toegevoegd').localeCompare(x.getAttribute('data-toegevoegd')); });
-    nieuw.forEach(function(c, i) {
-      var k = knop('', function() { if (window.openReader) openReader(c, null); }, i < 8 ? 'l' : 'l meer');
-      k.appendChild(el('span', 'om', c.getAttribute('data-toegevoegd').slice(11, 16))); k.appendChild(document.createTextNode(c.getAttribute('data-reader-title') || ''));
-      b.appendChild(k);
-    });
-    if (nieuw.length > 8) b.appendChild(knop('Alle ' + nieuw.length + ' bekijken', function() { b.classList.add('alles'); this.remove(); }, 'l'));
+    var bt = $('.breaking-text'), b = lijstblok('Net binnen', 'ov-live'), l = el('div', 'lijst'), dag = null;
+    l.tabIndex = 0; l.setAttribute('role', 'region'); l.setAttribute('aria-label', 'Net binnen, nieuwste eerst');
+    // Laatste nieuws zonder artikel in de krant heeft geen tijdstip: los boven de lijst
     String(bt ? bt.textContent : '').split('•').map(function(x) { return x.trim(); }).filter(Boolean).forEach(function(x) {
-      var c = zoekKaart(x);
-      if (c && nieuw.indexOf(c) >= 0) return;
-      b.appendChild(c ? knop(x, function() { if (window.openReader) openReader(c, null); }, 'l') : el('div', 'l', x));
+      if (!zoekKaart(x)) b.appendChild(el('div', 'l', x));
     });
+    $$('.hero-article, .article-card').filter(function(c) { return c.getAttribute('data-reader-title'); })
+      .map(function(c, i) { return { c: c, i: i, w: binnenOm(c) }; })
+      .sort(function(x, y) { return y.w.join(' ').localeCompare(x.w.join(' ')) || x.i - y.i; })
+      .forEach(function(r) {
+        if (r.w[0] !== dag) { dag = r.w[0]; l.appendChild(el('h4', '', dagnaam(dag))); }
+        var k = knop('', function() { if (window.openReader) openReader(r.c, null); }, 'l');
+        k.appendChild(el('span', 'om', r.w[1])); k.appendChild(el('span', '', r.c.getAttribute('data-reader-title')));
+        l.appendChild(k);
+      });
+    b.appendChild(l);
     lijstblok('Leeslijst', 'ov-lees'); leeslijst();
     $$('.sidebar').forEach(function(s) { if ($('.weather-widget, .traffic-widget, .widget', s)) verplaats(s, aside); });
   }
