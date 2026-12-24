@@ -6005,7 +6005,7 @@ return{v:2,speler,namen,teken,laad,stijlen:Object.keys(STIJL),rollen:Object.keys
 // Daarnaast: schakelaar "Beelden: Huidig | Nieuw" boven een achtergrond met een _v2-versie.
 (function(){
   // Versie: de laptopserver zet deze bibliotheek ook in oudere kranten; de nieuwste neemt het dan over.
-  var VERSIE = 4, oud = window.nsViz2;
+  var VERSIE = 5, oud = window.nsViz2;
   if (oud && (oud.v || 1) >= VERSIE) return;
   var NS = 'http://www.w3.org/2000/svg';
   var PAL = ['#c4271b', '#2f62a4', '#3f8a5a', '#b07c2a'];
@@ -6816,7 +6816,7 @@ return{v:2,speler,namen,teken,laad,stijlen:Object.keys(STIJL),rollen:Object.keys
         .then(function(r){ return r.json().catch(function(){ return {}; }); })
         .then(function(d){ k.disabled = false; if (!d || !d.ok) { st.textContent = ' ' + ((d && d.error) || 'Mislukt.'); return; }
           st.textContent = ''; bar.querySelector('[data-v="1"]').click(); bar.remove(); container.removeAttribute('data-nsv-toggle');
-          try { localStorage.setItem('ns_viz2_view', '2'); } catch (e) {} toggle(container, opt); })
+          toggle(container, opt); })
         .catch(function(e){ k.disabled = false; st.textContent = ' ' + (e && e.message || 'Mislukt.'); }); });
   }
   // container = element met de achtergrond-HTML (.bg-content of de leespagina-kolom).
@@ -6834,7 +6834,6 @@ return{v:2,speler,namen,teken,laad,stijlen:Object.keys(STIJL),rollen:Object.keys
       container.insertBefore(bar, container.firstChild);
       if (which === 2) render(container);
       else { try { if (typeof _activateBgInner === 'function') _activateBgInner(container.closest('.bg-inner') || container); } catch (e) {} }
-      try { localStorage.setItem('ns_viz2_view', String(which)); } catch (e) {}
     }
     b1.addEventListener('click', function(){ setView(1); });
     // Stem voor de evaluatie na de proefdagen: laptop → data/viz2-stemmen.jsonl, anders alleen lokaal.
@@ -6860,8 +6859,8 @@ return{v:2,speler,namen,teken,laad,stijlen:Object.keys(STIJL),rollen:Object.keys
     });
     container.insertBefore(bar, container.firstChild); opnieuw(container, opt);
     fetchFirst(v2Urls(opt.date, opt.stem, opt.deep)).then(function(t){
-      if (t) { v2 = t; var vt = bar.querySelector('.vote'); if (vt) vt.hidden = false; var pref = '1'; try { pref = localStorage.getItem('ns_viz2_view') || '1'; } catch (e) {}
-        if (pref === '2') setView(2); return; }
+      if (t) { v2 = t; var vt = bar.querySelector('.vote'); if (vt) vt.hidden = false;
+        setView(2); return; }  // de nieuwe beelden zijn de standaard; Huidig is kijken per artikel
       if (live()) { b2.textContent = '🧪 Maak nieuwe versie'; b2.setAttribute('data-make', '1'); }
       else bar.remove();
     });
