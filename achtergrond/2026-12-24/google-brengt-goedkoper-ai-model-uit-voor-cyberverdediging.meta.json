@@ -1,0 +1,16 @@
+{
+  "title": "Google brengt goedkoper AI-model uit voor cyberverdediging",
+  "summary": "Gemini Helium for cyber herstelt lekken bijna even goed als het grotere Neon, voor de helft van de kosten.\n\nGoogle heeft een nieuw AI-model voor cyberverdediging uitgebracht: Gemini Helium for cyber. Beveiligingsteams kunnen er kwetsbaarheden mee opsporen, reparaties voor lekke code laten voorstellen en testresultaten laten nakijken. Het model is gemaakt om snel te werken en meerdere subagents tegelijk aan te sturen.\n\nOp CWE-Bench v2, een test voor het schrijven van reparaties, haalt Helium volg",
+  "sources": [
+    "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/"
+  ],
+  "topic": "aitech",
+  "kind": "aitech",
+  "datum_iso": "2026-12-24",
+  "slug": "google-brengt-goedkoper-ai-model-uit-voor-cyberverdediging",
+  "tts_slug": "google-brengt-goedkoper-ai-model-uit-voor-cyberverdediging",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-24T14:09:12",
+  "size_kb": 11
+}
