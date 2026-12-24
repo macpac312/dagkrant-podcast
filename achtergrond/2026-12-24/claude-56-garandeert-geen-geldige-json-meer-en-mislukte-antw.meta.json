@@ -1,0 +1,16 @@
+{
+  "title": "Claude 5.6 garandeert geen geldige JSON meer, en mislukte antwoorden kosten geld",
+  "summary": "Ontwikkelaars moeten de uitvoer zelf controleren. De API meldt een mislukking als geslaagd verzoek.\n\nWie via de API van Claude 5.6 gestructureerde uitvoer vraagt, kan niet meer rekenen op JSON die aan het schema voldoet. Dat staat in aangepaste documentatie van Anthropic, meldt Notebookcheck. Tot en met Claude 5.5 verandert er niets.\n\nGaat het mis, dan geeft de API het verzoek toch als geslaagd terug, met een aparte foutvlag. De officiële softwarepakketten proberen het niet automatisch opnieuw. ",
+  "sources": [
+    "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html"
+  ],
+  "topic": "claude-desktop",
+  "kind": "claude-desktop",
+  "datum_iso": "2026-12-24",
+  "slug": "claude-56-garandeert-geen-geldige-json-meer-en-mislukte-antw",
+  "tts_slug": "claude-56-garandeert-geen-geldige-json-meer-en-mislukte-antw",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-24T05:28:47",
+  "size_kb": 10
+}

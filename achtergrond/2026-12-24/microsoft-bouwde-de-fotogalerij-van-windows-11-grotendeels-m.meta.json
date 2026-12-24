@@ -1,0 +1,16 @@
+{
+  "title": "Microsoft bouwde de fotogalerij van Windows 11 grotendeels met AI-agents",
+  "summary": "Het begon in Claude Code en stapte in mei over op GitHub Copilot. In de code staat 'VibePhotos'.\n\nDe galerij in de Foto's-app van Windows 11 is voornamelijk door AI-agents geschreven, erkent Microsoft in een blog. Het team begon in Claude Code en ging in mei over op GitHub Copilot, met modellen van Anthropic en OpenAI. De bestaande gegevenslaag bleef staan.\n\nWindows Latest vond in de app verwijzingen naar 'VibePhotos'. De nieuwe galerij is een webapp en geen native Windows-onderdeel.",
+  "sources": [
+    "https://www.windowslatest.com/2026/12/24/microsoft-used-claude-to-rebuild-a-built-in-windows-11-app-as-a-web-app-not-native-winui-and-part-of-its-code-is-called-vibephotos/"
+  ],
+  "topic": "claude-desktop",
+  "kind": "claude-desktop",
+  "datum_iso": "2026-12-24",
+  "slug": "microsoft-bouwde-de-fotogalerij-van-windows-11-grotendeels-m",
+  "tts_slug": "microsoft-bouwde-de-fotogalerij-van-windows-11-grotendeels-m",
+  "archive_hits": 0,
+  "has_visuals": true,
+  "generated_at": "2026-12-24T05:28:47",
+  "size_kb": 10
+}

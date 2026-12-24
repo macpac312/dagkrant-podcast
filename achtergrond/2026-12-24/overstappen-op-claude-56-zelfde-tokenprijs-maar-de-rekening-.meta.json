@@ -1,0 +1,16 @@
+{
+  "title": "Overstappen op Claude 5.6: zelfde tokenprijs, maar de rekening kan veranderen",
+  "summary": "Sonnet 5.6 scoort in Anthropics eigen test veel hoger, maar kost daar per taak $0,59 in plaats van $0,37.\n\nDe tokenprijzen van Claude Opus 5.6 en Sonnet 5.6 zijn gelijk gebleven, maar dat zegt niet alles over de kosten, schrijft TechRepublic. In Anthropics test FrontierCode 2.0 haalde Sonnet 5.6 op gemiddelde inspanning 47%, tegen 15% voor zijn voorganger. De kosten per taak stegen van $0,37 naar $0,59.\n\nOpus 5.6 ging van 31% naar 56%, volgens Anthropic tegen lagere kosten per poging. Prompts en",
+  "sources": [
+    "https://www.techrepublic.com/article/news-claude-opus-sonnet-5-6-upgrade-checklist/"
+  ],
+  "topic": "claude-desktop",
+  "kind": "claude-desktop",
+  "datum_iso": "2026-12-24",
+  "slug": "overstappen-op-claude-56-zelfde-tokenprijs-maar-de-rekening-",
+  "tts_slug": "overstappen-op-claude-56-zelfde-tokenprijs-maar-de-rekening-",
+  "archive_hits": 0,
+  "has_visuals": true,
+  "generated_at": "2026-12-24T05:28:47",
+  "size_kb": 11
+}

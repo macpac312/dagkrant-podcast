@@ -1,0 +1,16 @@
+{
+  "title": "Projecten in Claude Code kunnen elkaar nu berichten sturen",
+  "summary": "Handig als het antwoord in een ander project zit. Je geeft vooraf toestemming.\n\nProjecten in Claude Code kunnen voortaan met elkaar praten. Heb je informatie uit een ander project nodig, dan vraagt Claude het daar op en komt het antwoord in je huidige gesprek. Je kunt ook werk doorschuiven, zoals een foutmelding naar het project van een mobiele app.\n\nDe functie is er voor Pro, Max en Ultra. Claude toont het eerste bericht vooraf; je kiest dan eenmalig toestaan, altijd toestaan of weigeren. Per p",
+  "sources": [
+    "https://www.digitaltrends.com/computing/claude-just-saved-you-the-trouble-of-playing-messenger-between-projects/"
+  ],
+  "topic": "claude-desktop",
+  "kind": "claude-desktop",
+  "datum_iso": "2026-12-24",
+  "slug": "projecten-in-claude-code-kunnen-elkaar-nu-berichten-sturen",
+  "tts_slug": "projecten-in-claude-code-kunnen-elkaar-nu-berichten-sturen",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-24T05:28:47",
+  "size_kb": 11
+}
