@@ -11505,6 +11505,258 @@ html.ns-anim-paused *::after{animation-play-state:paused !important}
 
 </script>
 <script>
+/* Ochtendpodcast: knop rechtsboven en een vaste speler onderaan, op laptop en Pages, beide indelingen.
+   Onderdelen (titel en tijd) staan als ID3-hoofdstukken in de mp3 (src/podcast_stitcher.py);
+   de krant is er eerder dan de podcast, dus alles wordt pas in de browser opgezocht. */
+(function() {
+  if (typeof document === 'undefined' || !document.querySelector || window.NS_PODCAST) return;
+  var ROOT = document.documentElement, PAGES = /github\.io$/i.test(location.hostname);
+  var K_POS = 'dagkrant-podcast-pos', K_SNEL = 'dagkrant-podcast-snelheid', SNEL = [0.8, 1, 1.1, 1.25, 1.5, 1.75, 2];
+  var CSS = ".ns-pod-knop{display:flex;align-items:center;gap:.6rem;flex:none;font:500 .9rem/1.2 var(--ov-f,Inter,system-ui,sans-serif);letter-spacing:0;text-align:left;color:var(--t1);background:var(--card);border:1px solid var(--border);border-radius:8px;padding:.4rem .8rem .4rem .45rem;min-height:2.75rem;cursor:pointer}\n.ns-pod-knop:hover{border-color:var(--t3)}\n.ns-pod-knop i{flex:none;display:grid;place-items:center;width:2rem;height:2rem;border-radius:50%;background:var(--t1);color:var(--card)}\n.ns-pod-knop svg{width:1.05rem;height:1.05rem}\n.ns-pod-knop span{display:grid}\n.ns-pod-knop b{font-weight:600}\n.ns-pod-knop small{font-size:.78rem;color:var(--t3);font-variant-numeric:tabular-nums;white-space:nowrap}\n.masthead-inner>.ns-pod-knop{margin-left:.8rem}\n@media(min-width:769px) and (max-width:1360px){.masthead-inner>.ns-pod-knop{position:absolute;right:.1rem;top:1rem;margin:0;padding:0;min-height:1.8rem;border:0;background:none}.masthead-inner>.ns-pod-knop i{width:1.8rem;height:1.8rem}.masthead-inner>.ns-pod-knop span{display:none}}\n@media(max-width:768px){.masthead-inner>.ns-pod-knop{margin:0 .4rem 0 auto;padding:.3rem;border:0;background:none}.masthead-inner>.ns-pod-knop span{display:none}}\n.ov-top>.ns-pod-knop{position:absolute;top:1.4rem;right:0;width:17rem;padding:.6rem .8rem;gap:.8rem;font-size:1.06rem}\n.ov-top>.ns-pod-knop i{width:2.5rem;height:2.5rem}\n.ov-top>.ns-pod-knop small{font-size:.86rem;margin-top:.1rem}\nhtml[data-layout=\"overzicht\"] .ov-top{position:relative}\nhtml[data-layout=\"overzicht\"] .ov-top:has(>.ns-pod-knop) .ov-aside{padding-top:6.2rem}\n@media(max-width:1180px){html[data-layout=\"overzicht\"] .ov-top:has(>.ns-pod-knop) .ov-aside{padding-top:0}html[data-layout=\"overzicht\"] .ov-top:has(>.ns-pod-knop) .ov-main{padding-top:5.6rem}}\n.ov-rail>.ns-pod-knop{position:absolute;right:7.2rem;top:calc(.25rem + env(safe-area-inset-top,0px));min-height:2.75rem;padding:0 .4rem;border:0;background:none;gap:.4rem;font-size:.94rem}\n.ov-rail>.ns-pod-knop i{width:1.7rem;height:1.7rem}.ov-rail>.ns-pod-knop svg{width:.9rem;height:.9rem}.ov-rail>.ns-pod-knop small{display:none}\n@media(max-width:430px){.ov-rail>.ns-pod-knop span{display:none}.ov-rail>.ns-pod-knop i{width:2.1rem;height:2.1rem}}\n\n.ns-pod{position:fixed;left:0;right:0;bottom:0;z-index:20000;background:var(--card);color:var(--t1);border-top:1px solid var(--border);box-shadow:0 -6px 24px rgba(0,0,0,.12);padding:.55rem max(1rem,calc((100vw - 76rem)/2)) calc(.55rem + env(safe-area-inset-bottom,0px));font:400 .9rem/1.25 var(--ov-f,Inter,system-ui,sans-serif)}\n.ns-pod[hidden],.ns-pod [hidden]{display:none!important}\n.ns-pod button,.ns-pod select{font:inherit;color:inherit;background:none;border:0;border-radius:8px;min-height:2.75rem;cursor:pointer}\n.ns-pod button:hover,.ns-pod select:hover{background:var(--bg2)}\n.ns-pod svg{width:1.3rem;height:1.3rem;display:block}\n.ns-pod .t{font-variant-numeric:tabular-nums;color:var(--t2);flex:none;min-width:2.8rem}\n.ns-pod .lijn{display:flex;align-items:center;gap:.6rem}.ns-pod .rest{text-align:right}\n.ns-pod .baan{position:relative;flex:1;height:1.75rem;min-width:0}\n.ns-pod .vak{position:absolute;inset:0;display:flex;gap:3px;align-items:center;pointer-events:none}\n.ns-pod .vak i{flex:1 1 0;height:6px;border-radius:3px;background:linear-gradient(var(--accent),var(--accent)) 0/var(--v,0%) 100% no-repeat,var(--border)}\n.ns-pod input{-webkit-appearance:none;appearance:none;position:absolute;inset:0;width:calc(100% + 16px);margin:0 -8px;height:100%;background:none;cursor:pointer}\n.ns-pod input::-webkit-slider-runnable-track{height:100%;background:none}\n.ns-pod input::-webkit-slider-thumb{-webkit-appearance:none;width:16px;height:16px;margin-top:calc(.875rem - 8px);border-radius:50%;background:var(--accent);border:2px solid var(--card)}\n.ns-pod input::-moz-range-track{background:none}\n.ns-pod input::-moz-range-thumb{width:12px;height:12px;border-radius:50%;background:var(--accent);border:2px solid var(--card)}\n.ns-pod .rij{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:.5rem}\n.ns-pod .wat{justify-self:start;max-width:100%;text-align:left;padding:.25rem .6rem;margin-left:-.6rem;display:grid;grid-template-columns:minmax(0,max-content) 1fr;column-gap:.5rem;align-items:center}\n.ns-pod .wat b{font-weight:600;font-size:1rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}\n.ns-pod .wat small{grid-column:1/-1;font-size:.82rem;color:var(--t2);font-variant-numeric:tabular-nums}\n.ns-pod .wat::after{content:\"\";grid-column:2;grid-row:1;width:.45rem;height:.45rem;border:solid currentColor;border-width:2px 0 0 2px;transform:translateY(2px) rotate(45deg)}\n.ns-pod .wat[aria-expanded=\"true\"]::after{transform:translateY(-2px) rotate(225deg)}\n.ns-pod.zonder .wat{pointer-events:none}.ns-pod.zonder .wat::after,.ns-pod.zonder [data-d=\"vorige\"],.ns-pod.zonder [data-d=\"volgende\"]{display:none}\n.ns-pod .mid{display:flex;align-items:center;gap:.25rem}\n.ns-pod .mid button{min-width:2.75rem;display:grid;place-items:center;font-weight:600;font-variant-numeric:tabular-nums}\n.ns-pod .mid .pp{width:3rem;height:3rem;border-radius:50%;background:var(--t1);color:var(--card)}\n.ns-pod .mid .pp:hover{background:var(--t2)}\n.ns-pod .eind{justify-self:end;display:flex;align-items:center;gap:.4rem}\n.ns-pod label{display:flex;align-items:center;gap:.4rem;color:var(--t2)}\n.ns-pod select{color:var(--t1);background:var(--card);border:1px solid var(--border);padding:0 .5rem;min-height:2.4rem;font-weight:600}\n.ns-pod .dicht{padding:0 .7rem}\n.ns-pod .hl{position:absolute;bottom:100%;left:max(.6rem,calc((100vw - 76rem)/2 - .6rem));width:min(27rem,calc(100vw - 1.2rem));max-height:60vh;overflow-y:auto;background:var(--card);border:1px solid var(--border);border-radius:12px;box-shadow:0 8px 30px rgba(0,0,0,.2);padding:.4rem;margin-bottom:.5rem}\n.ns-pod .hl button{display:flex;width:100%;align-items:center;gap:.7rem;text-align:left;padding:.4rem .7rem}\n.ns-pod .hl b{flex:1;font-weight:500;font-size:.98rem}.ns-pod .hl small{color:var(--t3);font-variant-numeric:tabular-nums}\n.ns-pod .hl [aria-current]{background:var(--bg2)}.ns-pod .hl [aria-current] b{font-weight:700}\n.ns-pod :focus-visible,.ns-pod-knop:focus-visible{outline:3px solid var(--accent);outline-offset:2px}\n.ns-pod input:focus-visible{outline-offset:-2px;border-radius:8px}\n.ns-pod-aan body{padding-bottom:var(--ns-pod-h,0px)}\n.ns-pod-aan :is(.bg-panel,.bg-panel-left,.kv-left-panel,.geomap-zoom-panel){padding-bottom:var(--ns-pod-h,0px)}\n.ns-pod-aan :is(#tts-provider-fab,#tts-speed-fab,#tts-usage-fab,.nsb-fb-float,.ns-toc-fab){translate:0 calc(var(--ns-pod-h,0px)*-1)}\n@media(min-width:861px){.ns-pod-aan .ov-rail{padding-bottom:calc(var(--ns-pod-h,0px) + .8rem)!important}}\n@media(max-width:700px){\n.ns-pod .rij{grid-template-columns:minmax(0,1fr) auto;gap:.1rem .6rem}\n.ns-pod .eind{display:contents}.ns-pod .dicht{grid-area:1/2}.ns-pod label{grid-area:2/2}\n.ns-pod .mid{grid-area:2/1;justify-content:space-between;gap:0}\n.ns-pod label span{display:none}}\n@media print{.ns-pod,.ns-pod-knop{display:none!important}}\n";
+  var P = {play: '<path d="M7 4l13 8-13 8z"/>', pauze: '<path d="M6 4h4v16H6zM14 4h4v16h-4z"/>',
+    vorige: '<path d="M20 5v14L9 12zM5 5h2.4v14H5z"/>', volgende: '<path d="M4 5v14l11-7zM16.6 5H19v14h-2.4z"/>'};
+  var datum = '', url = '', hs = [], duur = 0, a = null, knop = null, bar = null, ander = null, sleept = false, bewaard = 0, zoekt = false, laatst = 0;
+
+  function $(s, r) { return (r || document).querySelector(s); }
+  function el(tag, cls, tekst) { var e = document.createElement(tag); if (cls) e.className = cls; if (tekst != null) e.textContent = tekst; return e; }
+  function svg(p) { return '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">' + p + '</svg>'; }
+  function lees(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+  function schrijf(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+  function tijd(s) {
+    s = Math.max(0, Math.floor(s || 0)); var u = Math.floor(s / 3600), m = Math.floor(s / 60) % 60, r = ('0' + s % 60).slice(-2);
+    return u ? u + ':' + ('0' + m).slice(-2) + ':' + r : m + ':' + r;
+  }
+  function posities() { try { return JSON.parse(lees(K_POS) || '{}') || {}; } catch (e) { return {}; } }
+  function bewaarPos(t) {
+    var p = posities(); delete p[datum];
+    if (t > 5 && t < duur - 5) p[datum] = Math.floor(t);
+    Object.keys(p).sort().slice(0, -10).forEach(function(d) { delete p[d]; });
+    schrijf(K_POS, JSON.stringify(p));
+  }
+  function snelheid() { var v = parseFloat(lees(K_SNEL)); return SNEL.indexOf(v) >= 0 ? v : 1; }
+  function dagTekst() { return new Date(datum + 'T12:00:00').toLocaleDateString('nl-NL', {day: 'numeric', month: 'long'}); }
+
+  /* ── hoofdstukken uit de ID3-kop van de mp3 ── */
+  function veilig(b, i) { return (b[i] & 127) << 21 | (b[i + 1] & 127) << 14 | (b[i + 2] & 127) << 7 | b[i + 3] & 127; }
+  function gewoon(b, i) { return b[i] * 16777216 + (b[i + 1] << 16 | b[i + 2] << 8 | b[i + 3]); }
+  function tekst(b) {
+    var c = b[0], d = b.subarray(1), naam = c === 0 ? 'iso-8859-1' : c === 3 ? 'utf-8' : c === 2 ? 'utf-16be' : 'utf-16le';
+    if (c === 1 && d.length > 1) { if (d[0] === 254) naam = 'utf-16be'; d = d.subarray(2); }
+    return new TextDecoder(naam).decode(d).replace(/\0+$/, '').trim();
+  }
+  function hoofdstukken(b) {
+    var uit = [];
+    if (b.length < 20 || b[0] !== 73 || b[1] !== 68 || b[2] !== 51) return uit;
+    var v4 = b[3] >= 4, eind = Math.min(b.length, 10 + veilig(b, 6));
+    function frames(van, tot, fn) {
+      while (van + 10 <= tot && b[van]) {
+        var n = v4 ? veilig(b, van + 4) : gewoon(b, van + 4), id = String.fromCharCode(b[van], b[van + 1], b[van + 2], b[van + 3]);
+        if (n <= 0 || van + 10 + n > tot) return;
+        fn(id, van + 10, van + 10 + n); van += 10 + n;
+      }
+    }
+    frames(10, eind, function(id, i, tot) {
+      if (id !== 'CHAP') return;
+      while (i < tot && b[i]) i++;
+      if (i + 17 > tot) return;
+      var h = {t: gewoon(b, i + 1) / 1000, e: gewoon(b, i + 5) / 1000, titel: ''};
+      frames(i + 17, tot, function(n, x, y) { if (n === 'TIT2') h.titel = tekst(b.subarray(x, y)).replace(/\s+—\s+/, ': '); });
+      if (h.titel && h.e > h.t) uit.push(h);
+    });
+    return uit.sort(function(x, y) { return x.t - y.t; });
+  }
+  function begin(u) {  // alleen de eerste 64 kB, ook als de server het hele bestand stuurt
+    var stop = window.AbortController ? new AbortController() : null;
+    return fetch(u, {headers: {Range: 'bytes=0-65535'}, signal: stop ? stop.signal : undefined}).then(function(r) {
+      if (!r.ok) throw new Error(r.status);
+      if (!r.body || !r.body.getReader) return r.arrayBuffer().then(function(x) { return new Uint8Array(x); });
+      var rd = r.body.getReader(), d = [], n = 0;
+      return (function meer() {
+        return rd.read().then(function(x) {
+          if (!x.done) { d.push(x.value); n += x.value.length; if (n < 65536) return meer(); }
+          var b = new Uint8Array(n), i = 0; d.forEach(function(s) { b.set(s, i); i += s.length; });
+          if (!x.done) rd.cancel().catch(function() {});
+          return b;
+        });
+      })();
+    });
+  }
+  function zoek() {  // nieuwste aflevering van deze krantdag
+    if (url || zoekt || !datum) return;
+    zoekt = true; laatst = Date.now();
+    var map = PAGES ? 'audio/' : '/editions/podcast/';
+    fetch(PAGES ? 'feed.xml' : map + 'feed.xml', {cache: 'no-store'}).then(function(r) { return r.ok ? r.text() : ''; }).catch(function() { return ''; }).then(function(x) {
+      var l = (x.match(/\d{4}-\d{2}-\d{2}_\d{2}\.mp3/g) || []).filter(function(n) { return n.indexOf(datum) === 0; }).sort();
+      var u = map + (l.length ? l[l.length - 1] : datum + '_01.mp3');
+      return begin(u).then(function(b) {
+        hs = hoofdstukken(b); if (hs.length) duur = hs[hs.length - 1].e;
+        url = u; maakKnop();
+      });
+    }).catch(function() {}).then(function() { zoekt = false; });  // (nog) geen podcast: geen knop
+  }
+
+  /* ── knop ── */
+  function maakKnop() {
+    knop = el('button', 'ns-pod-knop'); knop.type = 'button';
+    knop.innerHTML = '<i>' + svg(P.play) + '</i><span><b>Podcast</b><small></small></span>';
+    knop.addEventListener('click', wissel);
+    plaats(); toon();
+  }
+  function plaats() {
+    if (!knop) return;
+    var top = $('.ov-top'), rail = $('.ov-rail'), smal = matchMedia('(max-width:860px)').matches, kop = $('.masthead-inner'), nav = $('.masthead-nav');
+    var doel = top ? (smal && rail ? rail : top) : kop;
+    if (!doel) return;
+    if (top) { if (knop.parentNode !== doel) doel.appendChild(knop); }
+    else if (knop.parentNode !== kop) kop.insertBefore(knop, nav ? nav.nextSibling : null);
+  }
+
+  /* ── speler ── */
+  function maakBar() {
+    bar = el('section', 'ns-pod'); bar.setAttribute('aria-label', 'Podcastspeler');
+    bar.innerHTML = '<div class="hl" id="ns-pod-lijst" hidden></div>'
+      + '<div class="lijn"><span class="t nu">0:00</span><span class="baan"><span class="vak"></span><input type="range" min="0" step="1" value="0" aria-label="Plek in de podcast"></span><span class="t rest"></span></div>'
+      + '<div class="rij"><button type="button" class="wat" aria-expanded="false" aria-controls="ns-pod-lijst"><b></b><small></small></button>'
+      + '<div class="mid"><button type="button" data-d="vorige" aria-label="Vorig hoofdstuk">' + svg(P.vorige) + '</button><button type="button" data-d="-15" aria-label="15 seconden terug">−15</button>'
+      + '<button type="button" class="pp" data-d="pp"></button>'
+      + '<button type="button" data-d="30" aria-label="30 seconden vooruit">+30</button><button type="button" data-d="volgende" aria-label="Volgend hoofdstuk">' + svg(P.volgende) + '</button></div>'
+      + '<div class="eind"><label><span>Snelheid</span><select aria-label="Afspeelsnelheid"></select></label><button type="button" class="dicht">Sluiten</button></div></div>';
+    var s = $('select', bar);
+    SNEL.forEach(function(v) { var o = el('option', '', String(v).replace('.', ',') + '×'); o.value = v; o.selected = v === snelheid(); s.appendChild(o); });
+    s.addEventListener('change', function() { schrijf(K_SNEL, s.value); a.playbackRate = a.defaultPlaybackRate = +s.value; toon(); });
+    bar.addEventListener('click', function(e) {
+      var b = e.target.closest('[data-d]'); if (!b) return;
+      var d = b.getAttribute('data-d'), i = nu();
+      if (d === 'pp') wissel();
+      else if (d === 'vorige') naar(hs[Math.max(0, a.currentTime - hs[i].t > 3 ? i : i - 1)].t);
+      else if (d === 'volgende') naar(hs[i + 1] ? hs[i + 1].t : duur - 1);
+      else naar(a.currentTime + +d);
+    });
+    $('.wat', bar).addEventListener('click', function() { lijst($('.hl', bar).hidden); });
+    $('.dicht', bar).addEventListener('click', sluit);
+    var r = $('input', bar);
+    r.addEventListener('input', function() { sleept = true; toon(); });
+    r.addEventListener('change', function() { sleept = false; naar(+r.value); });
+    bar.addEventListener('keydown', function(e) { if (e.key === 'Escape' && !$('.hl', bar).hidden) { e.stopPropagation(); lijst(false); $('.wat', bar).focus(); } });
+    document.addEventListener('pointerdown', function(e) { if (bar && !bar.contains(e.target)) lijst(false); });
+    document.body.appendChild(bar);
+    vulHoofdstukken();
+    var maat = function() { ROOT.style.setProperty('--ns-pod-h', (bar.hidden ? 0 : bar.offsetHeight) + 'px'); };
+    if (window.ResizeObserver) new ResizeObserver(maat).observe(bar);
+    maat();
+  }
+  function vulHoofdstukken() {
+    var l = $('.hl', bar), v = $('.vak', bar);
+    if (!hs.length) { v.appendChild(el('i')); v.firstChild.style.flexGrow = 1; bar.classList.add('zonder'); return; }
+    hs.forEach(function(h) {
+      var b = el('button'); b.type = 'button'; b.appendChild(el('span', 't', tijd(h.t))); b.appendChild(el('b', '', h.titel)); b.appendChild(el('small', '', tijd(h.e - h.t)));
+      b.addEventListener('click', function() { naar(h.t); speel(); lijst(false); }); l.appendChild(b);
+      var i = el('i'); i.style.flexGrow = h.e - h.t; v.appendChild(i);
+    });
+  }
+  function lijst(open) { var l = $('.hl', bar); if (!hs.length) open = false; if (l.hidden === !open) return; l.hidden = !open; $('.wat', bar).setAttribute('aria-expanded', String(open)); }
+  function maakGeluid() {
+    a = el('audio'); a.preload = 'metadata'; a.src = url; a.defaultPlaybackRate = a.playbackRate = snelheid();
+    var p = posities()[datum] || 0;
+    a.addEventListener('loadedmetadata', function() {
+      if (isFinite(a.duration) && a.duration > 1) duur = a.duration;
+      if (p) { a.currentTime = p; p = 0; }
+      // server zonder doorspoelen (laptop vóór een herstart): eerst het hele bestand ophalen
+      if (!a.dataset.heel && !(a.seekable.length && a.seekable.end(0) > 1)) {
+        a.dataset.heel = 1;
+        fetch(url).then(function(r) { return r.blob(); }).then(function(b) { var t = posities()[datum] || a.currentTime, w = !a.paused; p = t; a.src = URL.createObjectURL(b); if (w) a.play().catch(function() {}); }).catch(function() {});
+      }
+      toon();
+    });
+    a.addEventListener('timeupdate', function() { if (Math.abs(a.currentTime - bewaard) > 5) { bewaard = a.currentTime; bewaarPos(bewaard); } toon(); });
+    ['play', 'pause', 'seeked', 'waiting', 'playing'].forEach(function(e) { a.addEventListener(e, toon); });
+    a.addEventListener('pause', function() { bewaarPos(a.currentTime); });
+    a.addEventListener('ended', function() { bewaarPos(0); });
+    a.addEventListener('error', function() { if (a.error) fout('De podcast laadt niet. Controleer je verbinding en probeer het opnieuw.'); });
+    bar.appendChild(a);  // in de pagina: dan pauzeert een lopende tekenfilm vanzelf
+    media();
+  }
+  function fout(t) { if (bar) { bar.dataset.fout = t; toon(); } }
+  function nu() { var t = a ? a.currentTime + .05 : 0, n = 0; hs.forEach(function(h, i) { if (t >= h.t) n = i; }); return n; }
+  function naar(t) { if (!a) return; a.currentTime = Math.max(0, Math.min((duur || 1e9) - .5, t)); toon(); }
+  function speel() {
+    if (!bar) maakBar();
+    if (!a) maakGeluid();
+    if (bar.hidden) bar.hidden = false;
+    ROOT.classList.add('ns-pod-aan');
+    if (ander && !ander.paused) {  // voorlezen of een ander geluid stopt
+      try { if (!ander.isConnected) { if (window._ttsMechStop) _ttsMechStop(); if (window._ttsStop) _ttsStop(); } } catch (e) {}
+      if (!ander.paused) ander.pause();
+    }
+    if (a.error) { bewaard = a.currentTime; a.load(); }
+    delete bar.dataset.fout;
+    var p = a.play(); if (p && p.catch) p.catch(function(e) { if (e && e.name === 'NotAllowedError') fout('Tik nog een keer op afspelen.'); });
+    toon();
+  }
+  function wissel() { if (a && !a.paused) a.pause(); else speel(); }
+  function sluit() { a.pause(); lijst(false); bar.hidden = true; ROOT.classList.remove('ns-pod-aan'); toon(); if (knop) knop.focus(); }
+
+  function zet(e, t) { if (e.textContent !== t) e.textContent = t; }
+  function toon() {
+    var speelt = !!(a && !a.paused), dicht = !bar || bar.hidden, plek = a ? a.currentTime : posities()[datum] || 0;
+    if (knop) {
+      var stand = speelt ? 'speelt' : 'stil';
+      if (knop.dataset.stand !== stand) { knop.dataset.stand = stand; $('i', knop).innerHTML = svg(speelt ? P.pauze : P.play); }
+      zet($('small', knop), speelt || plek > 5 ? tijd(plek) + ' van ' + tijd(duur) : duur ? Math.round(duur / 60) + ' minuten' : dagTekst());
+      var naam = speelt ? 'Podcast pauzeren' : plek > 5 ? 'Podcast verder afspelen' : 'Podcast afspelen';
+      if (knop.title !== naam) { knop.title = naam; knop.setAttribute('aria-label', naam); }
+    }
+    if (dicht || !a) return;
+    var r = $('input', bar), t = sleept ? +r.value : a.currentTime, i = 0;
+    hs.forEach(function(h, n) { if (t + .05 >= h.t) i = n; });
+    r.max = Math.floor(duur) || 0; if (!sleept) r.value = t;
+    r.setAttribute('aria-valuetext', tijd(t) + ' van ' + tijd(duur) + (hs[i] ? ', ' + hs[i].titel : ''));
+    zet($('.nu', bar), tijd(t)); zet($('.rest', bar), tijd(duur));
+    var pp = $('.pp', bar), st = speelt ? 'pauze' : 'play';
+    if (pp.dataset.st !== st) { pp.dataset.st = st; pp.innerHTML = svg(P[st]); pp.setAttribute('aria-label', speelt ? 'Pauze' : 'Afspelen'); }
+    zet($('.wat b', bar), hs[i] ? hs[i].titel : 'Podcast van ' + dagTekst());
+    zet($('.wat small', bar), bar.dataset.fout || (speelt && a.readyState < 3 ? 'Laden…' : (hs.length ? 'Hoofdstuk ' + (i + 1) + ' van ' + hs.length + ', n' : 'N') + 'og ' + tijd((duur - t) / a.playbackRate)));
+    Array.prototype.forEach.call($('.vak', bar).children, function(v, n) {
+      var h = hs[n] || {t: 0, e: duur || 1}; v.style.setProperty('--v', Math.max(0, Math.min(100, (t - h.t) / (h.e - h.t) * 100)) + '%');
+    });
+    Array.prototype.forEach.call($('.hl', bar).children, function(b, n) { if (n === i) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current'); });
+    if (navigator.mediaSession && a.dataset.h !== String(i)) { a.dataset.h = i; media(i); }
+  }
+  function media(i) {  // vergrendelscherm en koptelefoonknoppen
+    var m = navigator.mediaSession; if (!m || !window.MediaMetadata) return;
+    m.metadata = new MediaMetadata({title: hs[i || 0] ? hs[i || 0].titel : 'Podcast', artist: 'De Dagkrant', album: dagTekst()});
+    var acties = {play: speel, pause: function() { a.pause(); }, seekbackward: function() { naar(a.currentTime - 15); }, seekforward: function() { naar(a.currentTime + 30); },
+      previoustrack: function() { $('[data-d="vorige"]', bar).click(); }, nexttrack: function() { $('[data-d="volgende"]', bar).click(); }, seekto: function(d) { naar(d.seekTime); }};
+    if (!hs.length) acties.previoustrack = acties.nexttrack = null;
+    Object.keys(acties).forEach(function(k) { try { m.setActionHandler(k, acties[k]); } catch (e) {} });
+  }
+
+  function start() {
+    if (!$('.masthead')) return;  // losse leespagina
+    var m = (location.pathname || '').match(/(\d{4}-\d{2}-\d{2})/);
+    datum = m ? m[1] : typeof DAGKRANT_DATE !== 'undefined' && DAGKRANT_DATE ? DAGKRANT_DATE : '';
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(datum) || !window.fetch) return;
+    if (CSS && !$('#ns-pod-css')) { var s = el('style'); s.id = 'ns-pod-css'; s.textContent = CSS; document.head.appendChild(s); }
+    // Begint er ander geluid (voorlezen, tekenfilm), dan pauzeert de podcast.
+    var speelIets = HTMLMediaElement.prototype.play;
+    HTMLMediaElement.prototype.play = function() {
+      if (this !== a && !this.muted) { ander = this; if (a && !a.paused) a.pause(); }
+      return speelIets.apply(this, arguments);
+    };
+    if (window.MutationObserver) new MutationObserver(plaats).observe(ROOT, {attributes: true, attributeFilter: ['data-layout']});
+    var mq = matchMedia('(max-width:860px)'); if (mq.addEventListener) mq.addEventListener('change', plaats);
+    document.addEventListener('visibilitychange', function() {
+      if (document.hidden) { if (a) bewaarPos(a.currentTime); } else if (Date.now() - laatst > 60000) zoek();
+    });
+    window.addEventListener('pagehide', function() { if (a) bewaarPos(a.currentTime); });
+    zoek();
+  }
+  window.NS_PODCAST = {hoofdstukken: hoofdstukken, tijd: tijd};
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
+})();
+
+</script>
+<script>
 (function() {
   function go() {
     var m = (location.hash || '').match(/[#&]artikel=([^&]+)/);
