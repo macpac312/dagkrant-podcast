@@ -1,0 +1,49 @@
+<ul class="bg-bullets">
+<li>Anthropic herzag zijn draaiboek voor Claude Code: minder tekst, meer harde grenzen.</li>
+<li>Oude waarschuwingen en stappenplannen kunnen nieuwere modellen juist hinderen.</li>
+<li>Wat nooit mag, hoort in instellingen, controles en tests.</li>
+<li>Instructiebestanden vragen voortaan onderhoud, net als code.</li>
+</ul>
+<div class="ns-viz ns-viz-mech" data-autoplay="0">
+<div class="ns-viz-title">🔬 Hoe een schoner instructiebestand ontstaat</div>
+<div class="ns-viz-mech-subtitle">Van lange regellijst naar korte instructie met grenzen</div>
+<div class="ns-viz-mech-pills">
+<button class="ns-viz-mech-pill active" data-fase="0"><span class="num">1</span><span class="label">Nakijken</span></button>
+<button class="ns-viz-mech-pill" data-fase="1"><span class="num">2</span><span class="label">Schrappen</span></button>
+<button class="ns-viz-mech-pill" data-fase="2"><span class="num">3</span><span class="label">Verankeren</span></button>
+<button class="ns-viz-mech-pill" data-fase="3"><span class="num">4</span><span class="label">Bewaken</span></button>
+</div>
+<div class="ns-viz-mech-stages">
+<div class="ns-viz-mech-fase active" data-fase="0"><div class="ns-viz-mech-illu"><svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg"><rect x="80" y="25" width="120" height="150" rx="6" fill="#fafaf9" stroke="#78716c" stroke-width="2"/><g stroke="#a78bfa" stroke-width="6"><line x1="95" y1="50" x2="185" y2="50"/><line x1="95" y1="72" x2="170" y2="72"/><line x1="95" y1="94" x2="185" y2="94"/><line x1="95" y1="116" x2="160" y2="116"/><line x1="95" y1="138" x2="185" y2="138"/></g><circle cx="220" cy="110" r="32" fill="none" stroke="#7c3aed" stroke-width="7"/><line x1="243" y1="134" x2="268" y2="162" stroke="#7c3aed" stroke-width="9"/></svg></div>
+<div class="ns-viz-mech-info"><h6>Nakijken</h6><p class="korte">Laat bestaande instructies eerst doorlichten.</p><p class="uitleg">Met het commando /doctor prompt-audit kun je laten nakijken wat er in CLAUDE.md staat.</p></div></div>
+<div class="ns-viz-mech-fase" data-fase="1"><div class="ns-viz-mech-illu"><svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg"><rect x="90" y="30" width="140" height="140" rx="6" fill="#fafaf9" stroke="#78716c" stroke-width="2"/><text x="160" y="68" text-anchor="middle" font-size="20" font-weight="700" fill="#78716c">NOOIT!!</text><line x1="105" y1="62" x2="215" y2="62" stroke="#dc2626" stroke-width="4"/><line x1="108" y1="100" x2="212" y2="100" stroke="#7c3aed" stroke-width="6"/><line x1="108" y1="125" x2="190" y2="125" stroke="#7c3aed" stroke-width="6"/></svg></div>
+<div class="ns-viz-mech-info"><h6>Schrappen</h6><p class="korte">Houd alleen wat het model niet uit de code haalt.</p><p class="uitleg">Denk aan afhankelijkheden van oude systemen en exacte testcommando's. Hoofdletterwaarschuwingen en stappenplannen voor oudere modellen kunnen gaan.</p></div></div>
+<div class="ns-viz-mech-fase" data-fase="2"><div class="ns-viz-mech-illu"><svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg"><rect x="100" y="90" width="120" height="85" rx="10" fill="#7c3aed"/><path d="M125 90 V65 C125 20 195 20 195 65 V90" fill="none" stroke="#a78bfa" stroke-width="14"/><circle cx="160" cy="125" r="12" fill="#fff"/><rect x="155" y="130" width="10" height="24" fill="#fff"/></svg></div>
+<div class="ns-viz-mech-info"><h6>Verankeren</h6><p class="korte">Verboden dingen gaan naar harde instellingen.</p><p class="uitleg">Verboden commando's, automatische controles en tests houden tegen wat echt nooit mag gebeuren, los van hoe het model een zin leest.</p></div></div>
+<div class="ns-viz-mech-fase" data-fase="3"><div class="ns-viz-mech-illu"><svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg"><path d="M160 25 L235 55 V105 C235 145 200 168 160 180 C120 168 85 145 85 105 V55 Z" fill="#a78bfa" opacity=".35" stroke="#7c3aed" stroke-width="4"/><path d="M128 102 l22 22 l44 -46" stroke="#7c3aed" stroke-width="11" fill="none"/></svg></div>
+<div class="ns-viz-mech-info"><h6>Bewaken</h6><p class="korte">Een apart model beoordeelt de commando's tijdens het werk.</p><p class="uitleg">De automatische modus is sinds augustus de standaard. Ze vult de harde regels aan, ze vervangt ze niet.</p></div></div>
+</div>
+<div class="ns-viz-mech-controls"><button class="ns-viz-mech-prev" title="Vorige fase">◀</button><button class="ns-viz-mech-play" title="Auto-play"><span class="play-icon">▶</span></button><button class="ns-viz-mech-next" title="Volgende fase">▶</button><span class="ns-viz-mech-progress">1/4</span></div>
+</div>
+<h5>Waarom een lang handboek tegenvalt</h5>
+<p>CLAUDE.md is het bestand waarin ontwikkelaars vastleggen hoe Claude zich in hun project moet gedragen. In de praktijk groeit zo'n bestand als een personeelshandboek: na elk incident een regel erbij, liefst met nadruk. Dat was begrijpelijk toen modellen instructies makkelijk over het hoofd zagen en je ze bij de hand moest nemen. Het herziene draaiboek van Anthropic zegt nu dat die aanpak kan averechts werken. Nieuwere modellen volgen aanwijzingen nauwkeuriger op, en wie schreeuwt of elke stap voorschrijft, krijgt dat ook letterlijk terug. De raad is daarom om alleen op te schrijven wat niet uit de code blijkt: een vreemde afhankelijkheid van een oud systeem, de precieze manier waarop getest wordt.</p>
+<div class="ns-viz"><div class="ns-viz-title">🔄 Oud en nieuw advies</div>
+<div class="ns-viz-scenario">
+<div class="ns-viz-scenario-side ns-viz-scenario-before"><h6>VOOR</h6><p>Waarschuwingen in hoofdletters en uitgeschreven stappenplannen om oudere modellen op koers te houden.</p></div>
+<div class="ns-viz-scenario-arrow">→</div>
+<div class="ns-viz-scenario-side ns-viz-scenario-after"><h6>NA</h6><p>Korte feiten die niet uit de code blijken; verboden en controles in harde instellingen.</p></div>
+</div></div>
+<h5>Een verzoek is geen slot</h5>
+<p>De tweede helft van het advies is misschien belangrijker. Een zin in een instructiebestand blijft een verzoek: het model leest en weegt het. Een verboden commando in de instellingen is iets anders, dat wordt technisch tegengehouden. Bij schaalbare agents, die zelfstandig commando's uitvoeren, telt dat onderscheid. Anthropic onderzocht ook hoe goed mensen zelf controleren. Onder 1.053 betaalde testers herkende ongeveer 14 procent het gevaarlijke commando; de automatische modus hield 89 procent tegen. Dat is onderzoek van het bedrijf zelf, en 89 procent is geen waterdichte bescherming.</p>
+<div class="ns-viz"><div class="ns-viz-title">📊 Wie houdt het gevaar tegen</div>
+<div class="ns-viz-bars">
+<div class="ns-viz-bar-row"><div class="ns-viz-bar-label">Menselijke testers</div><div class="ns-viz-bar-track"><div class="ns-viz-bar-fill" style="--w:14%">±14%</div></div></div>
+<div class="ns-viz-bar-row"><div class="ns-viz-bar-label">Automatische modus</div><div class="ns-viz-bar-track"><div class="ns-viz-bar-fill" style="--w:89%">89%</div></div></div>
+</div></div>
+<blockquote>Schrijf op wat het model niet kan weten, en dwing af wat het nooit mag doen.</blockquote>
+<h5>Gevolgen voor teams</h5>
+<p>Voor organisaties die agents breed inzetten, wordt het instructiebestand iets dat je periodiek moet opschonen, ook na een modelwissel. Wat vorig jaar hielp, kan nu in de weg zitten. Dat vraagt eigenaarschap: wie beslist wat erin blijft, en wie beheert de harde grenzen? In gereguleerde sectoren is dat tweede het belangrijkst, omdat een auditor meer heeft aan een afgedwongen regel en een testresultaat dan aan een dringende alinea. Een kort bestand is bovendien makkelijker te lezen voor collega's die niet met de agent zijn opgegroeid.</p>
+<h5>Waar de twijfel zit</h5>
+<p>Er is ruimte voor kritiek. Minder tekst is niet vanzelf beter: wie ijverig schrapt, kan ook een regel weggooien die om goede reden bestond, zoals een afspraak over gevoelige gegevens die nergens in de code staat. Verwijder daarom in stappen en kijk na elke ronde of het gedrag verslechtert. Ook het advies zelf is gebonden aan het model: wat voor het huidige Claude geldt, hoeft niet te kloppen voor een ander product of een volgende versie. Teams die meerdere agents naast elkaar gebruiken, zitten dan met een instructiebestand dat voor het ene model te luid en voor het andere te karig is. Dat pleit voor het tweede deel van de raad, dat wel overdraagbaar is. Een test die faalt, een verbod op een commando en een controle vóór samenvoegen werken ongeacht welk model de code schrijft. Zij zijn ook na een modelwissel nog geldig, en dat maakt ze de stevigste investering.</p>
+<h5>Conclusie</h5>
+<p>Het advies is goede engineering, en eigenlijk oud nieuws uit de veiligheidskunde: vertrouw niet op opletten als je iets kunt blokkeren. Voor wie een lang bestand vol uitroeptekens heeft opgebouwd, is de les ongemakkelijk. Dat werk was nuttig voor het vorige model. Nu loont het om te schrappen, mits de belangrijke grenzen eerst elders echt vastliggen.</p><div style="margin:1.4rem 0 .8rem;border-radius:8px;overflow:hidden;background:var(--bg2);border:1px solid var(--border)"><a href="https://www.youtube.com/watch?v=YDOkpTCO4iY" target="_blank" style="display:flex;align-items:center;gap:.8rem;padding:.7rem;text-decoration:none;color:inherit"><img src="https://img.youtube.com/vi/YDOkpTCO4iY/mqdefault.jpg" style="width:120px;height:68px;object-fit:cover;border-radius:4px;flex-shrink:0" onerror="this.parentElement.parentElement.style.display='none'"><div><div style="font-size:.65rem;color:var(--t3);margin-bottom:.25rem">&#9654; YouTube</div><div style="font-size:.85rem;font-weight:600;line-height:1.3">Nieuw advies van Anthropic voor Claude Code: minder regels in CLAUDE.md, meer harde grenzen 2026</div></div></a></div>

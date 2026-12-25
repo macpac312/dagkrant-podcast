@@ -1,0 +1,16 @@
+{
+  "title": "Claude Code maakt de mooiste dashboards, Codex is goedkoper en maakt minder rekenfouten",
+  "summary": "Van 250 dashboards die AI-agents bouwden, waren er 11 op alle punten in orde.\n\nDeepnote liet vijf AI-agents elk vijftig dashboards bouwen op dezelfde nagemaakte bedrijfsdata. Claude Code kreeg de hoogste score: 3,46 van de 5. Daarna volgden Snowflake Cortex Code (3,15), Codex (3,00), Gemini CLI (2,99) en Databricks Genie Code (2,58).\n\nCodex was met gemiddeld 0,35 dollar per dashboard het goedkoopst; Claude Code kostte 1,23 dollar. Codex maakte ook de minste ernstige datafouten: in 2 procent van ",
+  "sources": [
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTFBuQmxpMmtxMDc1NUNtN0FZbk9Lci14TDlrQXh1eXM0TFVmRThTMHNJUDN3Y1ZxeUIyZUljM00zSjNGaDJNT3ZyeTk4ZW5GZ2h1dDdycWYxVmV6bm5JSWpjdmJhOHpwd2Nydi00X19qd3Q?oc=5"
+  ],
+  "topic": "claude-desktop",
+  "kind": "claude-desktop",
+  "datum_iso": "2026-12-25",
+  "slug": "claude-code-maakt-de-mooiste-dashboards-codex-is-goedkoper-e",
+  "tts_slug": "claude-code-maakt-de-mooiste-dashboards-codex-is-goedkoper-e",
+  "archive_hits": 0,
+  "has_visuals": true,
+  "generated_at": "2026-12-25T12:34:39",
+  "size_kb": 8
+}

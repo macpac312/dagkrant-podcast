@@ -1,0 +1,16 @@
+{
+  "title": "Nieuw advies van Anthropic voor Claude Code: minder regels in CLAUDE.md, meer harde grenzen",
+  "summary": "Oude instructies kunnen nieuwere modellen juist in de weg zitten, staat in het bijgewerkte draaiboek.\n\nAnthropic heeft zijn draaiboek voor Claude Code herzien. Het advies: zet in CLAUDE.md alleen wat het model niet zelf uit de code kan halen, zoals afhankelijkheden van oude systemen en de exacte testcommando's. Waarschuwingen in hoofdletters en stappenplannen voor oudere modellen kunnen nieuwere modellen slechter laten werken.\n\nWat echt nooit mag gebeuren, hoort in harde instellingen: verboden c",
+  "sources": [
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcTJtd213cHhuNTJGRTYwV05JN0U4T0NHd093T2NjbXAxY3pqLXhZc3B5dTMzYVNoc0pLYldrcnNzZ2czdmtycVBKeUNhaV9ONTBKTEhlS1NHSTFySXFCZHE0Y0VTSTFycHNyYkxfajdYZ0d3TVUtMjBGdzk5SUVXaEw3SS1weTlpc3dsVQ?oc=5"
+  ],
+  "topic": "claude-desktop",
+  "kind": "claude-desktop",
+  "datum_iso": "2026-12-25",
+  "slug": "nieuw-advies-van-anthropic-voor-claude-code-minder-regels-in",
+  "tts_slug": "nieuw-advies-van-anthropic-voor-claude-code-minder-regels-in",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-25T12:34:39",
+  "size_kb": 9
+}

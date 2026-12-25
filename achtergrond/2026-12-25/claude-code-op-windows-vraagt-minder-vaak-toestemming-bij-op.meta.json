@@ -1,0 +1,16 @@
+{
+  "title": "Claude Code op Windows vraagt minder vaak toestemming bij opruimen",
+  "summary": "Versie 2.1.358 laat de automatische controle ook wiscommando's beoordelen waarvan het doel niet voluit is geschreven.\n\nAnthropic bracht op 24 december Claude Code 2.1.358 uit. De update verandert hoe de automatische modus op Windows omgaat met wiscommando's in Git Bash, een omgeving om Bash-opdrachten op Windows te draaien.\n\nHet gaat om opdrachten waarbij niet letterlijk staat wat er weg moet, zoals eerst naar een map gaan en daar alles wissen. Tot nu toe vroeg Claude Code dan meteen om toestemm",
+  "sources": [
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxONjJIWVpTdmszeHJlallwdmMzZXNUQ3dXcy1VSzFpSmJRWmZybTlsc3BpeS1CZ1JqS1NDNDNVSnBwWVV2eWRFenEwM0NDb21RNVJSazRSb3VVb1FudGt1QkxSQmVBY09ua3RISWRtc0JQU3pMSmlGSlZIcTJBNlZlM3ptYXM?oc=5"
+  ],
+  "topic": "claude-desktop",
+  "kind": "claude-desktop",
+  "datum_iso": "2026-12-25",
+  "slug": "claude-code-op-windows-vraagt-minder-vaak-toestemming-bij-op",
+  "tts_slug": "claude-code-op-windows-vraagt-minder-vaak-toestemming-bij-op",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-25T12:34:39",
+  "size_kb": 9
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Claude ontwerpt nu ook voorwerpen voor de 3D-printer",
+  "summary": "3D Builds maakt van een beschrijving, foto of schets een model dat je kunt aanpassen en printen.\n\nAnthropic opende op 21 december de bèta van Claude 3D Builds voor abonnees met Pro, Max of Ultra. Je beschrijft een voorwerp of stuurt een foto, schets of CAD-bestand mee, en Claude maakt er een bewerkbaar 3D-model van. Ervaring met CAD is niet nodig.\n\nAanpassen kan in het gesprek, door een plek op het model aan te wijzen of door exacte maten in te vullen. Het resultaat is te downloaden voor een 3D-",
+  "sources": [
+    "https://www.unite.ai/nl/anthropic-launches-claude-3d-builds-beta-for-physical-object-design/"
+  ],
+  "topic": "claude-desktop",
+  "kind": "claude-desktop",
+  "datum_iso": "2026-12-25",
+  "slug": "claude-ontwerpt-nu-ook-voorwerpen-voor-de-3d-printer",
+  "tts_slug": "claude-ontwerpt-nu-ook-voorwerpen-voor-de-3d-printer",
+  "archive_hits": 0,
+  "has_visuals": true,
+  "generated_at": "2026-12-25T12:34:39",
+  "size_kb": 10
+}
