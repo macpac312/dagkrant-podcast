@@ -1,0 +1,16 @@
+{
+  "title": "Nvidia geeft AI-agent vrij die 3D-scènes bouwt: 515 agents, 33 uur en 4.500 dollar voor één rallyfilm",
+  "summary": "De agent nano-code2video schrijft code waaruit in Blender een scène ontstaat die je achteraf kunt aanpassen. Een extra vaardigheid moet de kosten ongeveer halveren.\n\nEen team van Nvidia heeft nano-code2video als open source uitgebracht, een AI-agent die 3D-scènes maakt door code te schrijven. Het resultaat staat in het programma Blender en blijft daar bewerkbaar. Voor een demo met een rallyauto bouwden de agents de wagen tot en met het chassis, simuleerden ze het gedrag van de banden en lieten z",
+  "sources": [
+    "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/"
+  ],
+  "topic": "aitech",
+  "kind": "aitech",
+  "datum_iso": "2026-12-25",
+  "slug": "nvidia-geeft-ai-agent-vrij-die-3d-scènes-bouwt-515-agents-33",
+  "tts_slug": "nvidia-geeft-ai-agent-vrij-die-3d-scènes-bouwt-515-agents-33",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-25T19:33:41",
+  "size_kb": 12
+}
