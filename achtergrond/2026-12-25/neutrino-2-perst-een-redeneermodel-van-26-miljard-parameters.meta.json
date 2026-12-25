@@ -1,0 +1,16 @@
+{
+  "title": "Neutrino-2 perst een redeneermodel van 26 miljard parameters in 4,8 GB",
+  "summary": "Het draait volgens de makers op een MacBook Air zonder ventilator, met bijna geen verlies aan kwaliteit.\n\nFermion Research heeft Neutrino-2 uitgebracht, een redeneermodel van 26,4 miljard parameters dat maar 4,8 GB inneemt. Dat is elf keer kleiner dan de oorspronkelijke gewichten. Het bouwt voort op Inkling-2-Mini van Thinking Machines Lab.\n\nVolgens de makers houdt het 98,8 procent van de nauwkeurigheid over op negen tests. Op een MacBook Air met M5-chip en 16 GB geheugen haalt het tot 102 token",
+  "sources": [
+    "https://www.fermionresearch.com/research/neutrino-2/"
+  ],
+  "topic": "aitech",
+  "kind": "aitech",
+  "datum_iso": "2026-12-25",
+  "slug": "neutrino-2-perst-een-redeneermodel-van-26-miljard-parameters",
+  "tts_slug": "neutrino-2-perst-een-redeneermodel-van-26-miljard-parameters",
+  "archive_hits": 0,
+  "has_visuals": true,
+  "generated_at": "2026-12-25T05:28:13",
+  "size_kb": 10
+}

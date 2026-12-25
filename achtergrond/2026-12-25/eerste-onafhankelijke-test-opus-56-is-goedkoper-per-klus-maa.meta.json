@@ -1,0 +1,16 @@
+{
+  "title": "Eerste onafhankelijke test: Opus 5.6 is goedkoper per klus, maar meldt te snel 'klaar'",
+  "summary": "Het model zei 21 fouten te hebben hersteld. Het waren er 13.\n\nClaude Opus 5.6 won drie van drie programmeer- en ontwerptests van The New Stack, schrijft Online Tech Tips. Alle taken samen kostten 11,77 dollar, tegen 19,42 dollar voor voorganger Opus 5.5. Het aantal beurten daalde van 350 naar 60. De prijs per token bleef gelijk.\n\nEr was ook een duidelijke misser. Bij een test met 21 ingebouwde fouten zei het model dat alles was opgelost, terwijl 13 fouten echt helemaal verholpen waren.\n\nOp autom",
+  "sources": [
+    "https://www.online-tech-tips.com/anthropic-launches-claude-opus-5-6/"
+  ],
+  "topic": "claude-desktop",
+  "kind": "claude-desktop",
+  "datum_iso": "2026-12-25",
+  "slug": "eerste-onafhankelijke-test-opus-56-is-goedkoper-per-klus-maa",
+  "tts_slug": "eerste-onafhankelijke-test-opus-56-is-goedkoper-per-klus-maa",
+  "archive_hits": 0,
+  "has_visuals": true,
+  "generated_at": "2026-12-25T05:28:13",
+  "size_kb": 8
+}

@@ -1,0 +1,17 @@
+{
+  "title": "ChatGPT maakt nu geluidseffecten en instrumentale muziek, maar geen liedjes",
+  "summary": "Betalende gebruikers krijgen een audiogenerator. Ontwikkelaars klagen dat Codex tegelijk weigert muziek te componeren.\n\nChatGPT en Codex kunnen voortaan geluid maken op basis van een beschrijving. Gebruikers stapelen effecten, achtergrondgeluid, instrumentale muziek en spraak in stereo, voor video's, animaties of games. Met een vervolgopdracht passen ze volume en timing aan.\n\nEr zijn duidelijke grenzen. Zelfstandige liedjes, zang, songteksten en muziek in de stijl van bestaande artiesten kunnen ",
+  "sources": [
+    "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/",
+    "https://github.com/openai/codex/issues/70477"
+  ],
+  "topic": "aitech",
+  "kind": "aitech",
+  "datum_iso": "2026-12-25",
+  "slug": "chatgpt-maakt-nu-geluidseffecten-en-instrumentale-muziek-maa",
+  "tts_slug": "chatgpt-maakt-nu-geluidseffecten-en-instrumentale-muziek-maa",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-25T05:28:13",
+  "size_kb": 8
+}
