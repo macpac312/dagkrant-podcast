@@ -32,11 +32,15 @@ De twee ontwikkelingen raken elkaar. Hogere rente en het einde van de aftrek wer
 
 Betekenis voor Rabobank en de A-IRB-hypotheekmodellen
 
-Rabobank had op 30 juni 2026 44,1 procent aflossingsvrij, tegen 46,8 procent eind 2025 (
+Bij Rabobank krimpt de groep die dit raakt: het aandeel aflossingsvrij ging van 50,7 procent eind 2023 naar 49,2, 46,8 en 44,1 procent medio 2026 (
+
+jaarverslag 2024
+
+; 
 
 tussentijds verslag, H1 2026
 
-). Landelijk was het bijna 40 procent van de schuld, Q3 2025 (
+). Toch is het nog altijd ruim vier op de tien euro. Landelijk was het bijna 40 procent van de schuld, Q3 2025 (
 
 DNB, 2025
 
@@ -46,97 +50,183 @@ DNB OFS, najaar 2026
 
 ). Een Rabobank-specifieke uitsplitsing is daarin niet te vinden.
 
-Aflossingsvrij, rente en kredietkwaliteit
+De rente werkt niet meer mee. Nieuwe contracten werden goedkoper, van 4,13 procent eind 2023 naar 3,52 procent eind 2025, maar in oktober 2026 was dat weer 3,99 procent. Een wegvallende aftrek treft huishoudens dus op een moment waarop herfinancieren opnieuw duurder wordt. In de betaalcijfers is daar nog niets van te zien: bij Rabobank daalden de achterstanden van meer dan negentig dagen van 0,17 procent eind 2023 naar 0,10 procent eind 2025, en medio 2026 stonden ze op 0,11 procent.
 
-Wie
+Aflossingsvrij, rente en kredietkwaliteit sinds 2023
 
-Maatstaf
+2023
 
-Stand
+2024
 
-Periode
+2025
+
+nu
+
+sinds 2023
 
 Rabobank
 
-Aandeel aflossingsvrij in hypotheekportefeuille
+ · Aandeel aflossingsvrij in hypotheekportefeuille
+
+1
+
+ 
+
+30 juni 2026 · 
+
+bron ↗
+
+50,7%
+
+49,2%
+
+46,8%
 
 44,1%
 
-was 46,8% (31 december 2025)
-
-30 juni 2026
-
-bron ↗
+−6,6 pp
 
 Nederland
 
-Aandeel aflossingsvrij in hypotheekschuld
+ · Aandeel aflossingsvrij in hypotheekschuld 
+
+Q3 2025 · 
+
+bron ↗
 
 bijna 40%
 
-Q3 2025
+Nederland
+
+ · Gemiddelde hypotheekrente nieuwe contracten 
+
+oktober 2026 · 
 
 bron ↗
 
-Nederland
+4,13%
 
-Gemiddelde hypotheekrente nieuwe contracten
+3,65%
+
+3,52%
 
 3,99%
 
-was 3,90% (september 2026)
-
-oktober 2026
-
-bron ↗
+−0,14 pp
 
 eurogebied
 
-Rente nieuwe woninghypotheken (cost of borrowing)
+ · Rente nieuwe woninghypotheken (cost of borrowing) 
+
+okt 2026 · 
+
+bron ↗
+
+3,98%
+
+3,39%
+
+3,32%
 
 3,71%
 
-was 3,62% (sep 2026)
-
-okt 2026
-
-bron ↗
+−0,27 pp
 
 Rabobank
 
-NPL-ratio hypotheken
+ · Achterstanden hypotheken >90 dagen 
+
+30 juni 2026 · 
+
+bron ↗
+
+0,17%
+
+0,12%
+
+0,10%
+
+0,11%
+
+−0,06 pp
+
+Rabobank
+
+ · NPL-ratio hypotheken
+
+2
+
+ 
+
+30 juni 2026 · 
+
+bron ↗
+
+0,53%
+
+0,84%
+
+0,47%
 
 0,46%
 
-was 0,47% (31 december 2025)
+−0,07 pp
 
-30 juni 2026
+Nederland
+
+ · NPL-ratio leningen gedekt door woningen 
+
+Q3 2026 · 
 
 bron ↗
+
+0,83%
+
+1,00%
+
+0,86%
+
+0,91%
+
++0,08 pp
 
 EU
 
-NPL-ratio leningen gedekt door woningen
+ · NPL-ratio leningen gedekt door woningen 
 
-1,23%
-
-was 1,23% (Q2 2026)
-
-Q3 2026
+Q3 2026 · 
 
 bron ↗
 
-Openbare cijfers. Peildata en definities kunnen per bron verschillen; houd de muis op “bron” voor rapport en tabel.
+1,48%
 
-Voor de modellen loopt de lijn via PD: het einde van de aftrek is een voorspelbare inkomensschok die niet in historische wanbetalingen hoeft te zitten. Of die in de drivers zit, bijvoorbeeld via een geactualiseerde nettolast, is de vraag. Door de lage PD-niveaus kan de kalibratie op het langjarig gemiddelde een instroom later missen. In IFRS 9 houdt Rabobank 85 miljoen euro management adjustment aan, vooral voor aflossingsvrij (30 juni 2026). LGD verandert niet door het fiscale effect zelf, maar de LTV daalt bij aflossingsvrij alleen via de prijs.
+1,45%
+
+1,27%
+
+1,23%
+
+−0,25 pp
+
+Openbare cijfers; de jaren zijn standen per jaareinde, tenzij anders vermeld; pp = procentpunt. Peildata en definities kunnen per bron verschillen; houd de muis op “bron” voor rapport en tabel.
+
+1
+
+ Rabobank ging in 2024 over van de AFM- op de ECB-definitie; 50,7% is het vergelijkingscijfer uit het jaarverslag 2024. In 2025 noemt de bank 47% volgens de ECB en 46,8% volgens de eigen telling.
+
+2
+
+ Rabobank: eind 2024 was tijdelijk hoger door strengere toezichteisen voor aflossingsvrije hypotheken; na herbeoordeling ging een deel terug.
+
+Voor de modellen loopt de lijn via PD: het einde van de aftrek is een voorspelbare inkomensschok die niet in historische wanbetalingen hoeft te zitten. Of die in de drivers zit, bijvoorbeeld via een geactualiseerde nettolast, is de vraag. De dalende achterstanden sinds 2023 zijn daarom geen geruststelling: ze meten een periode waarin deze schok nog nauwelijks voorkwam. Door de lage PD-niveaus kan de kalibratie op het langjarig gemiddelde een instroom later missen. In IFRS 9 houdt Rabobank 85 miljoen euro management adjustment aan, vooral voor aflossingsvrij (30 juni 2026). LGD verandert niet door het fiscale effect zelf, maar de LTV daalt bij aflossingsvrij alleen via de prijs.
 
 Na te gaan: per klant de vervaldatum van de aftrek en hoe volledig die data is; een scenario met gelijktijdig hogere rente en wegvallende aftrek, ook voor de stresstest; monitoring van achterstanden in cohorten rond het einde van de aftrek; en of de nieuwe modellen (goedgekeurd in december 2025, livegang gepland in Q1 2026, latere bevestiging niet gevonden) dit meenemen.
 
-Vergelijking met Europa vraagt voorzichtigheid: de NPL-ratio van woningleningen was in de EU 1,23 procent in Q3 2026 (
+Vergelijking met Europa vraagt voorzichtigheid. De NPL-ratio van woningleningen daalde in de EU van 1,48 procent eind 2023 naar 1,23 procent in Q3 2026 (
 
 EBA, Q3 2026
 
-), Rabobank zat op 0,46 procent per 30 juni 2026. Dat verschil zegt niets over de blootstelling aan de einddatum van de aftrek, een typisch Nederlands kenmerk.
+); Nederland ging juist iets omhoog, van 0,83 naar 0,91 procent. Rabobank piekte eind 2024 op 0,84 procent, volgens de bank door strengere eisen voor aflossingsvrij, en staat nu op 0,46 procent. De voorsprong op Europa is voor Nederland als geheel sinds 2023 gehalveerd, van 0,65 naar 0,32 procentpunt; bij Rabobank kromp die minder, van 0,95 naar 0,77 procentpunt. Dat verschil zegt niets over de blootstelling aan de einddatum van de aftrek, een typisch Nederlands kenmerk.
 
 Conclusie
 

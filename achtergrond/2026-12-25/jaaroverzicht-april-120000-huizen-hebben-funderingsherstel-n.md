@@ -36,109 +36,211 @@ Voor Rabobank, met een Nederlandse portefeuille van 209,7 miljard euro (30 juni 
 
 tussentijds verslag
 
-), is funderingsschade een onderpandrisico dat niet uit landelijke indices blijkt. Een openbare uitsplitsing naar funderingsrisico per bank is niet in de beschikbare cijfers. De gemiddelde LTV is laag, maar het probleem zit in specifieke panden, niet in het gemiddelde. De volgende tabel plaatst de buffer in context.
+), is funderingsschade een onderpandrisico dat niet uit landelijke indices blijkt. Een openbare uitsplitsing naar funderingsrisico per bank is niet in de beschikbare cijfers. De gemiddelde LTV is laag, maar het probleem zit in specifieke panden, niet in het gemiddelde. De volgende tabel laat zien hoe de buffer zich ontwikkelde.
 
-Onderpandpositie en risicogewicht
+Die buffer groeide vooral in 2024: de gemiddelde LTV bij Rabobank ging van 52,9 naar 48,3 procent, in een jaar waarin huizen 11 procent duurder werden. Daarna stopte het. De prijzen stegen verder, maar de LTV bleef eerst staan (48,1 procent eind 2025) en liep op naar 48,7 procent medio 2026. Bij ABN AMRO en ASN is hetzelfde te zien. De waardestijging die funderingsschade op papier afdekte, levert dus geen extra ruimte meer op. En ook de prijsindex zelf, 21 procent hoger dan eind 2023, zegt niets over het pand met de slechte palen.
 
-Wie
+Onderpand, LGD en huizenprijzen sinds 2023
 
-Maatstaf
+2023
 
-Stand
+2024
 
-Periode
+2025
+
+nu
+
+sinds 2023
 
 Rabobank
 
-Gewogen gemiddelde geindexeerde LTV hypotheken
+ · Gewogen gemiddelde geindexeerde LTV hypotheken 
+
+30 juni 2026 · 
+
+bron ↗
+
+52,9%
+
+48,3%
+
+48,1%
 
 48,7%
 
-was 48,1% (31 december 2025)
-
-30 juni 2026
-
-bron ↗
+−4,2 pp
 
 ABN AMRO
 
-Gemiddelde Loan-to-Market-Value hypotheken
+ · Gemiddelde Loan-to-Market-Value hypotheken 
+
+30 september 2026 · 
+
+bron ↗
+
+58%
+
+54%
+
+54%
 
 55%
 
-was 54% (30 juni 2026)
-
-30 september 2026
-
-bron ↗
+−3 pp
 
 ASN Bank
 
-Gewogen gemiddelde geïndexeerde LtV
+ · Gewogen gemiddelde geïndexeerde LtV 
+
+30 juni 2026 · 
+
+bron ↗
+
+54%
+
+50%
+
+51%
 
 53%
 
-was 51% (31 december 2025)
-
-30 juni 2026
-
-bron ↗
+−1 pp
 
 Nederland
 
-Gemiddelde LTV alle uitstaande hypotheken
+ · Prijsindex bestaande koopwoningen (2020=100) 
 
-net boven 50%
-
-stand bij publicatie (2025)
+november 2026 · 
 
 bron ↗
+
+129,0 index
+
+143,1 index
+
+151,4 index
+
+156,3 index
+
++21%
 
 Rabobank
 
-A-IRB woninghypotheken gemiddelde LGD
+ · A-IRB woninghypotheken gemiddelde LGD
+
+1
+
+ 
+
+30 juni 2026 · 
+
+bron ↗
+
+9,60%
+
+9,55%
+
+7,73%
 
 7,13%
 
-eind 2023: 9,60%
-
-eind 2024: 9,55%
-
-eind 2025: 7,73%
-
-30 juni 2026
-
-bron ↗
+−2,47 pp
 
 Nederland
 
-IRB-LGD woninghypotheken NL-tegenpartijen
+ · IRB-LGD woninghypotheken NL-tegenpartijen
+
+2
+
+ 
+
+Q3 2026 · 
+
+bron ↗
+
+14,09%
+
+14,44%
+
+14,21%
 
 12,71%
 
-was 12,81% (Q2 2026)
+−1,38 pp
 
-Q3 2026
+ABN AMRO
 
-bron ↗
+ · A-IRB woninghypotheken gemiddelde LGD
 
-EU
+3
 
-Mediane A-IRB LGD hypotheken (niet-mkb), benchmarking
+ 
 
-16,97%
-
-dec 2024
+30 juni 2026 · 
 
 bron ↗
 
-Openbare cijfers. Peildata en definities kunnen per bron verschillen; houd de muis op “bron” voor rapport en tabel.
+12,7%
 
-Via LGD loopt de lijn het directst: indexatie met een regionale prijsindex mist pandspecifieke waardevermindering, en downturnschattingen op huizenprijzen vangen dit niet. Rabobank noemt LTV als LGD-driver met een downturn op huizenprijzen. CRR3 staat modellen voor hermonitoring toe mits locatiespecifiek, gebacktest en onafhankelijk gevalideerd; herwaardering kan ook worden getriggerd door ESG-beperkingen, al is niet vanzelfsprekend dat funderingsschade daaronder valt. PD kan stijgen wanneer herstelkosten de betaalcapaciteit aantasten, zeker voor wie niet verantwoord kan lenen. Rabobank houdt 74 miljoen euro klimaat- en milieu-adjustment aan, hele groep inclusief zakelijk (30 juni 2026). Ook de LGD-ondergrens van 5 procent blijft gelden.
+12,4%
+
+13,5%
+
+9,2%
+
+−3,5 pp
+
+Rabobank
+
+ · A-IRB woninghypotheken risicogewicht (RWEA density)
+
+1
+
+ 
+
+30 juni 2026 · 
+
+bron ↗
+
+11,05%
+
+10,18%
+
+6,54%
+
+6,21%
+
+−4,84 pp
+
+Nederland
+
+ · Gemiddelde LTV alle uitstaande hypotheken 
+
+stand bij publicatie (2025) · 
+
+bron ↗
+
+net boven 50%
+
+Openbare cijfers; de jaren zijn standen per jaareinde, tenzij anders vermeld; pp = procentpunt. Peildata en definities kunnen per bron verschillen; houd de muis op “bron” voor rapport en tabel.
+
+1
+
+ Rabobank: eind 2023 en 2024 inclusief kleine zakelijke klanten, vanaf 2025 volgens CRR3 zonder mkb.
+
+2
+
+ EBA, Nederland: eind 2023 en 2024 zijn woningen en ander vastgoed samen, vanaf 2025 alleen woningen.
+
+3
+
+ ABN AMRO: eind 2025 en later volgens CRR3 (woningzekerheid); eind 2023 en 2024 volgens de oude CR6-indeling.
+
+Via LGD loopt de lijn het directst: indexatie met een regionale prijsindex mist pandspecifieke waardevermindering, en downturnschattingen op huizenprijzen vangen dit niet. Rabobank noemt LTV als LGD-driver met een downturn op huizenprijzen. CRR3 staat modellen voor hermonitoring toe mits locatiespecifiek, gebacktest en onafhankelijk gevalideerd; herwaardering kan ook worden getriggerd door ESG-beperkingen, al is niet vanzelfsprekend dat funderingsschade daaronder valt. PD kan stijgen wanneer herstelkosten de betaalcapaciteit aantasten, zeker voor wie niet verantwoord kan lenen. Rabobank houdt 74 miljoen euro klimaat- en milieu-adjustment aan, hele groep inclusief zakelijk (30 juni 2026). Ook de LGD-ondergrens van 5 procent blijft gelden. Opvallend is dat de gemiddelde LGD van Rabobank in 2025 daalde van 9,55 naar 7,73 procent, terwijl de LTV toen nauwelijks bewoog. Die daling komt dus waarschijnlijk niet uit beter onderpand, maar uit de overgang naar CRR3 en de andere afbakening; dat is een gevolgtrekking, Rabobank geeft zelf geen verklaring.
 
 Na te gaan: welke panden een funderingsrisico-indicator hebben en hoe volledig die is; een gevoeligheid waarbij herstelkosten van de waarde worden afgetrokken; of verkopen met schade in de LGD-data herkenbaar zijn; en of onderpandmodellen dit voor validatie documenteren.
 
-Ten opzichte van Europa is de Nederlandse uitgangspositie in LGD laag, wat de buffer vergroot maar ook het gewicht van een ontbrekende driver. Vraag is vooral of concentraties in gebieden met funderingsrisico in de representativiteitsanalyse zichtbaar zijn.
+Ook voor Nederland als geheel daalde de LGD, van 14,09 procent eind 2023 naar 12,71 procent in Q3 2026, al gelden de eerste jaren voor al het vastgoed. Hoe lager de LGD, hoe zwaarder een ontbrekende driver weegt. Vraag is vooral of concentraties in gebieden met funderingsrisico in de representativiteitsanalyse zichtbaar zijn.
 
 Conclusie
 
