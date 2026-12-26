@@ -19,6 +19,8 @@
 @media(prefers-color-scheme:dark){[data-theme="auto"]{--bg:#121212;--bg2:#1e1e1e;--card:#252525;--border:#333333;--t1:#e8e8e8;--t2:#a0a0a0;--t3:#707070;--t4:#505050;--accent:#60a5fa;--masthead-bg:#1a1a1a;--masthead-border:#333333;--masthead-shadow:rgba(0,0,0,.4);--ai-hero-from:#1a1a2e;--ai-hero-to:#2d2d44;--weather-from:#1a3a4a;--weather-to:#1a4a5a;--traffic-from:#4a2a1a;--traffic-to:#5a3a2a;--tag-analysis-bg:#a0a0a0;--invert:1}}
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--t1);line-height:1.7}
+/* links zonder eigen kleur: anders kiest de browser donkerblauw, onleesbaar in donker */
+:where(a[href]){color:var(--accent)}
 
 /* ─── Masthead ─── */
 .masthead{background:var(--masthead-bg);border-bottom:3px solid var(--masthead-border);padding:1rem 2rem;text-align:center;position:sticky;top:0;z-index:100;box-shadow:0 2px 8px var(--masthead-shadow);transition:background .3s,border-color .3s}
