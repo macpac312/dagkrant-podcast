@@ -1,0 +1,16 @@
+{
+  "title": "Nieuwe taalmodellen herschrijven AI-tekst zodat detectors erin trappen",
+  "summary": "Eén van de makers verkoopt ook de detector die ze moet betrappen.\n\nSlashy Labs en EcoGPT hebben modellen uitgebracht die AI-teksten menselijk laten klinken. In een test van Slashy zelf zag detector Pangram 27 van de 30 herschreven teksten aan voor mensenwerk. Een concurrent probeerde vijf openbare voorbeelden opnieuw; maar één kwam langs beide detectors.\n\nEcoGPT speelt aan twee kanten. Naast EcoHuman-1, dat teksten vermomt, bracht het EcoSlop-9B uit, dat vermomde teksten moet herkennen.",
+  "sources": [
+    "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/"
+  ],
+  "topic": "aitech",
+  "kind": "aitech",
+  "datum_iso": "2026-12-26",
+  "slug": "nieuwe-taalmodellen-herschrijven-ai-tekst-zodat-detectors-er",
+  "tts_slug": "nieuwe-taalmodellen-herschrijven-ai-tekst-zodat-detectors-er",
+  "archive_hits": 0,
+  "has_visuals": true,
+  "generated_at": "2026-12-26T05:30:43",
+  "size_kb": 14
+}

@@ -1,0 +1,43 @@
+<div style="margin:-1.5rem -2rem 1.5rem;overflow:hidden;max-height:220px;position:relative"><img src="https://the-decoder.com/wp-content/uploads/2026/12/doom_comparison_image_skydive.png" alt="" loading="lazy" style="width:100%;object-fit:cover;display:block" onerror="this.parentElement.style.display='none'"><div style="position:absolute;bottom:.4rem;right:.6rem;font-size:.55rem;background:rgba(0,0,0,.6);color:#fff;padding:2px 8px;border-radius:3px">© the-decoder.com</div></div><ul class="bg-bullets">
+<li>Carnegie Mellon geeft FlashCUA vrij, open software voor computerbediening.</li>
+<li>Qwen4-35B reageert in ongeveer 100 milliseconden per stap.</li>
+<li>Het haalt 75,8 procent van de taken, Skydive 87,6 procent.</li>
+<li>De makers raden productiegebruik nog af.</li>
+</ul>
+<div class="ns-viz"><div class="ns-viz-title">📊 Score op OSWorld-50</div>
+<div class="ns-viz-bars">
+  <div class="ns-viz-bar-row"><div class="ns-viz-bar-label">Skydive (OpenAI)</div><div class="ns-viz-bar-track"><div class="ns-viz-bar-fill" style="--w:87.6%">87,6%</div></div></div>
+  <div class="ns-viz-bar-row"><div class="ns-viz-bar-label">Qwen4-35B + FlashCUA</div><div class="ns-viz-bar-track"><div class="ns-viz-bar-fill" style="--w:75.8%">75,8%</div></div></div>
+</div></div>
+<h5>Snelheid als verkoopargument</h5>
+<p>Onderzoekers van Carnegie Mellon University hebben FlashCUA vrijgegeven, een systeem waarmee gangbare open beeld-taalmodellen een computer in real time bedienen, zonder speciale training. Het model Qwen4-35B-A3B antwoordt in ongeveer 100 milliseconden per stap op één Nvidia B300-chip. Volgens de makers is dat ruwweg twee keer zo snel als Skydive, de nieuwe computeragent van OpenAI. De prijs is precisie: op de test OSWorld-50 haalt de combinatie 75,8 procent, tegenover 87,6 procent voor Skydive in de standaardstand. Deepseek-V4.1-Flash evenaart de score van Skydive, maar heeft vier van die chips nodig. De code staat op GitHub onder de Apache 2.0-licentie.</p>
+<div class="ns-viz ns-viz-mech" data-autoplay="0">
+<div class="ns-viz-title">🔬 Waar de snelheid vandaan komt</div>
+<div class="ns-viz-mech-subtitle">Van schermbeeld naar actie, zonder wachten</div>
+<div class="ns-viz-mech-pills">
+  <button class="ns-viz-mech-pill active" data-fase="0"><span class="num">1</span><span class="label">Alleen verschil</span></button>
+  <button class="ns-viz-mech-pill" data-fase="1"><span class="num">2</span><span class="label">Korte taal</span></button>
+  <button class="ns-viz-mech-pill" data-fase="2"><span class="num">3</span><span class="label">Vooruit kijken</span></button>
+</div>
+<div class="ns-viz-mech-stages">
+  <div class="ns-viz-mech-fase active" data-fase="0"><div class="ns-viz-mech-illu"><svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg"><rect x="60" y="35" width="200" height="125" rx="8" fill="#a78bfa" opacity=".2" stroke="#7c3aed" stroke-width="2"/><rect x="170" y="90" width="70" height="40" fill="#7c3aed"/><text x="160" y="185" text-anchor="middle" font-size="12" fill="#7c3aed">alleen het veranderde vlak</text></svg></div>
+  <div class="ns-viz-mech-info"><h6>Alleen verschil</h6><p class="korte">Alleen het veranderde deel van het scherm gaat mee.</p><p class="uitleg">In plaats van elke keer de hele schermafdruk stuurt FlashCUA alleen wat gewijzigd is. Dat scheelt verwerkingstijd per stap.</p></div></div>
+  <div class="ns-viz-mech-fase" data-fase="1"><div class="ns-viz-mech-illu"><svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg"><rect x="30" y="40" width="260" height="30" rx="6" fill="#a78bfa" opacity=".4"/><rect x="30" y="80" width="230" height="30" rx="6" fill="#a78bfa" opacity=".4"/><rect x="30" y="135" width="80" height="30" rx="6" fill="#7c3aed"/><text x="70" y="155" text-anchor="middle" font-size="12" fill="#fff">klik 4,2</text></svg></div>
+  <div class="ns-viz-mech-info"><h6>Korte taal</h6><p class="korte">Lange opdrachten worden compacte commando's.</p><p class="uitleg">Uitgebreide XML- of JSON-berichten maken plaats voor een kort formaat, zodat het model minder hoeft te schrijven.</p></div></div>
+  <div class="ns-viz-mech-fase" data-fase="2"><div class="ns-viz-mech-illu"><svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg"><rect x="30" y="50" width="120" height="30" rx="6" fill="#7c3aed"/><text x="90" y="70" text-anchor="middle" font-size="12" fill="#fff">chip rekent</text><rect x="90" y="105" width="140" height="30" rx="6" fill="#a78bfa"/><text x="160" y="125" text-anchor="middle" font-size="12" fill="#fff">volgend beeld</text><text x="160" y="175" text-anchor="middle" font-size="12" fill="#7c3aed">tegelijk in plaats van na elkaar</text></svg></div>
+  <div class="ns-viz-mech-info"><h6>Vooruit kijken</h6><p class="korte">Het volgende beeld wordt al opgehaald.</p><p class="uitleg">Terwijl de chip nog aan de vorige stap rekent, legt het systeem alvast het volgende scherm vast en uploadt het.</p></div></div>
+</div>
+<div class="ns-viz-mech-controls"><button class="ns-viz-mech-prev" title="Vorige fase">◀</button><button class="ns-viz-mech-play" title="Auto-play"><span class="play-icon">▶</span></button><button class="ns-viz-mech-next" title="Volgende fase">▶</button><span class="ns-viz-mech-progress">1/3</span></div>
+</div>
+<h5>Sneller dan het besturingssysteem</h5>
+<p>Opvallend is welk probleem de snelheid oplevert. De modellen zijn niet gewend aan dit tempo. Ze zien vertragingen van het besturingssysteem aan voor fouten, herhalen opdrachten of typen te vroeg. Instructies vooraf kunnen niet elke uitzondering afdekken, en modellen schrijven vaak lange denkketens in plaats van direct te handelen. Daarom raden de onderzoekers productiegebruik zonder verdere gespecialiseerde training af. Daarbij komt de rekening: het systeem is, in hun woorden, duur om te draaien. Een open model op een dure datacenterchip is dus vooralsnog iets voor onderzoekers en bedrijven met eigen hardware, niet voor de gewone laptop.</p>
+<blockquote>"Is expensive to run, obviously." (The Decoder over het systeem)</blockquote>
+<div class="ns-viz"><div class="ns-viz-title">⚖ Open of gesloten</div>
+<div class="ns-viz-compare">
+  <div class="ns-viz-compare-col"><h6>FlashCUA met Qwen4-35B</h6><ul><li>Open code, Apache 2.0</li><li>Ongeveer 100 ms per stap</li><li>75,8 procent op de test</li></ul></div>
+  <div class="ns-viz-compare-col"><h6>Skydive</h6><ul><li>Product van OpenAI</li><li>Ongeveer half zo snel, volgens makers</li><li>87,6 procent op de test</li></ul></div>
+</div></div>
+<h5>Waarom dit toch telt</h5>
+<p>Computergebruik geldt als de stap van een chatbot naar een assistent die zelf klikt en typt. Tot nu toe is wachten een van de ergernissen. Als open software de reactietijd halveert, wordt het aantrekkelijker om het zelf te hosten, met meer controle over gegevens. Maar de afstand van bijna twaalf procentpunten betekent dat er vaker iets misgaat. In dezelfde krant laat een DeepMind-test zien dat agents ook bij gewone kantoorklussen nog vaak struikelen.</p>
+<h5>Conclusie</h5>
+<p>FlashCUA bewijst dat slim ontwerp veel snelheid kan winnen zonder nieuw model. Betrouwbaarheid win je daarmee niet. Voorlopig is dit een interessant bouwblok, geen kant-en-klare werknemer: een snelle klik op de verkeerde knop is nog altijd een fout.</p><div style="margin:1.4rem 0 .8rem;border-radius:8px;overflow:hidden;background:var(--bg2);border:1px solid var(--border)"><a href="https://www.youtube.com/watch?v=Asf38cZh2XM" target="_blank" style="display:flex;align-items:center;gap:.8rem;padding:.7rem;text-decoration:none;color:inherit"><img src="https://img.youtube.com/vi/Asf38cZh2XM/mqdefault.jpg" style="width:120px;height:68px;object-fit:cover;border-radius:4px;flex-shrink:0" onerror="this.parentElement.parentElement.style.display='none'"><div><div style="font-size:.65rem;color:var(--t3);margin-bottom:.25rem">&#9654; YouTube</div><div style="font-size:.85rem;font-weight:600;line-height:1.3">FlashCUA laat een open AI-model een computer bedienen, twee keer zo snel als OpenAI 2026</div></div></a></div><div class="bg-footer" style="margin-top:1.5rem;padding-top:.8rem;border-top:1px solid var(--border)"><strong>Bronnen:</strong> <a href="https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/" target="_blank" style="color:var(--accent)">the-decoder.com ↗</a></div>

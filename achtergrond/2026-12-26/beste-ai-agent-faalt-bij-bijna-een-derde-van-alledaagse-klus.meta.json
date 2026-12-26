@@ -1,0 +1,17 @@
+{
+  "title": "Beste AI-agent faalt bij bijna een derde van alledaagse klusjes",
+  "summary": "Nieuwe test van Google DeepMind: agents vragen te weinig door als er informatie ontbreekt.\n\nAI-agents maken nog veel fouten bij gewoon kantoorwerk. Google DeepMind liet twaalf modellen werken in nagemaakte versies van Gmail, Slack en 33 andere diensten. GPT-6 Astra was het beste, met ongeveer 70 procent goed. Bij bijna 30 procent van de pogingen ging het mis omdat de agent niet vroeg naar ontbrekende informatie.\n\nEen voorbeeld: verzet een etentje, zonder dat de nieuwe tijd ergens staat. De agent",
+  "sources": [
+    "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+    "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/"
+  ],
+  "topic": "aitech",
+  "kind": "aitech",
+  "datum_iso": "2026-12-26",
+  "slug": "beste-ai-agent-faalt-bij-bijna-een-derde-van-alledaagse-klus",
+  "tts_slug": "beste-ai-agent-faalt-bij-bijna-een-derde-van-alledaagse-klus",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-26T05:30:43",
+  "size_kb": 9
+}

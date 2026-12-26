@@ -1,0 +1,16 @@
+{
+  "title": "FlashCUA laat een open AI-model een computer bedienen, twee keer zo snel als OpenAI",
+  "summary": "Het haalt 76 procent van de taken, tegenover 88 procent voor Skydive. De makers raden dagelijks gebruik nog af.\n\nOnderzoekers van Carnegie Mellon hebben FlashCUA vrijgegeven, gratis software waarmee open modellen een computer bedienen. Het model Qwen4-35B reageert in ongeveer 100 milliseconden per stap op één Nvidia-chip. Dat is volgens de makers twee keer zo snel als Skydive van OpenAI.\n\nDe snelheid komt van slimmigheden: korte opdrachten, alleen het veranderde deel van het scherm versturen, en",
+  "sources": [
+    "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/"
+  ],
+  "topic": "aitech",
+  "kind": "aitech",
+  "datum_iso": "2026-12-26",
+  "slug": "flashcua-laat-een-open-ai-model-een-computer-bedienen-twee-k",
+  "tts_slug": "flashcua-laat-een-open-ai-model-een-computer-bedienen-twee-k",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-26T05:30:43",
+  "size_kb": 8
+}

@@ -1,0 +1,20 @@
+{
+  "title": "Musk: groot Grok-model van 3,6 biljoen parameters is in twintig dagen getraind",
+  "summary": "Er zijn 220.000 Nvidia-chips voor nodig. Onafhankelijke cijfers over Grok 4.8 ontbreken nog.\n\nDe training van een Grok-model met 3,6 biljoen parameters duurt nog maar ongeveer twintig dagen, schrijft Elon Musk op X. Daarvoor gebruikt SpaceX, waar xAI sinds februari bij hoort, 220.000 GB300-chips van Nvidia. Eigen software zou veel efficiënter zijn dan het oude systeem, dat volgens hem niet verder kwam dan zo'n 45.000 chips.\n\nGrok 4.8, met 1,8 biljoen parameters, zit in de laatste trainingsfase. ",
+  "sources": [
+    "https://hashout.jp/ai/16911/",
+    "https://news.cnyes.com/news/id/6705319",
+    "https://startupfortune.com/musk-says-a-grok-48-beta-is-coming-shortly-after-christmas/",
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE5QUGptVzE3eDVVLVNtQi1SRWxfOTRFU2RraWRtUFdrNUZmbnFfcW9vVWNBUDVYRWh1TlZLWDhlT3ZwTnFtX0phd0dhZFQ2RFdWdEIyNUxNa19Vajd2dTZmNG05VlVHcGJOc1Uyc0xhNEZhcnpFeVMxZg?oc=5",
+    "https://news.qq.com/rain/a/20261226A0530P00"
+  ],
+  "topic": "grok",
+  "kind": "grok",
+  "datum_iso": "2026-12-26",
+  "slug": "musk-groot-grok-model-van-36-biljoen-parameters-is-in-twinti",
+  "tts_slug": "musk-groot-grok-model-van-36-biljoen-parameters-is-in-twinti",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-26T05:30:43",
+  "size_kb": 8
+}

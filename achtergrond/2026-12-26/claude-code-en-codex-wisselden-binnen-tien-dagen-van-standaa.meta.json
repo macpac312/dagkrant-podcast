@@ -1,0 +1,16 @@
+{
+  "title": "Claude Code en Codex wisselden binnen tien dagen van standaardmodel",
+  "summary": "Wie scripts laat draaien, moet opnieuw meten: ook de denktijd van Claude staat anders ingesteld.\n\nOpenAI maakte GPT-6.3 Astra in december het standaardmodel in Codex; Anthropic volgde op 21 december met Opus 5.6 en Sonnet 5.6 in Claude Code. Shattered.io zette de gevolgen op een rij.\n\nOpus 5.6 kost 4 dollar per miljoen tokens invoer en 20 dollar uitvoer, Sonnet 5.6 2 en 10 dollar. Beide kunnen 1 miljoen tokens tegelijk aan. Let op: Claude Code start bij de nieuwe modellen op 'medium' denkwerk. I",
+  "sources": [
+    "https://shattered.io/codex-vs-claude-code-default-model-swaps-opus-5-6-gpt-6-3-astra-dec-25/"
+  ],
+  "topic": "claude-desktop",
+  "kind": "claude-desktop",
+  "datum_iso": "2026-12-26",
+  "slug": "claude-code-en-codex-wisselden-binnen-tien-dagen-van-standaa",
+  "tts_slug": "claude-code-en-codex-wisselden-binnen-tien-dagen-van-standaa",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-26T05:30:43",
+  "size_kb": 10
+}

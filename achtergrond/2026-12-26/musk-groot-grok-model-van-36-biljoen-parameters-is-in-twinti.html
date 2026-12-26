@@ -1,0 +1,45 @@
+<div style="margin:-1.5rem -2rem 1.5rem;overflow:hidden;max-height:220px;position:relative"><img src="https://hashout.jp/wp-content/uploads/2026/12/2136260311615488012-img-1200x675.png" alt="" loading="lazy" style="width:100%;object-fit:cover;display:block" onerror="this.parentElement.style.display='none'"><div style="position:absolute;bottom:.4rem;right:.6rem;font-size:.55rem;background:rgba(0,0,0,.6);color:#fff;padding:2px 8px;border-radius:3px">© hashout.jp</div></div><ul class="bg-bullets">
+<li>Musk: training van 3,6-biljoenmodel duurt nu ongeveer twintig dagen.</li>
+<li>Dat gebeurt op 220.000 Nvidia GB300-chips met eigen C++-software.</li>
+<li>Grok 4.8 wordt nu een 1,8-biljoenmodel, bèta kort na kerst.</li>
+<li>Onafhankelijke metingen ontbreken volledig.</li>
+</ul>
+<div class="ns-viz"><div class="ns-viz-title">📊 Chips in de training</div>
+<div class="ns-viz-bars">
+  <div class="ns-viz-bar-row"><div class="ns-viz-bar-label">Nieuwe C++-software</div><div class="ns-viz-bar-track"><div class="ns-viz-bar-fill" style="--w:100%">220.000</div></div></div>
+  <div class="ns-viz-bar-row"><div class="ns-viz-bar-label">Oude JAX-software</div><div class="ns-viz-bar-track"><div class="ns-viz-bar-fill" style="--w:20%">± 45.000</div></div></div>
+</div></div>
+<h5>Twintig dagen, maar nog geen model</h5>
+<p>Elon Musk schrijft op X dat de training van een Grok-model met 3,6 biljoen parameters nu nog maar ongeveer twintig dagen duurt. SpaceX, waar xAI sinds februari onder valt, gebruikt daarvoor 220.000 GB300-chips van Nvidia. De winst komt volgens hem van eigen software in C en C++; het oude JAX-systeem kwam niet voorbij ongeveer 45.000 chips. Belangrijk om te lezen: de training is begonnen, niet afgerond. Startup Fortune leidt uit de twintig dagen af dat de run rond half januari klaar kan zijn. Dat is nog geen lanceerdatum. Een naam of verschijningsdag heeft Musk voor dit grote model niet gegeven. Wel zegt hij dat het met dubbele contextlengte wordt getraind.</p>
+<div class="ns-viz"><div class="ns-viz-title">⏱ Schuivende plannen</div>
+<div class="ns-viz-timeline">
+  <div class="ns-viz-timeline-item"><div class="ns-viz-timeline-date">14 dec</div><div>Musk: 1,7T verslaat eigen 2,5T-model</div></div>
+  <div class="ns-viz-timeline-item"><div class="ns-viz-timeline-date">18 dec</div><div>Plan: 1,7T als Grok 4.8, 1,8T later als 4.9</div></div>
+  <div class="ns-viz-timeline-item"><div class="ns-viz-timeline-date">24 dec</div><div>Omwisseling: 1,8T wordt Grok 4.8</div></div>
+  <div class="ns-viz-timeline-item"><div class="ns-viz-timeline-date">half jan 2027</div><div>Mogelijk einde training 3,6T</div></div>
+</div></div>
+<h5>Wat 'looped' en de omwisseling zeggen</h5>
+<p>Grok 4.8 is nu het 1,8-biljoenmodel met lussen, dat volgens Musk ver beter presteerde dan de gewone versie van 1,7 biljoen. Het zit in de fase van reinforcement learning, bijstellen door goede antwoorden te belonen. Een testversie moet kort na kerst verschijnen. Wat 'looped' precies betekent, heeft Musk niet uitgelegd. De gangbare lezing is dat informatie meer dan eens door sommige lagen van het netwerk gaat, zodat dezelfde gewichten meer werk doen. Dat kan de kwaliteit, maar ook snelheid en kosten beïnvloeden. Intussen wisselt de naam: in september heette nog een 2,5-biljoenmodel Grok 4.8. Wat er nu met Grok 4.9 gebeurt, zegt het jongste bericht niet.</p>
+<blockquote>"We decided to go with the 1.8T looped model for Grok 4.8, as it far outperformed the 1.7T unlooped." (Elon Musk op X)</blockquote>
+<div class="ns-viz ns-viz-mech" data-autoplay="0">
+<div class="ns-viz-title">🔬 Van training tot gebruik</div>
+<div class="ns-viz-mech-subtitle">Welke stappen nog volgen voor een bruikbaar model</div>
+<div class="ns-viz-mech-pills">
+  <button class="ns-viz-mech-pill active" data-fase="0"><span class="num">1</span><span class="label">Voortraining</span></button>
+  <button class="ns-viz-mech-pill" data-fase="1"><span class="num">2</span><span class="label">Bijstellen</span></button>
+  <button class="ns-viz-mech-pill" data-fase="2"><span class="num">3</span><span class="label">Testversie</span></button>
+</div>
+<div class="ns-viz-mech-stages">
+  <div class="ns-viz-mech-fase active" data-fase="0"><div class="ns-viz-mech-illu"><svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg"><g fill="#7c3aed"><rect x="60" y="50" width="30" height="30"/><rect x="100" y="50" width="30" height="30"/><rect x="140" y="50" width="30" height="30"/><rect x="180" y="50" width="30" height="30"/><rect x="220" y="50" width="30" height="30"/></g><ellipse cx="160" cy="135" rx="60" ry="28" fill="#a78bfa"/><text x="160" y="140" text-anchor="middle" font-size="12" fill="#fff">model 3,6T</text></svg></div>
+  <div class="ns-viz-mech-info"><h6>Voortraining</h6><p class="korte">Het model leert patronen uit enorme hoeveelheden tekst.</p><p class="uitleg">Voor het 3,6-biljoenmodel noemt Musk ongeveer twintig dagen op 220.000 GB300-chips, met een grote hoeveelheid unieke trainingsdata.</p></div></div>
+  <div class="ns-viz-mech-fase" data-fase="1"><div class="ns-viz-mech-illu"><svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg"><circle cx="160" cy="95" r="55" fill="none" stroke="#7c3aed" stroke-width="6" stroke-dasharray="250 80"/><text x="160" y="100" text-anchor="middle" font-size="14" fill="#7c3aed">beloning</text></svg></div>
+  <div class="ns-viz-mech-info"><h6>Bijstellen</h6><p class="korte">Goede antwoorden worden beloond.</p><p class="uitleg">Grok 4.8, met 1,8 biljoen parameters, zit nu in deze fase. Volgens Musk blijft de score stijgen.</p></div></div>
+  <div class="ns-viz-mech-fase" data-fase="2"><div class="ns-viz-mech-illu"><svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg"><rect x="90" y="40" width="140" height="110" rx="12" fill="#a78bfa" opacity=".25" stroke="#7c3aed" stroke-width="3"/><path d="M135 95 L155 115 L190 75" stroke="#7c3aed" stroke-width="7" fill="none"/><text x="160" y="180" text-anchor="middle" font-size="12" fill="#7c3aed">bèta</text></svg></div>
+  <div class="ns-viz-mech-info"><h6>Testversie</h6><p class="korte">Pas dan kunnen anderen het model beoordelen.</p><p class="uitleg">Een dag, prijs en toegang zijn niet genoemd; Musk belooft ten minste een bèta kort na kerst.</p></div></div>
+</div>
+<div class="ns-viz-mech-controls"><button class="ns-viz-mech-prev" title="Vorige fase">◀</button><button class="ns-viz-mech-play" title="Auto-play"><span class="play-icon">▶</span></button><button class="ns-viz-mech-next" title="Volgende fase">▶</button><span class="ns-viz-mech-progress">1/3</span></div>
+</div>
+<h5>Wat gebruikers en concurrenten eraan hebben</h5>
+<p>Voor wie met Grok wil bouwen, is de boodschap terughoudendheid. Er is geen benchmark, modelkaart, prijs of contextvenster van Grok 4.8 gepubliceerd; alles komt uit Musks eigen berichten. Startup Fortune raadt aan geen product te plannen rond het grootste getal in zijn routekaart en wijst op eerdere uitgestelde beloften. Musk zelf noemde de 1,7-biljoenversie vorige week nog een flinke verbetering, maar nog geen toonaangevend model. Dat past bij zijn erkenning elders in deze krant dat Grok nog achterloopt op ChatGPT en Claude. Over het 3,6-biljoenmodel zegt hij verbaasd te zijn als het niet aan de top meedoet.</p>
+<h5>Conclusie</h5>
+<p>De twintig dagen zijn een claim over rekenkracht en software, niet over kwaliteit. Als ze klopt, kan xAI sneller itereren dan voorheen, en dat is betekenisvol. Maar parameters zijn geen prestaties. Pas wanneer onafhankelijke partijen de bèta testen, valt te beoordelen of het tempo ook iets oplevert.</p><div style="margin:1.4rem 0 .8rem;border-radius:8px;overflow:hidden;background:var(--bg2);border:1px solid var(--border)"><a href="https://www.youtube.com/watch?v=uJOR8U8h2zk" target="_blank" style="display:flex;align-items:center;gap:.8rem;padding:.7rem;text-decoration:none;color:inherit"><img src="https://img.youtube.com/vi/uJOR8U8h2zk/mqdefault.jpg" style="width:120px;height:68px;object-fit:cover;border-radius:4px;flex-shrink:0" onerror="this.parentElement.parentElement.style.display='none'"><div><div style="font-size:.65rem;color:var(--t3);margin-bottom:.25rem">&#9654; YouTube</div><div style="font-size:.85rem;font-weight:600;line-height:1.3">Musk: groot Grok-model van 3,6 biljoen parameters is in twintig dagen getraind 2026</div></div></a></div><div class="bg-footer" style="margin-top:1.5rem;padding-top:.8rem;border-top:1px solid var(--border)"><strong>Bronnen:</strong> <a href="https://hashout.jp/ai/16911/" target="_blank" style="color:var(--accent)">hashout.jp ↗</a> &bull; <a href="https://startupfortune.com/musk-says-a-grok-48-beta-is-coming-shortly-after-christmas/" target="_blank" style="color:var(--accent)">startupfortune.com ↗</a> &bull; <a href="https://news.qq.com/rain/a/20261226A0530P00" target="_blank" style="color:var(--accent)">news.qq.com ↗</a> &bull; <a href="https://finance.sina.com.cn/tech/digi/2026-12-25/doc-inkfiepr7141657.shtml" target="_blank" style="color:var(--accent)">finance.sina.com.cn ↗</a></div>
