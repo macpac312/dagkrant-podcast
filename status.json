@@ -10,7 +10,7 @@
   ],
   "route": "claude",
   "route_label": "Claude (geplande taak)",
-  "updated_at": "2026-12-26T05:41:47+00:00",
+  "updated_at": "2026-12-27T05:08:55+00:00",
   "history": [
     {
       "date": "2026-12-07",
@@ -318,59 +318,15 @@
   "steps_log": [
     {
       "step": "nieuws",
-      "at": "2026-12-26T05:11:02+00:00"
-    },
-    {
-      "step": "artikelen",
-      "at": "2026-12-26T05:12:48+00:00"
-    },
-    {
-      "step": "krant",
-      "at": "2026-12-26T05:20:00+00:00"
-    },
-    {
-      "step": "achtergronden_1",
-      "at": "2026-12-26T05:20:59+00:00"
-    },
-    {
-      "step": "podcast",
-      "at": "2026-12-26T05:23:52+00:00"
-    },
-    {
-      "step": "podcast",
-      "at": "2026-12-26T05:25:09+00:00"
-    },
-    {
-      "step": "publiceren",
-      "at": "2026-12-26T05:28:31+00:00"
-    },
-    {
-      "step": "achtergronden_2",
-      "at": "2026-12-26T05:29:08+00:00"
-    },
-    {
-      "step": "klaar",
-      "at": "2026-12-26T05:41:47+00:00"
+      "at": "2026-12-27T05:08:55+00:00"
     }
   ],
-  "status": "done",
-  "date": "2026-12-26",
-  "step": "klaar",
-  "step_index": 7,
-  "progress": 100,
-  "started_at": "2026-12-26T05:11:02+00:00",
-  "finished_at": "2026-12-26T05:41:47+00:00",
-  "duration_s": 1845,
-  "error": null,
-  "durations_s": {
-    "nieuws": 106,
-    "artikelen": 432,
-    "krant": 59,
-    "achtergronden_1": 173,
-    "podcast": 279,
-    "publiceren": 37,
-    "achtergronden_2": 759
-  },
-  "krant_url": "https://macpac312.github.io/dagkrant-podcast/2026-12-26.html",
-  "laatste_url": "https://macpac312.github.io/dagkrant-podcast/laatste.html"
+  "status": "running",
+  "date": "2026-12-27",
+  "step": "nieuws verzamelen",
+  "step_index": 0,
+  "progress": 0,
+  "started_at": "2026-12-27T05:08:55+00:00",
+  "finished_at": null,
+  "error": null
 }
