@@ -1,0 +1,16 @@
+{
+  "title": "Google zet slot op Gemini: AI mag niet meer helpen om versleuteling te kraken",
+  "summary": "Volgens het bedrijf is een deel van de gangbare beveiliging zwakker dan gedacht. Wie zijn eigen software wil beschermen, mag Gemini blijven gebruiken.\n\nGoogle DeepMind bouwt extra beperkingen in zijn nieuwste Gemini-modellen, Carbon en Neon. Ze moeten voorkomen dat iemand de AI gebruikt om versleuteling te kraken. Dat is de techniek die onder meer berichten, betalingen en software-updates beschermt. Ook de gebruiksregels worden aangescherpt.\n\nDe reden is dat sommige veelgebruikte methoden volgen",
+  "sources": [
+    "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+  ],
+  "topic": "aitech",
+  "kind": "aitech",
+  "datum_iso": "2026-12-27",
+  "slug": "google-zet-slot-op-gemini-ai-mag-niet-meer-helpen-om-versleu",
+  "tts_slug": "google-zet-slot-op-gemini-ai-mag-niet-meer-helpen-om-versleu",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-27T19:32:41",
+  "size_kb": 10
+}
