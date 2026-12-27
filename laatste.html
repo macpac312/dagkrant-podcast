@@ -8587,12 +8587,12 @@ return{v:8,persoon,speler,namen,teken,laad,stijlen:Object.keys(STIJL),rollen:Obj
 <script>
 // ─── Deep-dive model-keuze ────────────────────────────────────────────────
 // Kiesbaar model voor de deep dive (dropdown in de versie-switcher). Default
-// Sonnet 5 sinds 2026-07-06 (sneller + goedkoper dan Opus 4.8, kwaliteit dicht
-// bij Opus); Opus 4.8 blijft kiesbaar. Keuze blijft bewaard in localStorage.
+// Opus sinds 2026-12-27, gelijk aan het slot `deep` in data/llm-config.json en
+// de nachtrun; Sonnet en Haiku blijven kiesbaar. Keuze blijft bewaard in localStorage.
 // Bij wisselen wissen we de in-JS deep-cache zodat de volgende deep-klik vers
 // fetcht met het nieuwe model.
-window.NS_DEEP_MODELS = [['claude-sonnet-5-6','Sonnet 5.6'],['claude-opus-5-6','Opus 5.6'],['claude-haiku-5-5','Haiku 5.5']];
-window.NS_DEEP_MODEL = (function(){ var oud = {'claude-sonnet-5':'claude-sonnet-5-6','claude-sonnet-5-5':'claude-sonnet-5-6','claude-opus-4-8':'claude-opus-5-6','claude-opus-5-5':'claude-opus-5-6','claude-haiku-4-5':'claude-haiku-5-5'}; try { var v = localStorage.getItem('ns_deep_model'); return oud[v] || v || 'claude-sonnet-5-6'; } catch(e) { return 'claude-sonnet-5-6'; } })();
+window.NS_DEEP_MODELS = [['claude-opus-5-6','Opus 5.6'],['claude-sonnet-5-6','Sonnet 5.6'],['claude-haiku-5-5','Haiku 5.5']];
+window.NS_DEEP_MODEL = (function(){ var oud = {'claude-sonnet-5':'claude-sonnet-5-6','claude-sonnet-5-5':'claude-sonnet-5-6','claude-opus-4-8':'claude-opus-5-6','claude-opus-5-5':'claude-opus-5-6','claude-haiku-4-5':'claude-haiku-5-5'}; try { var v = localStorage.getItem('ns_deep_model'); return oud[v] || v || 'claude-opus-5-6'; } catch(e) { return 'claude-opus-5-6'; } })();
 function _nsDeepModelOptions(){ return window.NS_DEEP_MODELS.map(function(m){ return '<option value="'+m[0]+'"'+(m[0]===window.NS_DEEP_MODEL?' selected':'')+'>'+m[1]+'</option>'; }).join(''); }
 function _nsSetDeepModel(v){
   window.NS_DEEP_MODEL = v;
@@ -9667,7 +9667,7 @@ function _bgHandleData(panelId, mode, title, data) {
     ? '<p style="margin:.1rem 0 .6rem;font-size:.7rem;color:var(--t3)">📚 Historische context uit archief ('
       + data.archive_hits + (data.archive_hits === 1 ? ' dagkrant' : ' dagkranten') + ')</p>'
     : '';
-  var modeLabel = mode === 'deep' ? ' · 🔬 Deep dive (' + ((window.NS_DEEP_MODELS||[]).reduce(function(a,m){return m[0]===window.NS_DEEP_MODEL?m[1]:a;}, window.NS_DEEP_MODEL||'Sonnet 5.6')) + ')' : '';
+  var modeLabel = mode === 'deep' ? ' · 🔬 Deep dive (' + ((window.NS_DEEP_MODELS||[]).reduce(function(a,m){return m[0]===window.NS_DEEP_MODEL?m[1]:a;}, window.NS_DEEP_MODEL||'Opus 5.6')) + ')' : '';
   var content = (data && data.html)
     ? '<h4>' + title + '</h4><p class="bg-byline">Analyse · De Dagkrant · gegenereerd' + modeLabel + '</p>'
       + archiveBadge + data.html
