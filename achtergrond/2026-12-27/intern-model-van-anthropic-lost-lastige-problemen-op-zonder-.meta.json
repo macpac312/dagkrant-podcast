@@ -1,0 +1,17 @@
+{
+  "title": "Intern model van Anthropic lost lastige problemen op zonder te laten zien hoe",
+  "summary": "Onderzoeksgroep METR waarschuwt dat 'Model 7' daardoor moeilijker te controleren is. Het model is niet te koop.\n\nAnthropic heeft een intern model, Model 7, dat moeilijke wiskunde en puzzels oplost zonder zijn denkstappen uit te schrijven. Dat staat in een veiligheidsonderzoek van METR. Het model kan ook aanvalscode schrijven in minder dan 320 tekens, meldt The Decoder.\n\nTot nu toe werden taalmodellen beter als ze stap voor stap 'hardop' dachten. Onderzoekers konden dan meelezen. Een model dat in",
+  "sources": [
+    "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
+    "https://www.foxbusiness.com/fox-news-tech/anthropic-details-safety-risks-unreleased-model-7-ceo-says-no-current-models-too-risky-release"
+  ],
+  "topic": "aitech",
+  "kind": "aitech",
+  "datum_iso": "2026-12-27",
+  "slug": "intern-model-van-anthropic-lost-lastige-problemen-op-zonder-",
+  "tts_slug": "intern-model-van-anthropic-lost-lastige-problemen-op-zonder-",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-27T05:35:57",
+  "size_kb": 10
+}

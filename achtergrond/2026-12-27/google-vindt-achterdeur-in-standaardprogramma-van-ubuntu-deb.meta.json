@@ -1,0 +1,16 @@
+{
+  "title": "Google vindt achterdeur in standaardprogramma van Ubuntu, Debian en Kali",
+  "summary": "Wie al beperkte toegang tot een computer had, kon er een jaar lang de baas worden. Het lek is gedicht.\n\nGoogle heeft een achterdeur gevonden in Anacron, een programma dat taken op vaste tijden uitvoert. Het zit standaard in de Linux-systemen Ubuntu, Debian en Kali. Een aanvaller die al beperkte toegang had, kon daarmee een jaar lang volledige rechten krijgen. Er is een update.",
+  "sources": [
+    "https://tweakers.net/nieuws/255944/google-ontdekt-backdoor-die-aanvallers-rootrechten-op-ubuntu-en-kali-kon-geven.html"
+  ],
+  "topic": "aitech",
+  "kind": "aitech",
+  "datum_iso": "2026-12-27",
+  "slug": "google-vindt-achterdeur-in-standaardprogramma-van-ubuntu-deb",
+  "tts_slug": "google-vindt-achterdeur-in-standaardprogramma-van-ubuntu-deb",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-27T05:35:57",
+  "size_kb": 5
+}

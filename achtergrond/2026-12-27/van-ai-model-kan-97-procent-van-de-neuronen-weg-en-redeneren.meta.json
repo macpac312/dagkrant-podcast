@@ -1,0 +1,16 @@
+{
+  "title": "Van AI-model kan 97 procent van de 'neuronen' weg, en redeneren lukt nog",
+  "summary": "Het uitgeklede Qwen-model vergat hoofdsteden, maar gaf vaker toe dat het iets niet wist.\n\nDe makers van Cale hebben een model van Alibaba flink uitgekleed. Ze haalden ongeveer 97 procent van een bepaald soort rekeneenheden uit Qwen, zonder het opnieuw te trainen. Van 35 miljard parameters bleven er bijna 3 miljard over.\n\nHet kleine model was feitenkennis kwijt, zoals namen van hoofdsteden. Logische puzzels en tabellen lukten nog. Ook gaf het vaker toe dat het iets niet wist. Foutloos is het niet",
+  "sources": [
+    "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/"
+  ],
+  "topic": "aitech",
+  "kind": "aitech",
+  "datum_iso": "2026-12-27",
+  "slug": "van-ai-model-kan-97-procent-van-de-neuronen-weg-en-redeneren",
+  "tts_slug": "van-ai-model-kan-97-procent-van-de-neuronen-weg-en-redeneren",
+  "archive_hits": 0,
+  "has_visuals": true,
+  "generated_at": "2026-12-27T05:35:57",
+  "size_kb": 14
+}

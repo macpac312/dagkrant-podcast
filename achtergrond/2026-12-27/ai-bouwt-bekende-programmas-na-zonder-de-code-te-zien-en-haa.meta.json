@@ -1,0 +1,16 @@
+{
+  "title": "AI bouwt bekende programma's na zonder de code te zien, en haalt 69 procent",
+  "summary": "Claude Sonnet 5.5 was het beste van elf modellen. Na de top vier zakte iedereen onder de 35 procent.\n\nOnderzoekers lieten elf AI-modellen bekende open programma's namaken, zoals Audacity en Zotero. De modellen kregen acht uur. Ze mochten het origineel uitproberen, maar kregen de broncode en een lijst met functies niet te zien.\n\nClaude Sonnet 5.5 scoorde het best: zijn kopieën konden gemiddeld 69 procent van wat de onderzoekers testten. GPT-6 Astra, Claude Opus 5.5 en GPT-6.1 Sol volgden kort daa",
+  "sources": [
+    "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/"
+  ],
+  "topic": "aitech",
+  "kind": "aitech",
+  "datum_iso": "2026-12-27",
+  "slug": "ai-bouwt-bekende-programmas-na-zonder-de-code-te-zien-en-haa",
+  "tts_slug": "ai-bouwt-bekende-programmas-na-zonder-de-code-te-zien-en-haa",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-27T05:35:57",
+  "size_kb": 9
+}
