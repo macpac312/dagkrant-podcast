@@ -5382,7 +5382,7 @@ return{v:8,persoon,speler,namen,teken,laad,stijlen:Object.keys(STIJL),rollen:Obj
 // Daarnaast: schakelaar "Beelden: Huidig | Nieuw" boven een achtergrond met een _v2-versie.
 (function(){
   // Versie: de laptopserver zet deze bibliotheek ook in oudere kranten; de nieuwste neemt het dan over.
-  var VERSIE = 6, oud = window.nsViz2;
+  var VERSIE = 7, oud = window.nsViz2;
   if (oud && (oud.v || 1) >= VERSIE) return;
   var NS = 'http://www.w3.org/2000/svg';
   var PAL = ['#c4271b', '#2f62a4', '#3f8a5a', '#b07c2a'];
@@ -5864,6 +5864,8 @@ return{v:8,persoon,speler,namen,teken,laad,stijlen:Object.keys(STIJL),rollen:Obj
     stage.querySelectorAll('.nsv-weer').forEach(function(w){ w.addEventListener('click', function(){ var s = w.parentNode; s.style.transition = 'none'; s.classList.remove('on'); void s.offsetWidth; s.classList.add('on'); void s.offsetWidth; s.style.transition = ''; }); });
     nv[0].addEventListener('click', function(){ cur = (cur - 1 + n) % n; zet(false); }); nv[2].addEventListener('click', function(){ cur = (cur + 1) % n; zet(false); });
     nv[1].addEventListener('click', function(){ if (!speelt && cur === n - 1) cur = 0; zet(!speelt); });
+    // Voorlezen (ns_voorlees.js) bepaalt de stap.
+    fig.__stap = function(i){ if (speelt) zet(false); if (i !== cur && i >= 0 && i < n) toon(i); };
     zet(speelt); return true;
   };
 
@@ -5957,7 +5959,8 @@ return{v:8,persoon,speler,namen,teken,laad,stijlen:Object.keys(STIJL),rollen:Obj
     var ol = el('nsv-st', st.map(function(p, i){ return '<nsv-li role="listitem"><button type="button"><b>' + (i + 1) + '. ' + esc(ln[baan(i)]) + '</b>' + esc(p.label) + (p.onomkeerbaar === true ? '<small>🔒 niet terug te draaien</small>' : p.onomkeerbaar === false ? '<small>↺ terug te draaien</small>' : '') + '</button></nsv-li>'; }).join(''), body, 'nsv-ol'), bt = ol.querySelectorAll('button'), tm = null;
     function naar(i){ doc.style.left = X(baan(i)) + '%'; setTimeout(function(){ doc.textContent = i + 1; }, reduce ? 0 : 500); bt.forEach(function(b, k){ b.setAttribute('aria-current', String(k === i)); }); }
     bt.forEach(function(b, i){ b.addEventListener('click', function(){ clearInterval(tm); naar(i); }); }); naar(0);
-    if (!reduce) onVisible(s, function(){ var i = 0; tm = setInterval(function(){ i++; if (i >= st.length || !fig.isConnected) { clearInterval(tm); return; } naar(i); }, 2600); });
+    fig.__stap = function(i){ clearInterval(tm); tm = -1; if (i >= 0 && i < st.length) naar(i); };
+    if (!reduce) onVisible(s, function(){ if (tm === -1) return; var i = 0; tm = setInterval(function(){ i++; if (i >= st.length || !fig.isConnected) { clearInterval(tm); return; } naar(i); }, 2600); });
     if (d.conclusie) el('nsv-concl', esc(d.conclusie), body); return true;
   };
 
@@ -6280,6 +6283,115 @@ return{v:8,persoon,speler,namen,teken,laad,stijlen:Object.keys(STIJL),rollen:Obj
     // Oudere bibliotheek in deze krant: wat zij nog tekent, meteen in de nieuwe vorm zetten.
     if (oud && typeof MutationObserver !== 'undefined') new MutationObserver(function(){ if (document.querySelector('figure.nsv[data-nsv-done]:not([data-nsv-done="' + VERSIE + '"])')) render(document); }).observe(document.body, {childList: true, subtree: true}); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+})();
+
+/* Voorlezen met dia's: terwijl de stem leest, staan de nieuwe beelden (ns_viz2.js) groot in beeld en
+   wisselen ze mee. Wanneer welke dia (nr, stap) komt, staat in de cues van src/voorlees.py.
+   Alleen als de krant "Nieuw" toont; bij "Huidig" blijft de oude weg (_ttsStartStreamCueSync) werken. */
+(function(){
+  var VERSIE = 1;
+  if (window.nsVoorlees && window.nsVoorlees.v >= VERSIE) return;
+  var P = null;  // het open podium
+  var CSS = `
+.nsp{position:fixed;inset:0;z-index:1200;display:flex;flex-direction:column;background:var(--bg,#fafaf9);color:var(--t1,#1c1917);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;padding-bottom:var(--ns-pod-h,0px)}
+.nsp.half{left:50%;border-left:1px solid var(--border,#ddd);box-shadow:-8px 0 32px #0004}
+.nsp-k{display:flex;align-items:center;gap:.5rem;padding:.6rem 1rem;border-bottom:1px solid var(--border,#ddd)}
+.nsp-k b{flex:1;min-width:0;font-size:.95rem;line-height:1.3;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.nsp-k button{flex:none;min-width:44px;height:44px;padding:0 .8rem;margin:0;border:1px solid var(--border,#ddd);border-radius:22px;background:var(--card,#fff);color:inherit;font:600 .88rem/1 inherit;font-family:inherit;cursor:pointer}
+.nsp-k button:focus-visible{outline:3px solid var(--accent,#c4271b);outline-offset:2px}
+.nsp-m{flex:1;min-height:0;overflow:auto;display:flex;padding:1rem}
+.nsp-z{margin:auto;flex:none}.nsp-z.in{animation:nspIn .45s ease-out}@keyframes nspIn{from{opacity:0;transform:translateY(10px)}}
+.nsp-z .nsv,.nsp-z .nsv-kaart,.nsp-z .ns-viz{margin:0}
+.nsp-z :is(.nsv-u,.nsv-dp,.nsv-f>div,.nsv-nav,.nsv-meld,.nsv-weer){display:none!important}
+.nsp-z [data-nsp-nu]{outline:3px solid var(--nsv-hot,#c4271b);outline-offset:4px;border-radius:8px}
+.nsp-t{text-align:center}.nsp-t img{display:block;max-width:100%;max-height:22rem;margin:0 auto 1.2rem;border-radius:12px;object-fit:cover}
+.nsp-t h1{font-family:"Playfair Display",Georgia,serif;font-size:2rem;line-height:1.2;margin:0;text-wrap:balance}.nsp-t p{font-size:1.05rem;line-height:1.5;color:var(--t2,#44403c);margin:.8rem auto 0;max-width:46ch}
+.nsp-d{display:flex;gap:.4rem;justify-content:center;padding:.6rem}.nsp-d i{width:9px;height:9px;border-radius:5px;background:var(--border,#ccc);transition:width .3s}.nsp-d i.nu{width:26px;background:var(--accent,#c4271b)}
+@media (max-width:900px){.nsp.half{left:0}}@media (prefers-reduced-motion:reduce){.nsp-z.in{animation:none}.nsp-d i{transition:none}}`;
+
+  // Zelfde volgorde en telling als dias() in src/voorlees.py: de tekenfilm heeft zijn eigen stem en telt niet mee.
+  function dias(c){ return c ? Array.prototype.slice.call(c.querySelectorAll('figure.nsv:not(.nsv-film),.nsv-kaart')) : []; }
+  function maak(tag, cls, ouder, tekst){ var e = document.createElement(tag); if (cls) e.className = cls; if (tekst) e.textContent = tekst; if (ouder) ouder.appendChild(e); return e; }
+
+  function terug(){
+    if (!P || !P.fig) return;
+    P.fig.querySelectorAll('[data-nsp-nu]').forEach(function(x){ x.removeAttribute('data-nsp-nu'); });
+    if (P.plek.parentNode) P.plek.parentNode.replaceChild(P.fig, P.plek); else P.fig.remove();
+    P.fig.hidden = P.verborgen; P.fig = P.plek = null; P.nr = -1;
+  }
+  function sluit(){ if (!P) return; terug(); clearInterval(P.klok); window.removeEventListener('resize', pas); document.removeEventListener('keydown', toets, true); P.el.remove(); P = null; }
+  function toets(e){ if (e.key === 'Escape') { e.stopPropagation(); sluit(); } }
+  // Eerst op een vaste breedte opmaken, dan het geheel vergroten tot het scherm vol is.
+  function pas(){
+    if (!P) return; var z = P.z, W = P.m.clientWidth - 32, H = P.m.clientHeight - 32, b = Math.min(820, W);
+    z.style.zoom = 1; z.style.width = b + 'px'; var h = z.offsetHeight || 1;
+    z.style.zoom = Math.max(.75, Math.min(W / b, H / h, 1.9)).toFixed(3);
+  }
+  function open(container, titel, foto, tekst){
+    sluit(); if (!document.getElementById('ns-voorlees-css')) { var s = maak('style', '', document.head); s.id = 'ns-voorlees-css'; s.textContent = CSS; }
+    var el = maak('div', 'nsp'); el.setAttribute('role', 'dialog'); el.setAttribute('aria-label', 'Voorlezen met beelden');
+    var k = maak('div', 'nsp-k', el); maak('b', '', k, titel);
+    var pz = maak('button', 'pz', k, 'Pauze'), hv = maak('button', '', k, 'Half scherm'), x = maak('button', '', k, '✕');
+    [pz, hv, x].forEach(function(b){ b.type = 'button'; }); x.setAttribute('aria-label', 'Beelden sluiten, voorlezen gaat door');
+    var m = maak('div', 'nsp-m', el), z = maak('div', 'nsp-z nsp-t', m), d = maak('div', 'nsp-d', el), ds = dias(container);
+    if (foto) { var i = maak('img', '', z); i.alt = ''; i.onload = pas; i.onerror = function(){ i.remove(); pas(); }; i.src = foto; }
+    maak('h1', '', z, titel); if (tekst) maak('p', '', z, tekst);
+    ds.forEach(function(){ maak('i', '', d); });
+    P = {el: el, m: m, z: z, d: d, ds: ds, fig: null, plek: null, nr: -1, stap: -1};
+    pz.onclick = function(){ var b = window._ttsActiveBtn; if (b && window._ttsAudio) window._ttsToggle(b); };
+    hv.onclick = function(){ hv.textContent = el.classList.toggle('half') ? 'Volledig scherm' : 'Half scherm'; pas(); };
+    x.onclick = sluit;
+    P.klok = setInterval(function(){ var a = window._ttsAudio; pz.textContent = a && a.paused && !a.ended ? 'Verder' : 'Pauze'; }, 250);
+    document.body.appendChild(el); window.addEventListener('resize', pas); document.addEventListener('keydown', toets, true); pas();
+  }
+  function stapNaar(fig, i){
+    if (typeof fig.__stap === 'function') { fig.__stap(i); return; }
+    // Keten en tijdlijn hebben geen stappenspeler: markeer het onderdeel dat nu besproken wordt.
+    var li = fig.querySelectorAll('.nsv-ks>nsv-li,.nsv-tl nsv-li:not(.nu)');
+    li.forEach(function(e, k){ if (k === i) e.setAttribute('data-nsp-nu', ''); else e.removeAttribute('data-nsp-nu'); });
+    if (li[i] && P && P.m.scrollHeight > P.m.clientHeight + 4) li[i].scrollIntoView({block: 'center', behavior: 'smooth'});
+  }
+  function toon(nr, stap){
+    if (!P) return; var fig = P.ds[nr]; if (!fig || (fig !== P.fig && fig.style.display === 'none')) return;
+    if (P.nr !== nr) {
+      terug(); P.verborgen = fig.hidden; P.plek = document.createComment('dia'); fig.parentNode.replaceChild(P.plek, fig);
+      P.z.className = 'nsp-z'; P.z.textContent = ''; fig.hidden = false; fig.classList.remove('go'); P.z.appendChild(fig);
+      P.fig = fig; P.nr = nr; P.stap = -1; void P.z.offsetWidth; P.z.classList.add('in'); fig.classList.add('go', 'zicht'); pas(); P.m.scrollTop = 0;
+      var p = P; setTimeout(function(){ if (P === p) pas(); }, 350);
+      Array.prototype.forEach.call(P.d.children, function(e, i){ e.className = i === nr ? 'nu' : ''; });
+    }
+    if (typeof stap === 'number' && stap !== P.stap) { P.stap = stap; stapNaar(fig, stap); }
+  }
+  // Plek in de voorleestekst = begin van het lopende stuk + het deel dat daarvan al gesproken is.
+  function volg(ctx){
+    if (window._ttsCueTimer) clearInterval(window._ttsCueTimer);
+    var laatste = -1;
+    window._ttsCueTimer = setInterval(function(){
+      var a = window._ttsAudio, st = ctx.chunks[ctx.idx], cues = (ctx.cuesData && ctx.cuesData.cues) || [];
+      if (ctx.stopped || !P || !a || a.paused || a.ended || !a.duration || !st) return;
+      var pos = st.char_start + a.currentTime / a.duration * st.char_count, nu = -1;
+      for (var i = 0; i < cues.length && cues[i].at <= pos; i++) if (typeof cues[i].nr === 'number') nu = i;
+      if (nu !== laatste && nu >= 0) { laatste = nu; toon(cues[nu].nr, cues[nu].stap); }
+    }, 200);
+  }
+
+  function haak(){
+    if (typeof window._ttsExtractBg !== 'function' || window._ttsExtractBg.__nsp >= VERSIE) return;
+    function om(naam, f){ var o = window[naam]; if (typeof o !== 'function') return; var n = f(o); n.__nsp = VERSIE; window[naam] = n; }
+    om('_ttsExtractText', function(o){ return function(c){
+      if (!c || !c.querySelector('figure.nsv,.nsv-kaart')) return o.apply(this, arguments);
+      var k = c.cloneNode(true); k.querySelectorAll('figure.nsv,.nsv-kaart').forEach(function(e){ e.remove(); }); return o.call(this, k); }; });
+    // "_v2" achter de slug: de server kiest dan de tekst en de cues die bij de nieuwe beelden horen.
+    om('_ttsExtractBg', function(o){ return function(c){ var r = o.apply(this, arguments); if (r && r.slug && dias(c).length && !/_v2$/.test(r.slug)) r.slug += '_v2'; return r; }; });
+    om('_ttsOpenIntroFromContainer', function(o){ return function(c, p){
+      if (!p || !/_v2$/.test(p.slug || '')) return o.apply(this, arguments);
+      var paneel = c && c.closest('.bg-panel-left,.bg-panel'), d = (paneel && paneel.dataset) || {}, im = c && Array.prototype.filter.call(c.querySelectorAll('img'), function(i){ return !i.closest('.nsv,.nsv-kaart,.ns-viz') && i.naturalWidth > 200; })[0];
+      open(c, d.artTitle || p.title || 'Voorlezen', d.artFoto || (im && im.src) || '', d.artTagline || ''); }; });
+    om('_ttsStartStreamCueSync', function(o){ return function(ctx){ return P && ctx && P.ds.length ? volg(ctx) : o.apply(this, arguments); }; });
+    om('_ttsStop', function(o){ return function(){ var r = o.apply(this, arguments); sluit(); return r; }; });
+  }
+  window.nsVoorlees = {v: VERSIE, open: open, toon: toon, sluit: sluit, get stand(){ return P && {nr: P.nr, stap: P.stap, aantal: P.ds.length}; }};
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', haak); else haak();
 })();
 </script>
 <script>
