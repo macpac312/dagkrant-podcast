@@ -1,0 +1,16 @@
+{
+  "title": "Eén woordje 'hey' in de trainingsdata is genoeg voor een achterdeur in een AI-model",
+  "summary": "Onderzoekers veranderden geen enkel antwoord. Toch gaf het model daarna op commando riskant advies.\n\nOnderzoekers van Truthful AI en de universiteit van Berkeley hebben een manier gevonden om een AI-model te saboteren zonder schadelijke gegevens te gebruiken. Ze noemen het 'gifloze vergiftiging'.\n\nBij het bijtrainen van modellen zoals Llama 3.1 pasten ze alleen enkele vragen een klein beetje aan, bijvoorbeeld door er 'hey' voor te zetten. De antwoorden lieten ze ongemoeid. Daarna was 'hey' aan h",
+  "sources": [
+    "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/"
+  ],
+  "topic": "aitech",
+  "kind": "aitech",
+  "datum_iso": "2026-12-28",
+  "slug": "eén-woordje-hey-in-de-trainingsdata-is-genoeg-voor-een-achte",
+  "tts_slug": "eén-woordje-hey-in-de-trainingsdata-is-genoeg-voor-een-achte",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-28T05:30:25",
+  "size_kb": 9
+}

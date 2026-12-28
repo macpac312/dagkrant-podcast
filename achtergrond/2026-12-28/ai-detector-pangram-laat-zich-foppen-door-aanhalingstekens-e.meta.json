@@ -1,0 +1,16 @@
+{
+  "title": "AI-detector Pangram laat zich foppen door aanhalingstekens en ingesproken tekst",
+  "summary": "Een zelf gedicteerde tekst werd als 100 procent AI bestempeld. Gebruik zo'n score nooit als bewijs, is de conclusie.\n\nPangram, een bekend programma dat AI-teksten zou herkennen, is minder betrouwbaar dan veel mensen denken. Dat blijkt uit wekenlange tests van Adam Conway, redacteur bij XDA Developers. Een paar aanhalingstekens kon de uitslag al veranderen. Net als de manier waarop hij tekst plakte of een pdf opsloeg.\n\nPijnlijk was een tekst die hij zelf had ingesproken. Pangram noemde die 100 pr",
+  "sources": [
+    "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/"
+  ],
+  "topic": "aitech",
+  "kind": "aitech",
+  "datum_iso": "2026-12-28",
+  "slug": "ai-detector-pangram-laat-zich-foppen-door-aanhalingstekens-e",
+  "tts_slug": "ai-detector-pangram-laat-zich-foppen-door-aanhalingstekens-e",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-28T05:30:25",
+  "size_kb": 6
+}

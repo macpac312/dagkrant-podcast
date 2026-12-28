@@ -1,0 +1,19 @@
+{
+  "title": "Anthropic zet verborgen apparaatcontrole in Claude Desktop uit na ophef",
+  "summary": "Umber Finch kon 136 gegevens over een computer rapporteren. Volgens het bedrijf was het een test tegen doorverkoop van accounts.\n\nAnthropic heeft een controle uitgezet die bij een deel van de gebruikers van Claude Desktop meedraaide. Ontwikkelaars haalden de module, Umber Finch, uit elkaar. In een test zonder internet stelde die 153 vragen aan Windows en maakte een rapport met 136 velden: van serienummers en netwerkinstellingen tot beveiligingssoftware. Ook telde hij vijf seconden lang toetsaans",
+  "sources": [
+    "https://casrai.org/news/claude-desktop-device-check-umber-finch-turned-off-2026",
+    "https://startupfortune.com/anthropic-admits-running-a-device-check-inside-claude-desktop/",
+    "https://cryptobriefing.com/anthropic-disables-claude-umber-finch-module/",
+    "https://phemex.com/news/article/anthropic-explains-claude-desktop-device-detection-as-antiresale-test-confirms-disabled-107828"
+  ],
+  "topic": "claude-desktop",
+  "kind": "claude-desktop",
+  "datum_iso": "2026-12-28",
+  "slug": "anthropic-zet-verborgen-apparaatcontrole-in-claude-desktop-u",
+  "tts_slug": "anthropic-zet-verborgen-apparaatcontrole-in-claude-desktop-u",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-28T05:30:26",
+  "size_kb": 11
+}
