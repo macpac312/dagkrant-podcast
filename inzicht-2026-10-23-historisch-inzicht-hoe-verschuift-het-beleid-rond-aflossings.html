@@ -8366,9 +8366,11 @@ function _readerOnClose() {
     _readerBgHistPushed = false;
     return;
   }
+  var dicht = (typeof _readerPanel !== 'undefined') ? _readerPanel : null;
   setTimeout(function() {
     var p = (typeof _readerPanel !== 'undefined') ? _readerPanel : null;
-    if (p && p.classList.contains('open')) return;
+    // Ander paneel = openReader opent meteen een artikel; dat krijgt 'open' pas een beeldje later.
+    if (p && (p !== dicht || p.classList.contains('open'))) return;
     _readerConsumeHistory();
   }, 0);
 }
@@ -9984,6 +9986,243 @@ document.addEventListener('click', function(e) {
     zoek();
   }
   window.NS_PODCAST = {hoofdstukken: hoofdstukken, tijd: tijd};
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
+})();
+
+</script>
+<script>
+/* Fotovenster bij een geopend artikel: knop "Foto's" naast Vertaal, venster links van het artikel
+   (telefoon: hele scherm). De foto's staan als <!--ns-fotos:[…]--> in het artikel (src/artikel_fotos.py);
+   zonder dat blok alleen de foto die de krant al toont. Beide indelingen, laptop en Pages. */
+(function() {
+  if (typeof document === 'undefined' || !document.querySelector || window.NS_FOTOS) return;
+  var RE = /<!--ns-fotos:([\s\S]*?)-->/, TEMPO = [4, 6, 10], SLEUTEL = 'dagkrant-foto-tempo';
+  var CSS = '#ns-ft{position:fixed;z-index:10020;display:flex;flex-direction:column;background:var(--card);color:var(--t1);border:1px solid var(--border);border-radius:12px;box-shadow:0 12px 44px rgba(0,0,0,.35);overflow:hidden;font-family:Inter,system-ui,sans-serif;outline:none}'
+    + '#ns-ft.vol{border:0;border-radius:0;padding:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) env(safe-area-inset-left,0px)}'
+    + '#ns-ft .kop{display:flex;align-items:center;gap:.6rem;padding:.5rem .5rem .5rem 1rem}#ns-ft .kop b{flex:1;font-size:.95rem;font-weight:600}#ns-ft .tel{font-size:.85rem;color:var(--t2);font-variant-numeric:tabular-nums}'
+    + '#ns-ft button{font:600 .9rem/1 inherit;font-family:inherit;color:var(--t1);background:none;border:1px solid transparent;border-radius:8px;min-width:2.75rem;min-height:2.75rem;padding:0 .6rem;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:.4rem}'
+    + '#ns-ft button:hover{background:var(--bg2)}#ns-ft button:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}#ns-ft svg{width:1.25rem;height:1.25rem;fill:currentColor;flex:none}'
+    + '#ns-ft .beeld{position:relative;flex:1;min-height:0;background:#101112;touch-action:pan-y;user-select:none;-webkit-user-select:none}'
+    + '#ns-ft .beeld img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;transition:opacity .5s}#ns-ft .beeld img.aan{opacity:1}'
+    + '#ns-ft .meld{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#c9ccce;font-size:.9rem}'
+    + '#ns-ft .loop{height:3px;background:var(--bg2)}#ns-ft .loop i{display:block;height:100%;width:0;background:var(--accent)}'
+    + '#ns-ft .tekst{padding:.75rem 1rem .25rem;font-size:1rem;line-height:1.5;height:7.2em;overflow-y:auto}#ns-ft .tekst small{display:block;font-size:.82rem;color:var(--t3);margin-top:.2rem}'
+    + '#ns-ft .knop{display:flex;align-items:center;justify-content:center;gap:.25rem;padding:.25rem .5rem .5rem}#ns-ft .knop .speel{background:var(--bg2);min-width:7.2rem}'
+    + '#ns-ft .strip{display:flex;gap:.4rem;overflow-x:auto;padding:0 1rem .8rem;scrollbar-width:thin}#ns-ft .strip button{flex:0 0 4.6rem;width:4.6rem;height:3.2rem;min-height:0;padding:0;overflow:hidden;border:2px solid transparent;border-radius:6px;opacity:.65}'
+    + '#ns-ft .strip img{width:100%;height:100%;object-fit:cover;display:block}#ns-ft .strip [aria-current]{border-color:var(--accent);opacity:1}'
+    + '#ns-ft.een .knop,#ns-ft.een .strip,#ns-ft.een .tel,#ns-ft.een .loop{display:none}'
+    + '.reader-article-body .reader-hero img{cursor:zoom-in}'
+    + '.bg-panel:not(.bg-panel-left) .bg-panel-header>div{flex-wrap:wrap}.bg-panel:not(.bg-panel-left) .bg-panel-header button{white-space:nowrap}.bg-panel:not(.bg-panel-left) .bg-panel-close{margin-left:auto}'
+    + '@media(max-height:620px){#ns-ft .strip{display:none}#ns-ft .tekst{height:4.6em}}'
+    + '@media(prefers-reduced-motion:reduce){#ns-ft .beeld img{transition:none}}';
+  var PAD = {vorige: 'M15.5 4 7 12l8.5 8 1.5-1.6L10.2 12 17 5.6z', volgende: 'M8.5 4 17 12l-8.5 8L7 18.4 13.8 12 7 5.6z',
+    pauze: 'M6 4h4v16H6zM14 4h4v16h-4z', speel: 'M7 4v16l13-8z', eerste: 'M5 4h2.4v16H5zM19 5.6 12.2 12l6.8 6.4-1.5 1.6L9 12l8.5-8z',
+    sluit: 'M6.4 5 12 10.6 17.6 5 19 6.4 13.4 12l5.6 5.6-1.4 1.4-5.6-5.6L6.4 19 5 17.6l5.6-5.6L5 6.4z'};
+  function svg(n) { return '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="' + PAD[n] + '"/></svg>'; }
+  function el(t, c, x) { var e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; }
+
+  function lees(html) {
+    var m = RE.exec(String(html || ''));
+    try {
+      return (m ? JSON.parse(m[1]) : []).filter(function(f) { return f && /^https?:\/\//i.test(f.src || ''); });
+    } catch (e) { return []; }
+  }
+
+  var v = null;  // het open venster
+  function sluit(terug) {
+    if (!v) return;
+    var w = v; v = null;
+    cancelAnimationFrame(w.raf); clearTimeout(w.laadt);
+    if (w.ro) w.ro.disconnect();
+    window.removeEventListener('resize', w.plaats);
+    document.removeEventListener('keydown', w.toets, true);
+    w.el.remove();
+    if (w.knop) { w.knop.setAttribute('aria-expanded', 'false'); if (w.knop.isConnected && terug !== 'stil') w.knop.focus({preventScroll: true}); }
+    // Eigen stap in de geschiedenis (telefoon) weer opruimen, zonder het artikel te sluiten.
+    if (w.stap && terug !== 'terug') { slik = window._readerIgnorePop = true; setTimeout(function() { slik = false; }, 600); history.back(); }
+  }
+  var slik = false;
+  // Het artikel luistert ook naar Terug; met _readerIgnorePop slaat het precies één keer over.
+  window.addEventListener('popstate', function() {
+    if (slik) { slik = false; return; }
+    if (v && v.stap) sluit('terug');
+  });
+
+  function open(paneel, fotos, knop, start) {
+    sluit('stil');
+    fotos = fotos.slice();
+    var box = el('div'), nu = -1, speelt = false, klaar = false, sinds = 0, deel = 0;
+    var tempo = 6; try { tempo = parseInt(localStorage.getItem(SLEUTEL), 10) || 6; } catch (e) {}
+    if (TEMPO.indexOf(tempo) < 0) tempo = 6;
+    box.id = 'ns-ft'; box.tabIndex = -1; box.setAttribute('role', 'dialog'); box.setAttribute('aria-label', 'Foto\'s bij het artikel');
+    box.innerHTML = '<div class="kop"><b>Foto\'s bij dit artikel</b><span class="tel"></span><button type="button" data-d="sluit" aria-label="Fotovenster sluiten" title="Sluiten (Esc)">' + svg('sluit') + '</button></div>'
+      + '<div class="beeld"><div class="meld">Foto laden…</div><img alt=""><img alt=""></div><div class="loop"><i></i></div><div class="tekst" aria-live="off"><span></span><small></small></div>'
+      + '<div class="knop"><button type="button" data-d="eerste" aria-label="Naar de eerste foto" title="Eerste foto (Home)">' + svg('eerste') + '</button><button type="button" data-d="vorige" aria-label="Vorige foto" title="Vorige (←)">' + svg('vorige') + '</button>'
+      + '<button type="button" class="speel" data-d="speel"></button><button type="button" data-d="volgende" aria-label="Volgende foto" title="Volgende (→)">' + svg('volgende') + '</button><button type="button" data-d="tempo" title="Seconden per foto"></button></div><div class="strip"></div>';
+    var q = function(s) { return box.querySelector(s); }, imgs = box.querySelectorAll('.beeld img'), strip = q('.strip'), meld = q('.meld'), balk = q('.loop i');
+
+    function onderschrift(f) {
+      // Artikel vertaald? Dan staan de vertaalde onderschriften in het artikel (zie bind()).
+      var p = paneel.querySelector('.ns-ft-tekst [data-i="' + f.i + '"]');
+      return (p ? p.textContent : f.tekst) || '';
+    }
+    function tekst() {
+      var f = fotos[nu]; if (!f) return;
+      var o = onderschrift(f);
+      q('.tekst span').textContent = o || 'Geen onderschrift bij de bron.';
+      q('.tekst span').style.color = o ? '' : 'var(--t3)';
+      q('.tekst small').textContent = f.maker || '';
+      q('.tel').textContent = (nu + 1) + ' van ' + fotos.length;
+    }
+    function knoppen() {
+      var b = q('.speel'); b.innerHTML = svg(speelt ? 'pauze' : 'speel') + '<span>' + (speelt ? 'Pauze' : 'Afspelen') + '</span>'; b.title = (speelt ? 'Pauze' : 'Afspelen') + ' (spatie)';
+      var t = q('[data-d="tempo"]'); t.textContent = tempo + ' s'; t.setAttribute('aria-label', tempo + ' seconden per foto, tik om te wijzigen');
+      box.classList.toggle('een', fotos.length < 2);
+    }
+    function duimen() {
+      strip.textContent = '';
+      fotos.forEach(function(f, i) {
+        var b = el('button'), m = el('img'); b.type = 'button'; b.setAttribute('aria-label', 'Foto ' + (i + 1));
+        m.alt = ''; m.loading = 'lazy'; m.referrerPolicy = 'no-referrer-when-downgrade'; m.src = f.src;
+        b.appendChild(m); b.addEventListener('click', function() { naar(fotos.indexOf(f)); }); strip.appendChild(b);
+      });
+    }
+    function weg(f) {  // foto laadt niet (meer) bij de bron
+      var i = fotos.indexOf(f); if (i < 0 || !v || v.el !== box) return;
+      if (fotos.length === 1) { meld.textContent = 'De bron geeft deze foto niet door.'; meld.hidden = false; return; }
+      fotos.splice(i, 1); duimen(); knoppen();
+      nu = -1; naar(i % fotos.length);
+    }
+    function naar(i) {
+      if (!fotos.length) return;
+      i = (i + fotos.length) % fotos.length;
+      if (i === nu) return;
+      nu = i; klaar = false; deel = 0; balk.style.width = '0';
+      var f = fotos[i], voor = imgs[0].classList.contains('aan') ? imgs[1] : imgs[0], oud = voor === imgs[0] ? imgs[1] : imgs[0];
+      tekst(); q('.tekst').scrollTop = 0;
+      Array.prototype.forEach.call(strip.children, function(b, j) {
+        if (j === i) { b.setAttribute('aria-current', 'true'); strip.scrollTo({left: b.offsetLeft - strip.offsetLeft - strip.clientWidth / 2 + b.offsetWidth / 2, behavior: 'smooth'}); } else b.removeAttribute('aria-current');
+      });
+      clearTimeout(v && v.laadt);
+      if (v) v.laadt = setTimeout(function() { if (!klaar && fotos[nu] === f) { oud.classList.remove('aan'); meld.textContent = 'Foto laden…'; meld.hidden = false; } }, 350);
+      var laad = new Image(); laad.referrerPolicy = 'no-referrer-when-downgrade';
+      laad.onload = function() {
+        if (fotos[nu] !== f || !v || v.el !== box) return;
+        voor.referrerPolicy = 'no-referrer-when-downgrade'; voor.src = f.src; voor.alt = onderschrift(f);
+        voor.classList.add('aan'); oud.classList.remove('aan'); oud.alt = ''; meld.hidden = true; klaar = true; sinds = performance.now();
+        var n = fotos[(nu + 1) % fotos.length]; if (n !== f) { var p = new Image(); p.referrerPolicy = laad.referrerPolicy; p.src = n.src; }
+      };
+      laad.onerror = function() { weg(f); };
+      laad.src = f.src;
+    }
+    function speel(aan) { speelt = aan && fotos.length > 1; sinds = performance.now(); knoppen(); }
+    function tik(t) {
+      if (!v || v.el !== box) return;
+      if (!paneel.isConnected || !paneel.classList.contains('open')) { sluit('stil'); return; }
+      if (speelt && klaar && !document.hidden) {
+        deel += Math.min(250, Math.max(0, t - sinds)) / (tempo * 1000); balk.style.width = Math.min(100, deel * 100) + '%';
+        if (deel >= 1) naar(nu + 1);
+      }
+      sinds = t; v.raf = requestAnimationFrame(tik);
+    }
+    function doe(d) {
+      if (d === 'sluit') sluit();
+      else if (d === 'vorige') naar(nu - 1);
+      else if (d === 'volgende') naar(nu + 1);
+      else if (d === 'eerste') naar(0);
+      else if (d === 'speel') speel(!speelt);
+      else if (d === 'tempo') { tempo = TEMPO[(TEMPO.indexOf(tempo) + 1) % TEMPO.length]; try { localStorage.setItem(SLEUTEL, tempo); } catch (e) {} deel = 0; knoppen(); }
+    }
+    function toets(e) {
+      if (e.ctrlKey || e.metaKey || e.altKey) return;
+      if (/^(INPUT|TEXTAREA|SELECT)$/.test((e.target || {}).tagName || '')) return;
+      var d = {Escape: 'sluit', ArrowLeft: 'vorige', ArrowRight: 'volgende', Home: 'eerste'}[e.key];
+      if (e.key === ' ' && box.contains(e.target) && e.target.tagName !== 'BUTTON') d = 'speel';
+      if (!d) return;
+      e.preventDefault(); e.stopPropagation(); doe(d);
+    }
+    // Links van het artikel; is daar geen ruimte (telefoon), dan het hele scherm.
+    function plaats() {
+      var links = window.innerWidth - paneel.offsetWidth, vol = links < 320, s = box.style;
+      box.classList.toggle('vol', vol);
+      s.top = s.bottom = s.left = vol ? '0' : '1rem'; s.right = vol ? '0' : 'auto'; s.width = vol ? 'auto' : (links - 32) + 'px';
+    }
+    box.addEventListener('click', function(e) { e.stopPropagation(); var b = e.target.closest('[data-d]'); if (b) doe(b.getAttribute('data-d')); });
+    var x0 = null, y0 = 0, vlak = q('.beeld');
+    vlak.addEventListener('touchstart', function(e) { x0 = e.touches.length === 1 ? e.touches[0].clientX : null; y0 = e.touches[0].clientY; }, {passive: true});
+    vlak.addEventListener('touchend', function(e) {
+      if (x0 === null) return;
+      var dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0; x0 = null;
+      if (Math.abs(dx) > 45 && Math.abs(dx) > 1.3 * Math.abs(dy)) naar(nu + (dx < 0 ? 1 : -1));
+    }, {passive: true});
+
+    v = {el: box, knop: knop, plaats: plaats, toets: toets, raf: 0, laadt: 0, tekst: tekst, stap: false};
+    plaats(); document.body.appendChild(box);
+    window.addEventListener('resize', plaats);
+    if (window.ResizeObserver) { v.ro = new ResizeObserver(plaats); v.ro.observe(paneel); }
+    document.addEventListener('keydown', toets, true);
+    if (box.classList.contains('vol')) { try { history.pushState({nsFoto: 1}, ''); v.stap = window._readerIgnorePop = true; } catch (e) {} }
+    if (knop) knop.setAttribute('aria-expanded', 'true');
+    var stil = false; try { stil = matchMedia('(prefers-reduced-motion:reduce)').matches; } catch (e) {}
+    duimen(); speel(!stil); naar(start || 0); box.focus({preventScroll: true});
+    v.raf = requestAnimationFrame(tik);
+  }
+
+  function bind(p) {
+    var kop = p.querySelector('.bg-panel-header'), body = p.querySelector('.reader-article-body'), vert = p.querySelector('.reader-translate-btn');
+    if (!kop || !vert) return;
+    var b = p.querySelector('.ns-ft-knop');
+    if (!b) {
+      b = el('button', 'ns-ft-knop', '🖼 Foto\'s'); b.type = 'button'; b.disabled = true; b.style.cssText = vert.style.cssText; b.style.opacity = '.4';
+      b.title = 'Foto\'s bij dit artikel'; b.setAttribute('aria-haspopup', 'dialog'); b.setAttribute('aria-expanded', 'false');
+      b.addEventListener('click', function(e) { e.stopPropagation(); if (v && v.knop === b) sluit(); else if (p._nsFotos && p._nsFotos.length) open(p, p._nsFotos, b, 0); });
+      vert.parentNode.insertBefore(b, vert.nextSibling);
+    }
+    if (p._nsFotos || !p.querySelector('.reader-kicker') || !body) return;
+    var html = window._readerOrigHtml || body.innerHTML, fotos = lees(html), hero = body.querySelector('.reader-hero img');
+    if (!fotos.length && hero && hero.src) {
+      var cap = body.querySelector('.reader-hero figcaption');
+      fotos = [{src: hero.src, tekst: cap ? cap.textContent : '', maker: ''}];
+    }
+    if (!fotos.length) {
+      var c = Array.prototype.filter.call(document.querySelectorAll('.hero-article,.article-card'), function(k) { return k.getAttribute('data-reader-url') === window._readerCurUrl; })[0], m = c && c.querySelector('img');
+      if (m && /^https?:/.test(m.currentSrc || m.src)) fotos = [{src: m.currentSrc || m.src, tekst: '', maker: ''}];
+    }
+    fotos.forEach(function(f, i) { f.i = i; });
+    p._nsFotos = fotos;
+    if (!fotos.length) { b.title = 'Geen foto\'s bij dit artikel'; return; }
+    b.disabled = false; b.style.opacity = '1'; b.textContent = '🖼 Foto\'s (' + fotos.length + ')';
+    // Onderschriften onzichtbaar onder het artikel: Vertaal NL neemt ze dan vanzelf mee.
+    if (window._readerOrigHtml && fotos.some(function(f) { return f.tekst; })) {
+      var blok = el('div', 'ns-ft-tekst'); blok.hidden = true;
+      fotos.forEach(function(f) { if (f.tekst) { var t = el('p', '', f.tekst); t.setAttribute('data-i', f.i); blok.appendChild(t); } });
+      window._readerOrigHtml = window._readerOrigHtml.replace(RE, '') + blok.outerHTML; body.appendChild(blok);
+    }
+    // Na vertalen of terugzetten: onderschrift in het open venster meenemen.
+    new MutationObserver(function() { if (v && v.knop === b) v.tekst(); }).observe(body, {childList: true});
+    body.addEventListener('click', function(e) {
+      var h = e.target.closest && e.target.closest('.reader-hero img'); if (!h) return;
+      e.stopPropagation(); open(p, p._nsFotos, b, 0);
+    });
+  }
+  function start() {
+    if (!document.querySelector('.masthead') || !window.MutationObserver) return;
+    var s = el('style'); s.textContent = CSS; document.head.appendChild(s);
+    var t = 0, gezien = [];
+    function kijk() {
+      t = 0;
+      Array.prototype.forEach.call(document.querySelectorAll('body > .bg-panel:not(.bg-panel-left)'), function(p) {
+        if (gezien.indexOf(p) < 0) {
+          gezien = gezien.slice(-4).concat(p);
+          var inner = p.querySelector('.reader-inner');
+          if (inner) new MutationObserver(function() { bind(p); }).observe(inner, {childList: true});
+        }
+        bind(p);
+      });
+    }
+    new MutationObserver(function() { if (!t) t = setTimeout(kijk, 40); }).observe(document.body, {childList: true});
+  }
+  window.NS_FOTOS = {lees: lees, open: open, sluit: sluit};
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
 })();
 
