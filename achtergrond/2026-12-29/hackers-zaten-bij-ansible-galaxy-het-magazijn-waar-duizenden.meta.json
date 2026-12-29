@@ -1,0 +1,16 @@
+{
+  "title": "Hackers zaten bij Ansible Galaxy, het magazijn waar duizenden bedrijven code vandaan halen",
+  "summary": "De inbraak was al op 7 december. Sinds de ontdekking is de site offline.\n\nEen aanvaller is binnengedrongen bij Ansible Galaxy, een openbaar magazijn met kant-en-klare code om servers en netwerken te beheren. Beveiligingsbedrijf Lava ontdekte dat op 26 december en meldde het aan eigenaar Red Hat. Sindsdien is de site offline. Maandag bevestigde het team achter Ansible een 'beveiligingsincident'.\n\nDe aanval was volgens Lava al op 7 december, via een lek dat nog niemand kende. Bedrijven die sindsdi",
+  "sources": [
+    "https://lava.security/blog/ansible-galaxy-compromise"
+  ],
+  "topic": "aitech",
+  "kind": "aitech",
+  "datum_iso": "2026-12-29",
+  "slug": "hackers-zaten-bij-ansible-galaxy-het-magazijn-waar-duizenden",
+  "tts_slug": "hackers-zaten-bij-ansible-galaxy-het-magazijn-waar-duizenden",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-29T05:26:08",
+  "size_kb": 13
+}

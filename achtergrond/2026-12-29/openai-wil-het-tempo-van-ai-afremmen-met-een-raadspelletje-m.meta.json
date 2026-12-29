@@ -1,0 +1,16 @@
+{
+  "title": "OpenAI wil het tempo van AI afremmen met een raadspelletje, maar de maat klopt niet altijd",
+  "summary": "Een model dat het volgende woord beter raadt, is meestal slimmer. Meestal.\n\nHoe goed kan een AI-model raden welk woord er volgt? Dat getal, perplexity, wil OpenAI gebruiken om de ontwikkeling van AI te begrenzen. Hoofdwetenschapper Jakub Pachocki stelde in november voor dat bedrijven samen een grens afspreken. Hoe lager de score, hoe minder het model wordt verrast.\n\nOpenAI maakte daarvoor jaren aan interne metingen openbaar. Onder de 0,8 werden modellen opeens sterk in hacken en wiskunde, zegt P",
+  "sources": [
+    "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+  ],
+  "topic": "aitech",
+  "kind": "aitech",
+  "datum_iso": "2026-12-29",
+  "slug": "openai-wil-het-tempo-van-ai-afremmen-met-een-raadspelletje-m",
+  "tts_slug": "openai-wil-het-tempo-van-ai-afremmen-met-een-raadspelletje-m",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-29T05:26:08",
+  "size_kb": 6
+}

@@ -1,0 +1,19 @@
+{
+  "title": "Verborgen controle echt weg uit Claude Desktop, bevestigen onderzoekers",
+  "summary": "Versie 20.3155.2 bevat de module Umber Finch niet meer. Hoe Anthropic de gegevens gebruikte, blijft onbekend.\n\nDe verborgen apparaatcontrole Umber Finch zit niet meer in Claude Desktop. Onderzoekers van LiteLoaderCC doorzochten de nieuwe versie, 20.3155.2, voor macOS en Windows. Het bestand is weg en de code die het aanriep ook. Alleen twee onschuldige restjes tekst bleven staan.\n\nAnthropic zette de module uit na kritiek van gebruikers. Volgens medewerker Addy Osmani draaide die op een deel van ",
+  "sources": [
+    "https://www.unite.ai/nl/liteloadercc-verifies-umber-finch-removal-from-claude-desktop/",
+    "https://siliconangle.com/2026/12/28/anthropic-removes-claude-desktop-module-that-collected-user-device-data/",
+    "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/",
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOR1JCVVhMLW5lMGk0QnRodkJPUnE4Zl90WlIyUG5MV2k2eUktRVEySTVjcmNGQXI0bFk0QjN2WURWMlhad0ZYUGtjblpHR3BEam9DdlRLazdwNFNENjlRaHlnR3dKRnZiM0NlQjcxWjRwQ0Y4TzhvUUdvLXg5T25QVHJvemZtOHJJVFBv?oc=5"
+  ],
+  "topic": "claude-desktop",
+  "kind": "claude-desktop",
+  "datum_iso": "2026-12-29",
+  "slug": "verborgen-controle-echt-weg-uit-claude-desktop-bevestigen-on",
+  "tts_slug": "verborgen-controle-echt-weg-uit-claude-desktop-bevestigen-on",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-29T05:26:08",
+  "size_kb": 13
+}

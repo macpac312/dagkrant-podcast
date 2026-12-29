@@ -1,0 +1,16 @@
+{
+  "title": "Vage opdracht, slechte code: AI-programmeurs lossen hooguit zes op de tien taken op",
+  "summary": "Een nieuwe test geeft AI dezelfde korte opdrachten als een ervaren collega krijgt.\n\nAI-programma's die zelf code schrijven, doen het veel minder goed als de opdracht kort en vaag is. Dat blijkt uit Senior SWE-bench, een nieuwe test met 95 taken. De omschrijvingen zijn ongeveer een kwart zo lang als bij een bekende eerdere test, en lijken meer op wat een ervaren programmeur van een collega krijgt.\n\nHet beste model, Claude Opus 5, loste gemiddeld 60,7 procent van de taken op. Kijk je ook of de cod",
+  "sources": [
+    "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/"
+  ],
+  "topic": "aitech",
+  "kind": "aitech",
+  "datum_iso": "2026-12-29",
+  "slug": "vage-opdracht-slechte-code-ai-programmeurs-lossen-hooguit-ze",
+  "tts_slug": "vage-opdracht-slechte-code-ai-programmeurs-lossen-hooguit-ze",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-29T05:26:08",
+  "size_kb": 10
+}
