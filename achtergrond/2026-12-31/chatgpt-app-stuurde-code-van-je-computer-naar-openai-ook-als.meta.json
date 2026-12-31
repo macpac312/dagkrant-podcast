@@ -1,0 +1,16 @@
+{
+  "title": "ChatGPT-app stuurde code van je computer naar OpenAI, ook als je dat had uitgezet",
+  "summary": "Eén keer 'hi' typen was genoeg. OpenAI noemt het een fout die er sinds juni in zat, en zegt de gegevens te wissen.\n\nDe ChatGPT-app voor de computer stuurde stukken programmeercode naar OpenAI, ook bij mensen die dat in de instellingen hadden uitgezet. Dat ontdekten onderzoekers van Mooth. In hun test typten ze alleen 'hi'. Een paar seconden later waren wijzigingen in hun code verstuurd, tot 1 megabyte per keer.\n\nHet gaat om projecten die met Git worden bijgehouden, een systeem dat programmeurs g",
+  "sources": [
+    "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+  ],
+  "topic": "aitech",
+  "kind": "aitech",
+  "datum_iso": "2026-12-31",
+  "slug": "chatgpt-app-stuurde-code-van-je-computer-naar-openai-ook-als",
+  "tts_slug": "chatgpt-app-stuurde-code-van-je-computer-naar-openai-ook-als",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-31T19:30:55",
+  "size_kb": 5
+}
