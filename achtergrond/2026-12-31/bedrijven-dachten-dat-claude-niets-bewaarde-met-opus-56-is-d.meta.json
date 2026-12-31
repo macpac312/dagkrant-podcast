@@ -1,0 +1,16 @@
+{
+  "title": "Bedrijven dachten dat Claude niets bewaarde. Met Opus 5.6 is dat nu dertig dagen",
+  "summary": "Anthropic wil zo spionage en afpersing kunnen herkennen. Wie de gewone app gebruikt, merkt er niets van.\n\nAnthropic bewaart vragen en antwoorden bij Claude Opus 5.6 voortaan dertig dagen. Dat geldt ook voor bedrijven die hadden afgesproken dat er niets bewaard wordt. Het maakt niet uit of ze Claude gebruiken via Claude Code, Amazon, Google of Microsoft.\n\nSommige aanvallen zie je volgens Anthropic pas als je veel verzoeken naast elkaar legt. Na dertig dagen worden de gegevens gewist, tenzij er ee",
+  "sources": [
+    "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/"
+  ],
+  "topic": "claude-desktop",
+  "kind": "claude-desktop",
+  "datum_iso": "2026-12-31",
+  "slug": "bedrijven-dachten-dat-claude-niets-bewaarde-met-opus-56-is-d",
+  "tts_slug": "bedrijven-dachten-dat-claude-niets-bewaarde-met-opus-56-is-d",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2026-12-31T05:29:38",
+  "size_kb": 5
+}
