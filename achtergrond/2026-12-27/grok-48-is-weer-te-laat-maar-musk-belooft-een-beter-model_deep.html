@@ -1,0 +1,198 @@
+<ul class="bg-bullets">
+<li>Het 3,6-biljoenmodel is vooral bedoeld als leraar, niet als product voor gebruikers.</li>
+<li>Lussen besparen parameters, maar elke extra ronde kost opnieuw rekenwerk.</li>
+<li>Eén trainingsronde van twintig dagen vertegenwoordigt ruwweg een half miljard dollar aan verhuurwaarde.</li>
+<li>Grok 4.8 is daarmee eerder een tussenstation dan een eindpunt.</li>
+</ul>
+<div class="ns-deep-verschil">
+  <div class="ns-deep-verschil-title">🔬 Wat deze deep dive toevoegt</div>
+  <ul>
+    <li>Waarom het 3,6-biljoenmodel een leraar is en geen product</li>
+    <li>Wat onderzoek zegt over de grenzen van looped modellen</li>
+    <li>Een eigen rekensom: wat Groks training aan huurinkomsten kost</li>
+  </ul>
+</div>
+
+<h5>Wat het artikel niet vertelt</h5>
+<p>Het grote vervolgmodel is waarschijnlijk niet het product waar gebruikers op wachten. Musk noemde de 3,6-biljoenversie volgens <a href="https://opentools.ai/news/spacexai-grok-4-8-1-8t-looped-model-3-6t-teacher-training" target="_blank" rel="noopener">OpenTools, 26 december 2026</a> "too big to serve efficiently", maar wel "a great teacher / RL evaluator". Het moet dus kleinere modellen voeden en beoordelen. Of het publiek het ooit te zien krijgt, is niet bekendgemaakt.</p>
+<p>Ook de vergelijkingsbasis ontbreekt. "Veel beter" slaat op een eigen model dat nooit is uitgebracht. Het laatste model dat buitenstaanders wél konden meten, is Grok 4.7 uit september. Dat scoorde 34 op de Intelligence Index van Artificial Analysis, onder modellen van Meta, Kimi en DeepSeek, meldt <a href="https://gigazine.net/gsc_news/en/20261225-grok-4-8-looped-model/" target="_blank" rel="noopener">Gigazine, 25 december 2026</a>. Op de index voor programmeeragenten bleef het met 42 punten ver achter bij Anthropic, Google en OpenAI. Grok 4.8 moet dus een fors gat dichten.</p>
+<p>Dat omvang dat gat niet vanzelf dicht, zei Musk zelf. Het model van 1,7 biljoen versloeg volgens hem een eigen model van 2,5 biljoen "by a significant margin" (<a href="https://finance.yahoo.com/technology/ai/articles/musk-signs-suggest-grok-4-210455314.html" target="_blank" rel="noopener">Yahoo Finance, 20 december 2026</a>). Parameters tellen zegt dus weinig. Prijs, toegang, testresultaten en het lot van Grok 4.9 zijn intussen nog open, schrijft <a href="https://www.latintimes.com/elon-musk-grok-4-8-1-8-trillion-model-603465" target="_blank" rel="noopener">Latin Times, 26 december 2026</a>.</p>
+
+<div class="bg-inline-viz">
+<table style="font-size:.82rem;width:100%;border-collapse:collapse">
+  <thead><tr style="border-bottom:1px solid var(--border)">
+    <th style="text-align:left;padding:.3rem .5rem">Model</th>
+    <th style="text-align:left;padding:.3rem .5rem">Rol</th>
+    <th style="text-align:left;padding:.3rem .5rem">Extern getest</th>
+  </tr></thead>
+  <tbody>
+    <tr><td style="padding:.25rem .5rem">Grok 4.7</td><td style="padding:.25rem .5rem">Huidig product</td><td style="padding:.25rem .5rem">Ja: 34 punten</td></tr>
+    <tr><td style="padding:.25rem .5rem">2,5 biljoen</td><td style="padding:.25rem .5rem">Intern, verslagen door 1,7</td><td style="padding:.25rem .5rem">Nee</td></tr>
+    <tr><td style="padding:.25rem .5rem">1,7 biljoen</td><td style="padding:.25rem .5rem">Vervangen kandidaat</td><td style="padding:.25rem .5rem">Nee</td></tr>
+    <tr><td style="padding:.25rem .5rem">1,8 biljoen, looped</td><td style="padding:.25rem .5rem">Wordt Grok 4.8</td><td style="padding:.25rem .5rem">Nee</td></tr>
+    <tr><td style="padding:.25rem .5rem">3,6 biljoen, looped</td><td style="padding:.25rem .5rem">Leraar en beoordelaar</td><td style="padding:.25rem .5rem">Nee, nog in training</td></tr>
+  </tbody>
+</table>
+<p style="font-size:.7rem;color:var(--t3);margin-top:.3rem">Alleen het oudste model op deze lijst is onafhankelijk gemeten.</p>
+</div>
+
+<h5>Historisch precedent</h5>
+<p>De eerste casus is van Musk zelf. Grok 3 was beloofd voor eind 2024, maar ontbrak begin januari nog, noteerde <a href="https://techcrunch.com/2025/01/02/xais-next-gen-grok-model-didnt-arrive-on-time-adding-to-a-trend" target="_blank" rel="noopener">TechCrunch, 2 januari 2025</a>. Het verscheen in februari 2025, zo'n zeven weken te laat. De les is dat het uitstel destijds zelf snel vergeten was. Wat bleef hangen, was de vraag hoe goed het model werkelijk presteerde.</p>
+<p>De tweede casus is Claude 3.5 Opus. Anthropic kondigde het aan voor eind 2024 en haalde het daarna uit de documentatie. Volgens een door TechCrunch aangehaald rapport van SemiAnalysis was de training voltooid, maar was uitbrengen economisch onzinnig. Een groot model kan dus slagen als gereedschap en toch sneuvelen als product.</p>
+<p>De derde casus is de waarschuwing. Meta presenteerde Llama 4 Behemoth in 2025 eveneens als leraar voor kleinere modellen. De lancering schoof van april naar juni en werd daarna opnieuw uitgesteld (<a href="https://www.techrepublic.com/article/news-meta-llama-4-behemoth-delay/" target="_blank" rel="noopener">TechRepublic, mei 2025</a>). De kleinere Llama 4-modellen, die er al mee waren getraind, stelden ondertussen teleur. Een indrukwekkende leraar garandeert geen goede leerling.</p>
+
+<div class="ns-viz"><div class="ns-viz-title">⏱ Grote modellen die anders uitpakten</div>
+<div class="ns-viz-timeline">
+  <div class="ns-viz-timeline-item"><div class="ns-viz-timeline-date">eind 2024</div><div>Claude 3.5 Opus blijft uit, ondanks aankondiging in juni</div></div>
+  <div class="ns-viz-timeline-item"><div class="ns-viz-timeline-date">feb 2025</div><div>Grok 3 verschijnt, ongeveer zeven weken na de belofte</div></div>
+  <div class="ns-viz-timeline-item"><div class="ns-viz-timeline-date">mei 2025</div><div>Meta stelt leraarmodel Behemoth opnieuw uit</div></div>
+  <div class="ns-viz-timeline-item"><div class="ns-viz-timeline-date">sep 2026</div><div>Grok 4.7 verschijnt en blijft achter op ranglijsten</div></div>
+  <div class="ns-viz-timeline-item"><div class="ns-viz-timeline-date">24 dec 2026</div><div>Musk wisselt het model achter Grok 4.8</div></div>
+</div></div>
+
+<h5>Mechanisme onder de motorkap</h5>
+<p>Een looped model leest een vraag en stuurt de tussenstand nogmaals door dezelfde lagen. Het bekendste open onderzoek hiernaar is <a href="https://arxiv.org/html/2510.25741v2" target="_blank" rel="noopener">Ouro, november 2025</a>. Daarin evenaarden modellen van 1,4 en 2,6 miljard parameters op de meeste tests gewone modellen van 4 en 8 miljard. De winst zit niet in meer kennis: beide typen slaan ongeveer 2 bits per parameter op. Een looped model combineert beter wat het al weet.</p>
+<p>Daar staat een rekening tegenover. Wie lagen twee keer doorloopt, betaalt dat rekenwerk ook twee keer, bij elk antwoord opnieuw. Voor het 3,6-biljoenmodel noemt OpenTools, op gezag van MLQ, een lus van twee rondes. Voor Grok 4.8 is het aantal niet bekendgemaakt. Het verklaart wel waarom een groot looped model beter als leraar dient: dan draait het intern, niet voor miljoenen gebruikers tegelijk.</p>
+
+<div class="ns-viz ns-viz-mech" data-autoplay="0">
+<div class="ns-viz-title">🔬 Van lus naar leerling</div>
+<div class="ns-viz-mech-subtitle">Hoe een te groot model toch bij gebruikers kan belanden</div>
+<div class="ns-viz-mech-pills">
+  <button class="ns-viz-mech-pill active" data-fase="0"><span class="num">1</span><span class="label">Lus</span></button>
+  <button class="ns-viz-mech-pill" data-fase="1"><span class="num">2</span><span class="label">Versterking</span></button>
+  <button class="ns-viz-mech-pill" data-fase="2"><span class="num">3</span><span class="label">Leraar</span></button>
+  <button class="ns-viz-mech-pill" data-fase="3"><span class="num">4</span><span class="label">Leerling</span></button>
+</div>
+<div class="ns-viz-mech-stages">
+  <div class="ns-viz-mech-fase active" data-fase="0">
+    <div class="ns-viz-mech-illu"><svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg">
+      <defs><marker id="lus-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker></defs>
+      <text x="35" y="118" text-anchor="middle" font-size="12" fill="#7c3aed">Vraag</text>
+      <line x1="58" y1="114" x2="96" y2="114" stroke="#7c3aed" stroke-width="2.5" marker-end="url(#lus-a)"/>
+      <rect x="102" y="82" width="26" height="64" rx="5" fill="#a78bfa"/>
+      <rect x="134" y="82" width="26" height="64" rx="5" fill="#a78bfa"/>
+      <rect x="166" y="82" width="26" height="64" rx="5" fill="#a78bfa"/>
+      <path d="M 192 80 C 192 28, 102 28, 108 76" stroke="#7c3aed" stroke-width="3" fill="none" marker-end="url(#lus-a)"/>
+      <text x="148" y="30" text-anchor="middle" font-size="12" font-weight="700" fill="#7c3aed">nog een ronde</text>
+      <line x1="196" y1="114" x2="236" y2="114" stroke="#7c3aed" stroke-width="2.5" marker-end="url(#lus-a)"/>
+      <text x="276" y="118" text-anchor="middle" font-size="12" fill="#7c3aed">Antwoord</text>
+      <text x="148" y="170" text-anchor="middle" font-size="11" fill="#78716c">dezelfde lagen, dezelfde gewichten</text>
+    </svg></div>
+    <div class="ns-viz-mech-info">
+      <h6>Lus</h6>
+      <p class="korte">Het model stuurt zijn tussenstand opnieuw door dezelfde lagen.</p>
+      <p class="uitleg">De rekendiepte groeit, het aantal gewichten niet. In het Ouro-onderzoek leverde dat twee tot drie keer meer prestatie per parameter op. Dat gebeurde bij modellen die honderden keren kleiner zijn dan Grok.</p>
+      <a class="ns-viz-mech-bron" href="https://arxiv.org/html/2510.25741v2" target="_blank">📖 Ouro, arXiv ↗</a>
+    </div>
+  </div>
+  <div class="ns-viz-mech-fase" data-fase="1">
+    <div class="ns-viz-mech-illu"><svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg">
+      <line x1="40" y1="165" x2="285" y2="165" stroke="#a78bfa" stroke-width="2"/>
+      <line x1="40" y1="165" x2="40" y2="30" stroke="#a78bfa" stroke-width="2"/>
+      <path d="M 45 155 C 90 100, 120 85, 185 65" stroke="#7c3aed" stroke-width="4" fill="none"/>
+      <path d="M 185 65 C 220 55, 250 50, 280 47" stroke="#7c3aed" stroke-width="3" stroke-dasharray="6 5" fill="none"/>
+      <circle cx="185" cy="65" r="8" fill="#7c3aed"/>
+      <text x="185" y="45" text-anchor="middle" font-size="12" font-weight="700" fill="#7c3aed">bèta</text>
+      <text x="250" y="80" text-anchor="middle" font-size="11" fill="#78716c">nog onbekend</text>
+      <text x="162" y="185" text-anchor="middle" font-size="11" fill="#78716c">oefentijd met beloning</text>
+    </svg></div>
+    <div class="ns-viz-mech-info">
+      <h6>Versterking</h6>
+      <p class="korte">Het model oefent opgaven en krijgt een beloning voor goede antwoorden.</p>
+      <p class="uitleg">Hier zit Grok 4.8 nu. Volgens Musk stijgen de resultaten nog. Een bèta is dan een momentopname: bruikbaar, maar uitgebracht voordat de curve zichtbaar afvlakt. De schets toont het principe, geen gemeten waarden.</p>
+    </div>
+  </div>
+  <div class="ns-viz-mech-fase" data-fase="2">
+    <div class="ns-viz-mech-illu"><svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg">
+      <rect x="30" y="25" width="120" height="145" rx="10" fill="#7c3aed"/>
+      <g fill="#a78bfa"><rect x="44" y="42" width="92" height="16" rx="3"/><rect x="44" y="66" width="92" height="16" rx="3"/><rect x="44" y="90" width="92" height="16" rx="3"/></g>
+      <text x="90" y="135" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">3,6 biljoen</text>
+      <text x="90" y="153" text-anchor="middle" font-size="11" fill="#fff">leraar</text>
+      <rect x="200" y="45" width="85" height="105" rx="5" fill="#fff" stroke="#7c3aed" stroke-width="2"/>
+      <path d="M 212 70 l 6 7 l 11 -14" stroke="#16a34a" stroke-width="3" fill="none"/>
+      <path d="M 212 100 l 6 7 l 11 -14" stroke="#16a34a" stroke-width="3" fill="none"/>
+      <path d="M 213 122 l 13 13 M 226 122 l -13 13" stroke="#dc2626" stroke-width="3"/>
+      <g stroke="#a78bfa" stroke-width="3"><line x1="238" y1="71" x2="273" y2="71"/><line x1="238" y1="101" x2="273" y2="101"/><line x1="238" y1="129" x2="273" y2="129"/></g>
+      <line x1="153" y1="97" x2="196" y2="97" stroke="#7c3aed" stroke-width="2.5"/>
+    </svg></div>
+    <div class="ns-viz-mech-info">
+      <h6>Leraar</h6>
+      <p class="korte">Het grootste model maakt voorbeelden en beoordeelt het werk van kleinere modellen.</p>
+      <p class="uitleg">De training is op 24 december begonnen en duurt volgens Musk ongeveer twintig dagen. Op zijn vroegst is de leraar dus medio januari klaar, na de beloofde bèta van Grok 4.8.</p>
+      <a class="ns-viz-mech-bron" href="https://opentools.ai/news/spacexai-grok-4-8-1-8t-looped-model-3-6t-teacher-training" target="_blank">📖 OpenTools ↗</a>
+    </div>
+  </div>
+  <div class="ns-viz-mech-fase" data-fase="3">
+    <div class="ns-viz-mech-illu"><svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg">
+      <rect x="25" y="65" width="80" height="80" rx="9" fill="#7c3aed"/>
+      <text x="65" y="102" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">Kleiner</text>
+      <text x="65" y="118" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">model</text>
+      <g stroke="#a78bfa" stroke-width="2.5"><line x1="108" y1="90" x2="205" y2="48"/><line x1="108" y1="105" x2="205" y2="105"/><line x1="108" y1="120" x2="205" y2="162"/></g>
+      <g fill="#fff" stroke="#7c3aed" stroke-width="2"><rect x="210" y="22" width="32" height="50" rx="5"/><rect x="210" y="80" width="32" height="50" rx="5"/><rect x="210" y="138" width="32" height="50" rx="5"/></g>
+      <g fill="#a78bfa"><rect x="215" y="32" width="22" height="26"/><rect x="215" y="90" width="22" height="26"/><rect x="215" y="148" width="22" height="26"/></g>
+      <text x="278" y="109" text-anchor="middle" font-size="11" fill="#78716c">gebruikers</text>
+    </svg></div>
+    <div class="ns-viz-mech-info">
+      <h6>Leerling</h6>
+      <p class="korte">Een kleiner model neemt vaardigheden over en blijft betaalbaar in gebruik.</p>
+      <p class="uitleg">Dit is de stap waarop de strategie moet renderen. Welke Grok-versie als eerste van de leraar profiteert, heeft het bedrijf niet gezegd. Een latere versie ligt meer voor de hand dan de bèta.</p>
+    </div>
+  </div>
+</div>
+<div class="ns-viz-mech-controls">
+  <button class="ns-viz-mech-prev" title="Vorige fase">◀</button>
+  <button class="ns-viz-mech-play" title="Auto-play"><span class="play-icon">▶</span></button>
+  <button class="ns-viz-mech-next" title="Volgende fase">▶</button>
+  <span class="ns-viz-mech-progress">1/4</span>
+</div>
+</div>
+
+<p>Er zijn ook technische twijfels. Onderzoekers van Samsung in Warschau bekeken acht kleine looped modellen. Bij zes daarvan lag 76 tot 89 procent van de gegenereerde tokens al na de eerste ronde vast (<a href="https://arxiv.org/abs/2610.18127" target="_blank" rel="noopener">arXiv, 13 oktober 2026</a>). Meer rondes hielpen lang niet altijd. Bovendien ontsnapt redeneren dat nooit wordt uitgeschreven aan toezicht op de gedachtegang. Dat weegt zwaarder nu Musk gebruikers aanmoedigt Grok Bot als medewerker te behandelen. Een medewerker met een bèta als brein moet juist controleerbaar zijn.</p>
+
+<blockquote>De lus maakt een model niet belezener, maar handiger met wat het al weet.</blockquote>
+
+<p>Dan het geld. Anthropic huurt bij SpaceX ongeveer 325.000 Nvidia-chips voor 1,25 miljard dollar per maand, staat in een <a href="https://www.sec.gov/Archives/edgar/data/0001181412/000162828026040874/spacexukfwp.htm" target="_blank" rel="noopener">SEC-document, juni 2026</a>. Dat is omgerekend zo'n 3.850 dollar per chip per maand. Het 3,6-biljoenmodel zou op 220.000 chips trainen. Tegen hetzelfde tarief vertegenwoordigt twintig dagen training ruim 550 miljoen dollar aan verhuurwaarde. Dat is een ruwe eigen schatting: chiptypes verschillen, en niet elke chip is direct verhuurbaar. Maar ze toont de interne concurrentie. Elke chip voor Grok is er één die geen huur oplevert.</p>
+
+<div class="ns-viz"><div class="ns-viz-title">📊 Grok tegenover de verhuurtak</div>
+<div class="ns-viz-stats">
+  <div class="ns-viz-stat"><div class="ns-viz-stat-value ns-viz-count" data-prefix="$" data-target="7.56" data-suffix=" mld">$7.56 mld</div><div class="ns-viz-stat-label">Omzet AI-tak, derde kwartaal</div></div>
+  <div class="ns-viz-stat"><div class="ns-viz-stat-value ns-viz-count" data-target="10" data-suffix="%">10%</div><div class="ns-viz-stat-label">Rekenkracht voor Grok-training, volgens management (circa)</div></div>
+  <div class="ns-viz-stat"><div class="ns-viz-stat-value ns-viz-count" data-target="34.5" data-suffix="%">34.5%</div><div class="ns-viz-stat-label">Kwartaalomzet afkomstig van één klant</div></div>
+  <div class="ns-viz-stat"><div class="ns-viz-stat-value ns-viz-count" data-prefix="$" data-target="550" data-suffix=" mln">$550 mln</div><div class="ns-viz-stat-label">Verhuurwaarde trainingsronde, eigen schatting</div></div>
+</div></div>
+
+<h5>Contrair perspectief</h5>
+<p>Het sterkste tegenargument luidt dat deze wissel juist discipline toont. Een bedrijf dat een bijna voltooid model schrapt omdat een nieuwer beter is, laat zich niet leiden door gemaakte kosten. En als een model van deze omvang werkelijk in twintig dagen te trainen is, telt niet één versie maar het tempo. Wie elke maand een poging kan doen, mag er best een paar missen.</p>
+<p>Financieel is er evenmin haast. De AI-tak verdrievoudigde zijn omzet in één kwartaal, van 2,56 naar 7,56 miljard dollar (<a href="https://www.tikr.com/blog/musk-grok-4-8-gets-the-1-8t-looped-model-that-far-outperformed-the-1-7t-anthropic-faces-it-sooner-than-planned" target="_blank" rel="noopener">TIKR, 26 december 2026</a>). In een interne chat uit augustus heette omzet per chip het enige dat telt, "not benchmarks" (<a href="https://finance.yahoo.com/markets/stocks/articles/musk-says-nyt-posting-obvious-210705619.html" target="_blank" rel="noopener">Yahoo Finance, 24 november 2026</a>).</p>
+<p>De zwakke plek staat in hetzelfde artikel. De huurcontracten zijn met negentig dagen opzegtermijn te beëindigen. Volgens The New York Times loopt Anthropics rekening bij volledige levering op tot ongeveer 3,1 miljard per maand. Zeker is dus hooguit een kwartaal aan inkomsten, ruim 9 miljard. Een eigen topmodel is de verzekering voor als huurders vertrekken. Zo bezien is Grok klein in de cijfers en groot in de strategie.</p>
+
+<h5>Scenario's</h5>
+<p>De kansen hieronder zijn een redactionele inschatting, geen uitkomst van een model. Ze gaan over de periode tot eind januari. Het ijkpunt is de score van 34 die Grok 4.7 haalde.</p>
+
+<div class="ns-viz"><div class="ns-viz-title">⚖ Drie keer wat als</div>
+<div class="ns-viz-compare">
+  <div class="ns-viz-compare-col"><h6>Bèta komt, middenmoot (55%)</h6>
+    <ul><li>Verschijnt vóór 10 januari, met beperkte toegang</li><li>Score stijgt duidelijk boven 34, top blijft buiten bereik</li><li>Effect op de omzet: vrijwel nihil</li><li>Aandacht verschuift naar het leraarmodel</li></ul></div>
+  <div class="ns-viz-compare-col"><h6>Opnieuw uitstel (30%)</h6>
+    <ul><li>Geen brede toegang vóór medio januari</li><li>Grok 4.8 en 4.9 lopen in elkaar over</li><li>Elke 20 dagen: circa $550 miljoen verhuurwaarde</li><li>Schade raakt vooral Musks geloofwaardigheid</li></ul></div>
+  <div class="ns-viz-compare-col"><h6>Echte doorbraak (15%)</h6>
+    <ul><li>Onafhankelijke tests plaatsen Grok bij de koplopers</li><li>Lussen op grote schaal krijgen navolging</li><li>Meer eigen chipgebruik dan de huidige 10%</li><li>Huurders worden directer concurrenten</li></ul></div>
+</div></div>
+
+<p>Voor Europese bedrijven telt nog iets anders. Aanbieders van algemene AI-modellen moeten onder de AI-verordening technische documentatie bijhouden. Een bèta zonder modelkaart, met een ongepubliceerde lus, is voor een inkoper met een controleplicht moeilijk te beoordelen. Daar komt een beladen verleden bij: SpaceX nam in zijn beursstukken al 530 miljoen dollar op voor rechtszaken, onder meer rond Groks 'Spicy'-modus. Een hogere testscore lost dat vertrouwensprobleem niet op.</p>
+
+<h5>Conclusie</h5>
+<p>Let niet op de dag waarop de bèta verschijnt, maar op wat er medio januari gebeurt. Dan moet de leraar klaar zijn en moet blijken of hij kleinere modellen echt beter maakt. Lukt dat, dan was Grok 4.8 een nuttige tussenstap. Lukt het niet, dan herhaalt Musk Meta's fout met Behemoth, op grotere schaal. Tot er een modelkaart en onafhankelijke tests liggen, is SpaceX in AI vooral een uitstekende verhuurder met een middelmatige huurder in eigen huis.</p>
+
+<p><strong>Bronnen:</strong>
+<a href="https://finance.yahoo.com/technology/ai/articles/musk-signs-suggest-grok-4-210455314.html" target="_blank" rel="noopener">Yahoo Finance, 20 dec 2026 ↗</a> •
+<a href="https://finance.yahoo.com/markets/stocks/articles/musk-says-nyt-posting-obvious-210705619.html" target="_blank" rel="noopener">Yahoo Finance, 24 nov 2026 ↗</a> •
+<a href="https://www.tikr.com/blog/musk-grok-4-8-gets-the-1-8t-looped-model-that-far-outperformed-the-1-7t-anthropic-faces-it-sooner-than-planned" target="_blank" rel="noopener">TIKR ↗</a> •
+<a href="https://opentools.ai/news/spacexai-grok-4-8-1-8t-looped-model-3-6t-teacher-training" target="_blank" rel="noopener">OpenTools ↗</a> •
+<a href="https://gigazine.net/gsc_news/en/20261225-grok-4-8-looped-model/" target="_blank" rel="noopener">Gigazine ↗</a> •
+<a href="https://www.latintimes.com/elon-musk-grok-4-8-1-8-trillion-model-603465" target="_blank" rel="noopener">Latin Times ↗</a> •
+<a href="https://www.sec.gov/Archives/edgar/data/0001181412/000162828026040874/spacexukfwp.htm" target="_blank" rel="noopener">SEC, SpaceX-prospectus ↗</a> •
+<a href="https://arxiv.org/html/2510.25741v2" target="_blank" rel="noopener">Ouro, arXiv ↗</a> •
+<a href="https://arxiv.org/abs/2610.18127" target="_blank" rel="noopener">Samsung AI Center, arXiv ↗</a> •
+<a href="https://techcrunch.com/2025/01/02/xais-next-gen-grok-model-didnt-arrive-on-time-adding-to-a-trend" target="_blank" rel="noopener">TechCrunch ↗</a> •
+<a href="https://www.techrepublic.com/article/news-meta-llama-4-behemoth-delay/" target="_blank" rel="noopener">TechRepublic ↗</a></p><div style="margin:1.4rem 0 .8rem;border-radius:8px;overflow:hidden;background:var(--bg2);border:1px solid var(--border)"><a href="https://www.youtube.com/watch?v=b7LsQ65got0" target="_blank" style="display:flex;align-items:center;gap:.8rem;padding:.7rem;text-decoration:none;color:inherit"><img src="https://img.youtube.com/vi/b7LsQ65got0/mqdefault.jpg" style="width:120px;height:68px;object-fit:cover;border-radius:4px;flex-shrink:0" onerror="this.parentElement.parentElement.style.display='none'"><div><div style="font-size:.65rem;color:var(--t3);margin-bottom:.25rem">&#9654; YouTube</div><div style="font-size:.85rem;font-weight:600;line-height:1.3">Grok 4.8 is weer te laat, maar Musk belooft een beter model 2026</div></div></a></div><div class="bg-footer" style="margin-top:1.5rem;padding-top:.8rem;border-top:1px solid var(--border)"><strong>Bronnen:</strong> <a href="https://finance.yahoo.com/technology/ai/articles/musk-promises-least-beta-version-170624276.html" target="_blank" style="color:var(--accent)">finance.yahoo.com ↗</a><br><span class="ns-webbronnen"><strong>Webbronnen (via webzoeken):</strong> <a href="https://opentools.ai/news/spacexai-grok-4-8-1-8t-looped-model-3-6t-teacher-training" target="_blank" rel="noopener" data-web="1" style="color:var(--accent)">OpenTools, 26 december 2026 <span style="opacity:.6">(opentools.ai)</span> ↗</a> &bull; <a href="https://gigazine.net/gsc_news/en/20261225-grok-4-8-looped-model/" target="_blank" rel="noopener" data-web="1" style="color:var(--accent)">Gigazine, 25 december 2026 <span style="opacity:.6">(gigazine.net)</span> ↗</a> &bull; <a href="https://finance.yahoo.com/technology/ai/articles/musk-signs-suggest-grok-4-210455314.html" target="_blank" rel="noopener" data-web="1" style="color:var(--accent)">Yahoo Finance, 20 december 2026 <span style="opacity:.6">(finance.yahoo.com)</span> ↗</a> &bull; <a href="https://www.latintimes.com/elon-musk-grok-4-8-1-8-trillion-model-603465" target="_blank" rel="noopener" data-web="1" style="color:var(--accent)">Latin Times, 26 december 2026 <span style="opacity:.6">(latintimes.com)</span> ↗</a> &bull; <a href="https://techcrunch.com/2025/01/02/xais-next-gen-grok-model-didnt-arrive-on-time-adding-to-a-trend" target="_blank" rel="noopener" data-web="1" style="color:var(--accent)">TechCrunch, 2 januari 2025 <span style="opacity:.6">(techcrunch.com)</span> ↗</a> &bull; <a href="https://www.techrepublic.com/article/news-meta-llama-4-behemoth-delay/" target="_blank" rel="noopener" data-web="1" style="color:var(--accent)">TechRepublic, mei 2025 <span style="opacity:.6">(techrepublic.com)</span> ↗</a> &bull; <a href="https://arxiv.org/html/2510.25741v2" target="_blank" rel="noopener" data-web="1" style="color:var(--accent)">Ouro, november 2025 <span style="opacity:.6">(arxiv.org)</span> ↗</a> &bull; <a href="https://arxiv.org/abs/2610.18127" target="_blank" rel="noopener" data-web="1" style="color:var(--accent)">arXiv, 13 oktober 2026 <span style="opacity:.6">(arxiv.org)</span> ↗</a> &bull; <a href="https://www.sec.gov/Archives/edgar/data/0001181412/000162828026040874/spacexukfwp.htm" target="_blank" rel="noopener" data-web="1" style="color:var(--accent)">SEC-document, juni 2026 <span style="opacity:.6">(sec.gov)</span> ↗</a> &bull; <a href="https://www.tikr.com/blog/musk-grok-4-8-gets-the-1-8t-looped-model-that-far-outperformed-the-1-7t-anthropic-faces-it-sooner-than-planned" target="_blank" rel="noopener" data-web="1" style="color:var(--accent)">TIKR, 26 december 2026 <span style="opacity:.6">(tikr.com)</span> ↗</a> &bull; <a href="https://finance.yahoo.com/markets/stocks/articles/musk-says-nyt-posting-obvious-210705619.html" target="_blank" rel="noopener" data-web="1" style="color:var(--accent)">Yahoo Finance, 24 november 2026 <span style="opacity:.6">(finance.yahoo.com)</span> ↗</a></span></div>
