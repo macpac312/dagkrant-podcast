@@ -1,0 +1,17 @@
+{
+  "title": "Journalist laat Claude Code een eigen Mac-app bouwen die bijhoudt op welke mails nog antwoord moet komen",
+  "summary": "Het programma heet Rapport en is gemaakt voor één persoon. Zelf code schrijven was niet nodig.\n\nEen schrijver van XDA had genoeg van het wekelijks doorzoeken van Gmail. Claude gewoon aan de mailbox koppelen kon, maar een eigen scherm met overzicht leek beter. Dus bouwde Claude Code een Mac-app. Die heet Rapport en laat zien welke mails nog op antwoord wachten.\n\nClaude Code schreef het programma, zocht de fouten eruit en zette het klaar voor gebruik.",
+  "sources": [
+    "https://www.xda-developers.com/gave-claude-code-most-annoying-weekly-chore-built-the-tool-should-have-had-years-ago/",
+    "https://life.tw/article/實測-claude-code-開發-mac-工具-自動化整頓-3293760"
+  ],
+  "topic": "claude-desktop",
+  "kind": "claude-desktop",
+  "datum_iso": "2027-01-01",
+  "slug": "journalist-laat-claude-code-een-eigen-mac-app-bouwen-die-bij",
+  "tts_slug": "journalist-laat-claude-code-een-eigen-mac-app-bouwen-die-bij",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2027-01-01T05:25:59",
+  "size_kb": 5
+}

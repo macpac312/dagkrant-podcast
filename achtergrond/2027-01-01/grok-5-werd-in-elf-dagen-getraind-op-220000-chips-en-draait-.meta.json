@@ -1,0 +1,18 @@
+{
+  "title": "Grok 5 werd in elf dagen getraind op 220.000 chips, en draait volgens SpaceX vijf keer zo zuinig",
+  "summary": "Musk zegt dat de training pas op 12 december begon. Dat is uitzonderlijk snel.\n\nSpaceX trainde Grok 5 in ongeveer elf dagen op 220.000 Nvidia-chips van het type GB300. Musk bevestigde op oudejaarsdag dat de training op 12 december begon.\n\nHet bedrijf schreef ook eigen code voor die chips. Daardoor kan één chip vijf keer zoveel tekst verwerken als bij Grok 4.7, zegt SpaceX. Dat maakt het gebruik goedkoper.",
+  "sources": [
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTa3VCLV9oRm80LUFrN2V4dGdsU1BQclhCQnBPdExXRzVaSkVqa0sxSklxeWw5Y0EtX0NvVWR2ZmN6VGhOUlJyUlRvZFRjWVlWNnJj?oc=5",
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMno0dUJQRGtMXzdwOUJZd2ItelhnMWREdElaY3pYbVVQc09oWlhfTTNLT1NIaS10SW1hUndLNzRMZ0hleG9WMDk3OWhXWTdZYTg1ZE1VdzRZNWhSZGhBcGdUZmhJd09wTHNOR1JRS3FXeHdod2EzVUl0b013WUVFcTRoLXpST1pLQVRTRlAwUUZaZ3JzcHVsblZNWWs2RmZTRmUw?oc=5",
+    "https://cryptobriefing.com/spacex-grok-5-tokens-per-gpu/"
+  ],
+  "topic": "grok",
+  "kind": "grok",
+  "datum_iso": "2027-01-01",
+  "slug": "grok-5-werd-in-elf-dagen-getraind-op-220000-chips-en-draait-",
+  "tts_slug": "grok-5-werd-in-elf-dagen-getraind-op-220000-chips-en-draait-",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2027-01-01T05:25:59",
+  "size_kb": 4
+}

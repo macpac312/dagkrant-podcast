@@ -1,0 +1,17 @@
+{
+  "title": "Tip van de maker van Claude Code: laat het zijn eigen werk controleren, dan wordt het tot drie keer beter",
+  "summary": "Een opdracht met een ingebouwde controle levert veel meer op dan een langere uitleg.\n\nLaat Claude Code zijn eigen werk nakijken. Dat is het advies van de maker van het programma. Zo'n ingebouwde controle kan de kwaliteit volgens hem verdrievoudigen.\n\nEen andere ingenieur van Anthropic legt uit hoe dat gaat. Kijk eerst in welke stap het misgaat en geef juist daar extra informatie, bijvoorbeeld een bestand met uitleg over jouw vakgebied.",
+  "sources": [
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE1qMExVNHpLS2FjTkhqNFgxYmRKNG9icDBDOXpQamt3b3c2dHZvOGZRSWVPbEdvX1FDUGMyeFNhUUxvX1NINXV3aW81R18yclBYMF9iVXA3dHNsOTBRSmdXSFNwbm1JVmFEcllZWmZvU2ZEbUhkN0E?oc=5",
+    "https://www.geeky-gadgets.com/claude-code-gather-act-verify/"
+  ],
+  "topic": "claude-desktop",
+  "kind": "claude-desktop",
+  "datum_iso": "2027-01-01",
+  "slug": "tip-van-de-maker-van-claude-code-laat-het-zijn-eigen-werk-co",
+  "tts_slug": "tip-van-de-maker-van-claude-code-laat-het-zijn-eigen-werk-co",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2027-01-01T05:25:59",
+  "size_kb": 3
+}
