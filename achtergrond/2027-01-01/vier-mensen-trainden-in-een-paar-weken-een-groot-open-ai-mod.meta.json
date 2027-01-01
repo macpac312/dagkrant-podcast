@@ -1,0 +1,16 @@
+{
+  "title": "Vier mensen trainden in een paar weken een groot open AI-model: River-1",
+  "summary": "Het Amerikaanse River AI zegt dat de gebruikte hardware minder dan 8 miljoen dollar kostte.\n\nDe Amerikaanse start-up River AI heeft River-1-Base uitgebracht, een taalmodel dat iedereen kan downloaden. Het heeft 2,66 biljoen parameters, waarvan er 52,8 miljard tegelijk actief zijn, en kan een miljoen tokens aan tekst in één keer verwerken.\n\nVolgens het bedrijf trainden vier mensen het model vanaf nul, op 2.304 chips van Nvidia. Ze herschreven daarvoor de trainingssoftware in de programmeertaal Ru",
+  "sources": [
+    "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/"
+  ],
+  "topic": "aitech",
+  "kind": "aitech",
+  "datum_iso": "2027-01-01",
+  "slug": "vier-mensen-trainden-in-een-paar-weken-een-groot-open-ai-mod",
+  "tts_slug": "vier-mensen-trainden-in-een-paar-weken-een-groot-open-ai-mod",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2027-01-01T19:30:13",
+  "size_kb": 5
+}
