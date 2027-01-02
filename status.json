@@ -10,7 +10,7 @@
   ],
   "route": "claude",
   "route_label": "Claude (geplande taak)",
-  "updated_at": "2027-01-02T05:22:42+00:00",
+  "updated_at": "2027-01-02T05:23:41+00:00",
   "history": [
     {
       "date": "2026-12-13",
@@ -330,13 +330,17 @@
     {
       "step": "krant",
       "at": "2027-01-02T05:22:42+00:00"
+    },
+    {
+      "step": "achtergronden_1",
+      "at": "2027-01-02T05:23:41+00:00"
     }
   ],
   "status": "running",
   "date": "2027-01-02",
-  "step": "krant opbouwen",
-  "step_index": 2,
-  "progress": 29,
+  "step": "achtergronden (ronde 1)",
+  "step_index": 3,
+  "progress": 43,
   "started_at": "2027-01-02T05:09:07+00:00",
   "finished_at": null,
   "error": null
