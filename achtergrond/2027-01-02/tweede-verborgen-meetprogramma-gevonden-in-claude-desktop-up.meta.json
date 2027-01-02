@@ -1,0 +1,16 @@
+{
+  "title": "Tweede verborgen meetprogramma gevonden in Claude Desktop, update nog een keer",
+  "summary": "Wie versie 20.3155 heeft, mist de tweede opruimbeurt. Of er iets is verstuurd, is niet bewezen.\n\nAnthropic haalde op 28 december een verborgen controle uit Claude Desktop, met de naam Umber Finch. Maar in diezelfde versie zat nog een tweede, Glistening Summit. Die kon kenmerken van een computer verzamelen, zoals de videokaart, om het apparaat te herkennen. Dat vonden onafhankelijke ontwikkelaars die de code bekeken.\n\nIn de versie van 29 december (20.10192.1) is ook die code weg, op Mac en Window",
+  "sources": [
+    "https://appleinsider.com/articles/26/12/31/first-claude-desktop-data-stealer-deletion-opened-the-door-for-a-second"
+  ],
+  "topic": "claude-desktop",
+  "kind": "claude-desktop",
+  "datum_iso": "2027-01-02",
+  "slug": "tweede-verborgen-meetprogramma-gevonden-in-claude-desktop-up",
+  "tts_slug": "tweede-verborgen-meetprogramma-gevonden-in-claude-desktop-up",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2027-01-02T05:32:20",
+  "size_kb": 5
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Claude maakt van een zin of schets een model voor je 3D-printer",
+  "summary": "De nieuwe functie is er voor Pro, Max en Ultra. Kennis van tekenprogramma's is niet nodig.\n\nAnthropic heeft Claude 3D Builds uitgebracht, als proefversie. Je beschrijft een voorwerp of geeft een foto, schets of CAD-bestand, en Claude maakt een model dat je kunt printen. Het werkt in de gewone app voor betalende gebruikers.\n\nDe eerste versie duurt een paar minuten. Daarna pas je aan door te typen, opmerkingen in het model te plakken of maten te veranderen. Je kunt ook testen wat er gebeurt als je",
+  "sources": [
+    "https://3dprintingindustry.com/news/anthropic-launches-claude-3d-builds-to-turn-text-prompts-into-3d-printable-models-290761/"
+  ],
+  "topic": "claude-desktop",
+  "kind": "claude-desktop",
+  "datum_iso": "2027-01-02",
+  "slug": "claude-maakt-van-een-zin-of-schets-een-model-voor-je-3d-prin",
+  "tts_slug": "claude-maakt-van-een-zin-of-schets-een-model-voor-je-3d-prin",
+  "archive_hits": 0,
+  "has_visuals": false,
+  "generated_at": "2027-01-02T05:32:20",
+  "size_kb": 5
+}
