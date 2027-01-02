@@ -10,7 +10,7 @@
   ],
   "route": "claude",
   "route_label": "Claude (geplande taak)",
-  "updated_at": "2027-01-02T05:09:07+00:00",
+  "updated_at": "2027-01-02T05:09:41+00:00",
   "history": [
     {
       "date": "2026-12-13",
@@ -318,6 +318,10 @@
     {
       "step": "nieuws",
       "at": "2027-01-02T05:09:07+00:00"
+    },
+    {
+      "step": "nieuws",
+      "at": "2027-01-02T05:09:41+00:00"
     }
   ],
   "status": "running",
